@@ -7,6 +7,8 @@ name: player-arc
 
 Knowledge for making a character's story work **for the player at the table**. Story logic still matters, but the main test is whether the player will enjoy it, feel it was theirs, and feel it paid off.
 
+For backstory and personal-arc work, also consult the relevant personalized skill: [Agni](../player-agni/SKILL.md), [Caspian](../player-caspian/SKILL.md), [Grim](../player-grim/SKILL.md), [Ivan](../player-ivan/SKILL.md), or [Sister Elga](../player-sister-elga/SKILL.md). Consult another character's skill when that character materially intersects the work; use the live sources to ground the insight.
+
 ## Sources
 
 | Need | Source |
