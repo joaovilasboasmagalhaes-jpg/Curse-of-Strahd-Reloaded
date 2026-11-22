@@ -2342,10 +2342,26 @@ When roleplaying the Martikov family, keep the following information in mind:
 
 ***Relationships.*** Bianca is Kiril's mate and wife, and the disinherited daughter of a noble family outside of Barovia.
 
+## Skennis Petrovich
+
+***Persona.*** Skennis is a stern, disciplined leader who teaches through grueling practice and rarely offers praise beyond a nod. He values patience and control in a hunt, but his harsh criticism and preference for Ivan's discipline could leave Kiril feeling diminished.
+
+## Martha Petrovich
+
+***Persona.*** Ivan's deceased mother was patient, spiritual, and emotionally steady. When Ivan feared his own nature after a full moon, she sat with him, helped him steady his breathing, and taught him to accept the wolf within without surrendering control.
+
+## Emil Petrovich
+
+***Persona.*** Ivan's youngest brother is observant, empathetic, and quietly protective. He tended an injured owlbear cub and helped younger cubs settle disputes, even as he worried that Skennis saw his compassion as weakness. Ivan was his confidant; Emil believed Ivan's farewell letter and felt abandoned.
+
 ## Kiril Stoyanovich
 
 > [!warning]+ **Ivan's Backstory Takes Precedence**
 > In this campaign, Kiril is Kiril Petrovich, Ivan's younger brother. This source-derived stat block is a combat reference only; its biography, age, relationships, and pack history are not campaign canon unless adapted to Ivan's fixed backstory.
+
+***Persona.*** Before his betrayal, Kiril was a quick, reckless hunter whose teasing and daring drew others to him. His rivalry with Ivan coexisted with fierce loyalty: he tracked his exhausted brother through a blizzard and risked his life to save him. He also resented comparisons with Ivan and his father's harsh judgment. These memories do not establish how much of that loyalty remains after Kiril's bargain and corruption.
+
+For the family memories, see [Ivan's Core Moments & Memories](../players/ivan/core_moments_memories.md).
 
 
 <div class="statblock">
