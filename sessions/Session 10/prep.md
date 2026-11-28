@@ -34,7 +34,8 @@ Pending.
 
 ## 3. Resolved and adapted (lock)
 
-- **Q012 - Awaiting Rui:** The player has been notified and will resolve four inconsistencies: Ivan's first full moon at age twelve; Emil being fifteen two summers before exile; Yester Hill being visible from the clan's outpost; and Kiril being called the youngest brother. No resolution has been chosen. Record Rui's decisions when received.
+- **Q012 - Partially resolved; Emil's age still needs Rui's clarification:** Rui's revised [backstory](../../players/ivan/backstory.md) calls Kiril Ivan's younger brother, not the youngest. The revised [memories](../../players/ivan/core_moments_memories.md) make Emil the youngest; describe the difficult full moon at twelve without calling it Ivan's first; and replace Yester Hill in the outpost view with an unnamed mountain hill. They also say Emil was already 21 two summers before exile, but his [player-authored profile](../../players/ivan/player_version/Character%20Overview/Connections/Ivan%C2%B4s%20Connections/Emil%20Petrovich%203877cda83edc8013a007e58031d2dcae.md) and the [connections export](../../players/ivan/player_version/Character%20Overview/Connections/Ivan%C2%B4s%20Connections%203877cda83edc80d4bea3c3e283a502a2_all.csv) still give his age as 19. That profile also describes Kiril as Emil's younger brother in Emil's perspective, conflicting with Emil being youngest. Do not select or edit his present age or rewrite the player-facing profile without Rui.
+  - The revised Kiril rescue says an ash-grey-furred streak struck the wolf but also says Kiril stayed human. Ask Rui if a literal initial wolf form or human form is intended; neither is settled by this note. The revised Skennis hunt takes place on ridges bordering Yester Hill, far from the southern clan home. The six-hour hunt need not include the outward or return journey; allow separate travel rather than changing the memory or moving the caves.
 
 ## 4. Session design
 
