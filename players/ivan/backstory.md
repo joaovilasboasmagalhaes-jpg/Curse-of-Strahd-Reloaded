@@ -8,7 +8,7 @@ My early life has been nothing but sweat and blood, I was taught to master my bo
 
 I was always sincere with my father in all matters and did everything I was told no questions asked until he referred the opportunity to retire and for me to take his place. I didn´t refuse, but I didn´t accept either… I abstained from my answer for the time being but was emotionally ready to take his place in respect for the decades of service my father honorably provided.
 
-In the impending weeks, the rumors clung to the air like an ominous mist. Whispers of my impending leadership stirred restlessness within the pack, and little did I know, they also kindled a fire of jealousy in my youngest brother, Kiril. For years, I'd borne the weight of my father's teachings, enduring grueling training and harsh lessons that molded me into the lycan I am today. But as fate would have it, the mantle of leadership loomed on the horizon, a responsibility I never sought and never truly believed I deserved.
+In the impending weeks, the rumors clung to the air like an ominous mist. Whispers of my impending leadership stirred restlessness within the pack, and little did I know, they also kindled a fire of jealousy in my younger brother, Kiril. For years, I'd borne the weight of my father's teachings, enduring grueling training and harsh lessons that molded me into the lycan I am today. But as fate would have it, the mantle of leadership loomed on the horizon, a responsibility I never sought and never truly believed I deserved.
 
 Kiril, fueled by envy and an insatiable hunger for power, chose a darker path. He sought an alliance with Strahd, the malevolent force that plagued our cursed land. The pact he made, however, was one that would tear our family apart.
 
