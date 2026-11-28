@@ -33,6 +33,7 @@ Use this skill after a session log has been added or revised. It coordinates the
    - record new relationships;
    - record what each NPC now knows about the party;
    - add only facts established by the log and supported channels of knowledge.
+   - If the session affects an NPC with a note in [_other/npc_plans](../../../_other/npc_plans/), reconcile that note's logged actions, knowledge and snapshot coverage against the log. Preserve its separate plans and open questions; report plan divergences rather than silently changing campaign plans.
 5. Read the relevant campaign files for context and cross-reference them with the log.
 6. Check the events against the campaign arc text and identify divergences:
    - skipped content;

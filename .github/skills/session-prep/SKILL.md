@@ -22,6 +22,10 @@ The DM normally fills most of the list while reading the campaign sequentially. 
 
 Put answers and decisions in Section 3, and execution plans or outcomes in the relevant later section (4, 5, or 6). Reference the originating ID there; record a deferral or decline in Section 3. Assigning a task is not completing it. Before lock, every ID must be resolved, routed, or explicitly deferred/declined by the DM with a reason, with no unresolved decision affecting the locked material. Before the final check, audit every ID against its outcome in Sections 3-6; never move that outcome back into Section 2.
 
+## Living History and Foreshadowing
+
+Apply the workspace's living history and foreshadowing guidance within the pipeline: during step 2, consult relevant `_other/story_concepts/` notes when a seed or payoff connects to the scoped material, and briefly suggest useful opportunities to the DM. Step 2 identifies questions and tasks; develop suitable ideas with the DM in steps 3-4. If the DM asks to preserve an idea, record it in a relevant campaign concept without treating it as integrated or automatically adding it to the session. Look ahead only as far as needed to find useful connections; campaign edits still require the DM's approval.
+
 ## Where things live
 
 | Item | Path | Fixed? |
@@ -76,6 +80,7 @@ Record practice outcomes by Q-ID; audit every step 2 entry before the final chec
 - Every scene, fight, reward and NPC choice is checked against the `session-rules` skill.
 - Check Agni's Blood Sense against `players/agni/vampire_details.md`: always active and unsuppressible while Thirsty; Composed activates it with a bonus action for 1 minute, Sated with an action for 10 minutes. If stage or activation is unknown, keep scene warnings conditional. Active Blood Sense reveals living creatures' exact locations, bloodied status and which has the lowest current HP, not appearance or identity. Do not equate it with sight, detect nonliving creatures such as undead, or automatically rule surprise for the whole party.
 - Steps 2-3 use `campaign-state`, `timeline`, `cartographer` and `npcs`; step 4 fights use `combat`.
+- When designing a multi-character scene in step 4, use the character-by-character method in `npcs` within the active agent's delegation permissions. Keep it within the existing pipeline and preserve player agency.
 - Use `dnd-rules` within the existing steps: scan for fitting published mechanics in steps 2-3, resolve adoption questions before lock, include approved procedures and book citations with step 4 scenes, and study them in step 6. Suggest useful lesser-known rules without adding steps or reopening locked design merely to add an option.
 - Do not prepare more than the session can reasonably reach.
 - During prep, do not edit session logs. Record desired campaign-source changes in step 2; in step 3, apply relevant edits to campaign files once the DM agrees, and note the files and outcome in `prep.md`.

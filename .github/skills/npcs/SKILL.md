@@ -16,6 +16,7 @@ Covers an NPC's **facts** (identity, status, relationships, knowledge) and **beh
 | Strahd | `Chapter 2 - The Land of Barovia/Strahd von Zarovich.md`: his three modes (Gentleman, Tyrant, Monster), relationships and goals |
 | Original book NPCs | `assets/references/campaign/Curse of Strahd.md`: the area chapters (3-15), Appendix D, Chapter 1 ("Roleplaying Strahd", "When Strahd Attacks"). Use an entry only where the guide references it. If the guide does not mention an original NPC, assume the NPC does not exist. The Reloaded text wins on conflicts |
 | What happened to them at the table | `sessions/Session N/log.md` (fixed), summarized in [roster-state.md](./roster-state.md) |
+| Court plans and logged actions | DM-only [_other/npc_plans](../../../_other/npc_plans/): source-linked snapshots for Strahd, Osric and court members. Check relevant notes for plans, knowledge and open questions, then verify the source and newer logs; these summaries do not establish new canon |
 | DM-accepted lore not in campaign files | Relevant `sessions/Session N/prep.md`, especially Section 3 (Resolved and adapted) |
 | NPCs added or changed by planning | `players/*/dm_plans.md`, `dm_campaign_integration.md`, `clan_lore_dm.md`, and edits in the campaign files. Campaign-file edits count as canon |
 | Backstory NPCs | The player's Readme and fixed backstory |
@@ -48,6 +49,17 @@ List each candidate with location, access and knowledge. Drop those that `cartog
 4. **History:** check the session logs. A character who was threatened, helped or lied to remembers it.
 5. **Answer** with the most likely reaction and a short reason, one or two plausible alternatives, a few lines of voice if wanted, and what would change the answer.
 6. **Flag drift.** If a planned choice contradicts the profile or past behavior, say so and suggest what would make it believable (a new motive, a revealed fact, pressure).
+
+**Develop a multi-character scene**
+
+When writing a story, preparing a scene, or developing a backstory where characters' independent choices and dialogue matter, use this character-by-character method:
+
+1. Establish the situation and each character's distinct motives, knowledge and immediate stakes from the relevant sources. Give each only information they could know; do not make a character say or do something merely to deliver a planned revelation or outcome.
+2. Where subagents are available and permitted, use a separate Writer for each involved character and another Writer for the scene. Have the character Writers respond as their assigned characters, and relay observable words and actions between them so they can react independently; a coordinator can relay if the Writers cannot communicate directly. Keep private thoughts and unseen information out of those relays.
+3. Let the exchange reach a natural stopping point. If it does not yield the planned outcome, do not force it: identify the conflict and, if appropriate, test a different situation with a plausible in-world cause. Respect fixed history and player-authored backstories; do not replace them with a simulation's result.
+4. Have the scene Writer or coordinator synthesize the exchange into prose or runnable cues, checking continuity, chronology, character knowledge and downstream dependencies. In future playable scenes, leave player-character decisions to their players and prepare plausible branches rather than a fixed outcome.
+
+Follow the current agent's permissions and any requirement to obtain the DM's consent before delegation; this method does not grant subagent access. If delegation is unavailable or not permitted, apply the same role-by-role reasoning directly and make clear that separate agents were not used. Keep the exercise proportionate to the scene and within the current session-prep step.
 
 **New NPC or relationship**
 Check for an existing NPC with the same name or role. State faction, location, relationships, knowledge and a short personality profile in the appendix's format. Hand stats to `combat`.

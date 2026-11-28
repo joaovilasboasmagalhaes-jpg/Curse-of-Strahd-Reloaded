@@ -18,6 +18,7 @@ For backstory and personal-arc work, also consult the relevant personalized skil
 | Past decisions and rejected ideas | `players/<name>/design_notes.md`, if present |
 | Current ideas | `players/<name>/concepts/*.md` (see [concept-template.md](./concept-template.md)) |
 | Decided plans | `players/<name>/dm_plans.md`, `dm_campaign_integration.md` |
+| Relevant opposition | [_other/npc_plans](../../../_other/npc_plans/) and the linked campaign, NPC and session sources; use `npcs` to check knowledge and behavior |
 | What the player did and reacted to at the table | `sessions/Session N/log.md` (fixed) |
 | The reusable integration method | `players/player_strategy.md` |
 | Other players' arcs (for spotlight balance) | Their Readmes and plans |
@@ -37,6 +38,10 @@ Check each of these. Report which are strong, thin or missing.
 - **Fun beats.** Include scenes the player will enjoy as play (their favorite kinds of scenes), not only lore delivery.
 - **Resolution.** The ending fits the arc's promise. It can be bittersweet, but it should not be arbitrary or taken away from the player. It should also happen at a point in the campaign where the player is present for it.
 - **Table reality.** The player can discover it through play. A secret that only the DM knows does not entertain anyone.
+
+## Opposition in motion
+
+When developing or integrating a player's story, check relevant antagonists' and hostile factions' goals, ongoing plans, resources, knowledge and logged actions, including the court notes where applicable. Consider what they pursue independently of the character and where their actions could naturally intersect the arc, giving the player opportunities to discover, influence or stop them. Ground each response in what the opposition can know and do; distinguish existing plans from new options, respect player choices and missed leads, and do not force an encounter or assume every villain is involved.
 
 ## Procedures
 
