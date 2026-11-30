@@ -1,7 +1,7 @@
 # Sister Elga: DM Plans
 
 > [!warning] DM only. Mutable.
-> Spoilers for Elga's whole arc. Written after Session 7 (Arc C, Strahd's roadside greeting). Recommended defaults are marked; change them freely. The fixed backstory truth stays at the bottom under "Monastery Event Summary."
+> Spoilers for Elga's whole arc. Initially written after Session 7 and updated through Session 9. Recommended defaults are marked; change them freely. The fixed backstory truth stays at the bottom under "Monastery Event Summary."
 
 ## 1. What This Plan Fixes
 
@@ -30,37 +30,38 @@ Ferd held souls because he could not bear to lose them, and accidentally built t
 - **Two sources per revelation.** If she skips one scene, a second delivers the same clue.
 - **No confiscation.** The Urn stays with her. Opposition pressures; it does not strip.
 
-## 4. Where She Stands (Through Session 7)
+## 4. Where She Stands (Through Session 9)
 
-- **Urn contents (per the logs; verify).** Walter, Tydon, Hugh Jardon, Hughie, Pard-on, and the Lansten family. Rose and Thorn were released.
-- **Never accounted for.** The souls the Urn carried on arrival streamed out through the gate in Session 1.
+- **Urn contents (per the logs).** Walter, Tydon, Hugh Jardon, Hughie, Pard-on, and the Lansten family. Rose and Thorn were released.
+- **Never accounted for.** The souls the Urn carried on arrival streamed out through the gate in Session 1. Their destination remains unresolved; Eva's phrase about Barovia keeping what it takes "close to its heart" does not confirm that they are in the Heart of Sorrow.
 - **Open threads.** The Lansten souls vs. the scouts still searching for them; Ismark's Record of the Lost and Missing, now in her keeping; the rune's origin; Doru; her pledge about Ireena.
 - **Rahadin (Session 6).** He addressed her about her jar as a priest of the Ven. The plan assumes he implied the Priory is long gone; confirm what he actually said.
-- **What the player knows.** She returned from her assignment to find the monastery in ruins, then was teleported to the outside gate of Barovia. She does not know the monastery was transported here or that the ruin in Barovia is the same place. NPCs have referred to her order or the Ven in Barovia, but she has no way to identify who or what they mean. The Session 6 log only records Rahadin addressing her as a priest of the Ven; do not assume he told her the Priory is gone. The Heart, the choir's identity, Ferd's confession, and the Sanctum seal remain unknown to her.
+- **Sessions 8–9.** At Tser Pool, Elga asked Madam Eva who the black figure in her vision was. Eva's improvised answer included "Barovia keeps what it takes close to its heart." The log does not say Elga asked where her Urn's souls went, and the phrase does not establish their destination. Elga discussed the Ven's principles and exceptions around undeath with the party, took part in the Game of Stories, and experienced the wolf vision at the crossroads. The logs do not establish that she asked the Vistani to explain Ferd's dream or that they answered it.
+- **What the player knows.** She returned from her assignment to find the monastery in ruins, then was teleported to the outside gate of Barovia. In Session 8, Eva's personal reading said that her house was swept to another shore and that a red heart was spun from blood and souls; Elga's recorded interpretations remain her hypotheses, not confirmed conclusions. The logs do not establish that she identified any Barovian ruin as her monastery. NPCs have referred to her order or the Ven in Barovia, but she has no way to identify who or what they mean. The Session 6 log only records Rahadin addressing her as a priest of the Ven; do not assume he told her the Priory is gone. The Heart's specific relationship to Elga's lost souls, the choir's identity, Ferd's confession, and the Sanctum seal remain unknown to her.
 
 ## 5. The Progression
 
 | Stage | When | Anchor scenes | What Elga learns | Her choice |
 |---|---|---|---|---|
-| 1. The Empty Urn | Arc C (next) | C2b Strahd; March of the Dead; C4d Dancing Fire; C4b Eva | Strahd knows her order; the dead here are chained; the Vistani fire mirrors Ferd's dream; Eva points west | How she answers the people she was sent to kill |
+| 1. The Empty Urn | Arc C (played in Sessions 8–9) | Strahd; Madam Eva's reading; Game of Stories; March of the Dead | Strahd referred to her master as bold; Eva gave an improvised answer to her question about the black figure; the March occurred. The logs do not establish that the Vistani fire confirmed Ferd's dream, that Eva gave the Priory's location, or that Elga asked about the Urn's lost souls. | How she interprets Ferd's order and the people in his dream; do not assume what she chose or asked |
 | 2. The Choir Has Names | Act II, Neyavr 2-9 | Arc E Kasimir; D6/O1 Rahadin; Agni's philter; H8 Gallows Speaker | The choir are Kasimir's dead; Ven monks lived on in Barovia; a Ven hymn sounded the night the Heart was born | Whether to act against doctrine for a living friend |
 | 3. What the Cloister Remembers | Act III, Neyavr 11-13 | Arc K Kala and the seance; Arc M Godfrey and lanterns; **Cloister Visit 1** | The Mists hold the dead; Ferd's ritual made the Heart; Strahd stole the research; the Sanctum is sealed by Rahadin's hand | Stay with her brethren, or go on |
 | 4. The Offer | Neyavr 14 | O5b Strahd; O9a Varushka | Strahd offers the Sanctum key in exchange for a full Urn | The line she will not cross |
-| 5. The Heart and the Seal | Neyavr 15-16 | Arc P Heart tower and Rahadin's Challenge; Arc Q Abbot | Her lost souls are inside the Heart; freeing one choir soul cracks the seal | Hold to heal, never to keep |
+| 5. The Heart and the Seal | Neyavr 15-16 | Arc P Heart tower and Rahadin's Challenge; Arc Q Abbot | If later evidence or a DM decision establishes that any of her lost souls are in the Heart, she may learn that there; otherwise their destination remains open. Freeing one choir soul may crack the seal. | Hold to heal, never to keep |
 | 6. Ferd | Act IV start | **Cloister Visit 2** | Full confession; the Rite of Unbinding; the rune was his lifeline | Release him, keep him, or refuse him |
 | 7. The Reckoning | Act IV | Arc R Kasimir; Arc S; Arc T Rahadin; Arc U Heart; Epilogue | She finishes what the Priory started | What the Ven become |
 
 ## 6. Stage Details
 
-### Stage 1: The Empty Urn (Arc C, run next)
+### Stage 1: The Empty Urn (Arc C, Sessions 8–9; played)
 
 *Question: where did my souls go, and what is this place doing to the dead?*
 
-1. **C2b, Strahd's greeting.** His gaze rests on the Urn longer than on anything else she carries. *"A lantern for lost things. I once knew a great many people who kept such lanterns."* He moves on. If pressed, he declines.
-2. **The March of the Dead.** The Urn pulls toward the procession. If she tries a Passing, nothing happens; the spirits do not turn their heads. She perceives a thin bright strand running from each spirit toward the castle and cannot touch it. This is the first hint of Unbinding and the first proof that released and held differ. Do not explain.
-3. **C4d, the Dancing Fire.** Her Abbot dreamed of a campfire, a dancing people, and a curse on the Great Guide, and sent her to kill them. Let the Vistani fire echo that (music, dancing, a curse on the Dark Lord). She may tell her dream in the Game of Stories; the Vistani answer in their own way. No lore here, only the question of what her Abbot was looking at.
-4. **C4b, Eva (existing callout).** Add: if Elga asks where her Urn's souls went, Eva answers as fact, not fortune: *"Barovia keeps what it takes close to its heart."*
-5. **Hook out.** Eva, the tower of the dead, and Strahd's remark all point her away from the road. She will want the crags. Let her want it; Stage 3 is where she gets it.
+1. **Strahd's greeting (played in Session 8).** The log records Strahd referring to Elga's master as bold and Elga directly questioning him. Do not treat the planned "lantern for lost things" line as dialogue that occurred unless the log is amended.
+2. **The March of the Dead (played in Session 9).** The party witnessed the procession. The Urn must glow while undead are within 300 feet; Arc C includes the warning. The log does not establish a Passing attempt, strands toward the castle, or any other Urn effect beyond the required glow, nor whether the glow was communicated at the table.
+3. **The Dancing Fire (played in Session 9).** Elga took part in the Game of Stories. Her fixed backstory says Ferd dreamed of people dancing and cursing the Great Guide. Do not say the Vistani cursed the Dark Lord, or that the fire confirmed or mirrored Ferd's dream. The optional Arc C tie-in does not establish that Elga shared the dream or that the Vistani answered it in play.
+4. **Madam Eva (played in Session 8).** Elga asked who the black figure was; Eva gave an improvised answer that included *"Barovia keeps what it takes close to its heart."* This was not a logged question about the Urn's lost souls and does not establish their destination. The current Arc C offers other optional answers only if Elga asks; do not treat those as information she has received.
+5. **Hook out.** The crags and the Urn's lost souls remain open threads, not choices or knowledge to assume for Elga. Let her decide what to pursue if the opportunity arises.
 
 ### Stage 2: The Choir Has Names (Act II)
 
@@ -99,7 +100,7 @@ Ferd held souls because he could not bear to lose them, and accidentally built t
 
 *Question: what does she do when the door is only open if she turns the key Strahd gave her?*
 
-- **Arc P, the Heart tower.** She hears voices she knows: the souls her Urn carried on arrival, drawn here. The Heart is immune. She can only speak to them and promise. She also sees Ven geometry in the crystal.
+- **Arc P, the Heart tower.** If the destination of the Urn's lost souls has been established as the Heart, she may hear their voices there. Otherwise, do not place those souls in the Heart by default; their destination remains open. Any voices or Ven geometry encountered here must not be treated as proof of that unresolved destination. The Heart is immune. She can only speak to established souls and promise.
 - **Rahadin's Challenge.** When the choir surges (his Psychic Scream or equivalent), her reaction can seize one bound soul (Religion check; DC by Affinity tier). On success the soul enters the Urn, Rahadin staggers, and the Sanctum seal cracks. He knows what she did; from now on he hunts her.
 - **Arc Q, the Abbot.** She holds the Abbot's soul steady while the Icon of Dawn's Grace works. A hold used to heal, in contrast to Ferd's and Strahd's hold used to keep.
 
@@ -108,7 +109,7 @@ Ferd held souls because he could not bear to lose them, and accidentally built t
 *Question: can she forgive him, and let go of the Priory?*
 
 - With the seal cracked, Vane and Theresa can receive their Passing rites. This is the emotional release the brethren's plea in Visit 1 set up; it does not send them beyond the Mists.
-- **Ferd's confession (see [Silent Cloister](silent_cloister.md)).** The dream connects to the Vistani fire, but what Ferd believed it meant and why he sent Elga remain undecided. Do not assume he knowingly sent her to murder innocent people; his motive must make sense to him without treating her protection as justification for killing. The rune's origin is also unresolved. He teaches her the **Rite of Unbinding** while still bound.
+- **Ferd's confession (see [Silent Cloister](silent_cloister.md)).** Current DM preference is the refined Option C in Elga's concept: Ferd conflated the image of dancing Vistani at a fire with a separate feeling of evil. The dream itself describes the people as cursing the Great Guide. The source of the separate feeling, Ferd's exact motive, and what he believed the command meant remain open. Do not turn the Vistani into an objective threat or absolve Ferd of acting on an unverified vision. The rune's origin is also unresolved. He teaches her the **Rite of Unbinding** while still bound.
 - **Choice.** Perform the Passing for him (a meaningful farewell, not escape from Barovia), keep him as a voice in the Urn (the Warden's path; the Burden peaks), or refuse him. All valid.
 - **The Sanctum's vessels** stay safe in the vault as an ark until the Mists lift.
 
@@ -117,7 +118,7 @@ Ferd held souls because he could not bear to lose them, and accidentally built t
 - **Arc R.** Kasimir joins and asks Elga to free his dead. Rahadin becomes a shared enemy.
 - **Arc S.** Khazan's note ("Why?") is answered. Agni's Panacea needs her. Optional: if Patrina's hilt is found, Elga holds the means to Pass Patrina and end Kasimir's hope of restoring her.
 - **Arc T.** Rahadin's Vengeance is the payoff. She Unbinds the choir, freeing the dusk elves from Rahadin's anchor; their Passing rites are meaningful but cannot carry them beyond the Mists. Kasimir is present.
-- **Arc U.** The Rite becomes the counter-liturgy. Used as a channeled action, it breaks the Heart's hold and frees the souls inside, including hers, from that anchor. They remain within Barovia while the Mists hold; after Strahd falls and the Mists dissipate, she can shepherd them to Kelemvor. Strahd asks again.
+- **Arc U.** The Rite becomes the counter-liturgy. Used as a channeled action, it breaks the Heart's hold and frees any souls established to be inside it from that anchor. The Urn's lost souls are included only if their presence in the Heart is established; otherwise their destination stays open. Freed souls remain within Barovia while the Mists hold; after Strahd falls and the Mists dissipate, she can shepherd them to Kelemvor. Strahd asks again.
 - **Epilogue.** She closes the Ledger (see below), reconsecrates the Cloister as the first house of the reformed Ven, and shepherds the Sanctum's souls.
 - **Optional big swing (decide later).** Unbinding as the one tool that could free Tatyana's soul from the Dark Powers' claim.
 
@@ -160,7 +161,7 @@ Ferd held souls because he could not bear to lose them, and accidentally built t
 1. **Rune origin (unresolved).** Possibilities: an accidental byproduct of the Convergence; a countermeasure Ferd planned before the rite; a ritual Ferd made after arriving in Barovia; or an intervention by someone/something else (Vistani, Madam Eva, the Mists, the hags, or another source). Do not present any as fact yet.
 2. **Can souls escape Barovia? (decided).** No, not while the Mists remain. Passing and Unbinding have real local effects but do not deliver souls to Kelemvor. The exact post-Passing fate of an unanchored soul can remain mysterious until play reveals it.
 3. **Where the Urn's lost souls went (unresolved).** The Heart is the simplest option; scattering them through Barovia is also appealing. Keep both open until a later clue or choice makes one fit better.
-4. **Ferd's culpability and motive (unresolved).** The dream connects to the Vistani fire. Do not assume Ferd knowingly sent Elga to kill innocents. Decide what he believed, what danger he thought he saw, and why he gave that order; his rationale may explain his choice without absolving its consequences. Protection alone is not sufficient justification.
+4. **Ferd's culpability and motive (partly open).** The DM's preferred direction is the refined Option C in Elga's concept: Ferd conflated the image of dancing Vistani at a fire with a separate feeling of evil. The fixed dream says the dancers appeared to curse the Great Guide. The source of the evil feeling, Ferd's exact motive, and what he believed his command required remain unknown. Do not substitute Option A as the recommendation or turn the perceived threat into objective Vistani wrongdoing; Ferd remains accountable for acting on an unverified vision.
 5. **Strahd's offer (decided).** Sincere. Strahd is not known to be a liar, so he honors the terms he actually offers; do not turn the bargain into a hidden trap. State the terms clearly enough for Elga to make an informed choice.
 
 ## Monastery Event Summary (DM Notes)

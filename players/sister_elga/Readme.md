@@ -26,6 +26,7 @@ These documents are intended to evolve as the campaign develops.
 - [DM Plans](dm_plans.md): Plans for incorporating the player's backstory into the campaign.
 - [Rahadin](rahadin.md): Notes on possible connections between Rahadin's history and powers, Sister Elga's abilities, and the church's history.
 - [The Silent Cloister](silent_cloister.md): The lost monastery in Barovia, including its history, layout, NPCs, and encounters.
+- [Personal Antagonists and the Hidden Network](../../_other/story_concepts/Personal%20Antagonists%20and%20the%20Hidden%20Network.md): Exploring DM-only concept to consult when developing personal arcs and antagonists.
 
 ## DM-only
 
