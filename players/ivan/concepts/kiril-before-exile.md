@@ -1,7 +1,7 @@
 ---
 status: exploring
 player: ivan
-updated: 2026-11-22
+updated: 2026-11-30
 ---
 # Kiril: Before the Exile
 
@@ -195,7 +195,7 @@ The full moon came and passed. At dawn, the clan gathered in human form, watched
 
 That night, Kiril confronted Ivan in private. In the moonlight, his eyes held an unnatural malevolence.
 
-“I have made an alliance with Strahd,” Kiril told him. “Give up your claim to lead the pack, or I will bring his wrath down upon them.”
+“I have made an alliance with Strahd,” Kiril told him. “Unless you willingly surrender your claim to leadership and leave, Strahd will bring his wrath down upon the pack.”
 
 He told Ivan he had to leave that same night. If he returned or told the pack about the deal, Kiril would carry out his threat.
 
@@ -221,4 +221,8 @@ Kiril remained. The letter would tell the clan one story. What he would tell the
 > - The lead and first negotiation are proposals. Kiril neither takes a brew nor pledges himself in this scene. Any later brew's effects are narrative, not a new stat block or a rule that an inherited werewolf must consume a humanoid to shift.
 > - In this revised discovery, the stranger escapes and does not identify a pack, Strahd, or a witch. His private account is that he killed the scout after being confronted while hunting; the scout had followed signs of him beyond the perimeter. Kiril did not witness the killing. Since this is not a full-moon night, the transformed stranger must be a born lycanthrope or an infected werewolf who has embraced the curse; which is undecided. The encounter, the scout's death, and what the two ordinary hunters do with their knowledge are proposals. This differs from the killed, informative stranger and Inner Circle hunters in [Clan Lore](../clan_lore_dm.md#7-kirils-discovery) and [The Wolfir Heir](wolfir-heir.md); those plans need adaptation if this version is chosen.
 > - Kiril makes a genuine alliance and threat. Strahd's precise role in influencing him is intentionally unresolved; Ivan's conviction is not presented as proof of a particular mechanism. No personal meeting with Strahd or knowledge of the private ultimatum is assumed.
-> - Skennis still favors Ivan before the exile. The mutable pre-exile endorsement in [Clan Lore](../clan_lore_dm.md) conflicts with this reconstruction and needs adaptation if the concept is adopted. The clan's response and migration remain open in [The Wolfir Heir](wolfir-heir.md).
+> - Skennis still favors Ivan before the exile in this proposed reconstruction. [Clan Lore](../clan_lore_dm.md) leaves his public response to Kiril's succession unresolved; do not treat either response as established. The clan's response and migration remain open in [The Wolfir Heir](wolfir-heir.md).
+
+## Decision
+
+On 2026-11-30, the DM requested a wording correction to preserve the ultimatum in Ivan's fixed backstory: Kiril threatens Strahd's wrath unless Ivan surrenders his leadership claim and leaves, demands he leave that night, and threatens him if he returns or tells the pack. The scene remains exploratory; no other proposed events or outcomes were chosen.

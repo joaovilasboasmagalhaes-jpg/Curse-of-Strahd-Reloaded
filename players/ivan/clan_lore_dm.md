@@ -50,7 +50,7 @@ The wards are weakening because Strahd severed the old connection between the Hu
 
 ## 3. Strahd's Knowledge and Relationship to the Clans
 
-Before Kiril's pledge, Strahd's knowledge of the southern branch is old and incomplete; he may consider it extinct or unimportant. Kiril's offer changes that. Through a brief report relayed by Ludmilla, Strahd learns that Clan Venatricho exists, comes from the southern woods, and has distinct customs and inherited lycanthropy. He has not met Kiril personally and does not receive the clan's full Wolfir-Huntress history or family roster.
+Before Kiril's pledge, Strahd's knowledge of the southern branch is old and incomplete; he may consider it extinct or unimportant. Kiril's offer changes that. Through a brief report relayed by Ludmilla, Strahd learns that Clan Venatricho exists, comes from the southern woods, and has distinct customs and inherited lycanthropy. This report is DM-only: Strahd did not reveal it to Ivan at the Session 8 crossroads. He has not met Kiril personally and does not receive the clan's full Wolfir-Huntress history or family roster.
 
 At the Session 8 crossroads, Strahd has had little contact with Kiril and is occupied with punishing the village of Barovia, Osric, and other concerns. After his meeting with Madam Eva, he begins paying closer attention to the werewolves. He knows Kiril pledged loyalty, but has not yet established his usefulness through sustained service. Strahd does not know Ivan or Skennis by name as members of Clan Venatricho, nor that they are Kiril's family. He cannot identify Ivan as Wolfir by supernatural detection.
 
@@ -78,19 +78,19 @@ His greatest mistake was waiting too long to tell Ivan. He thought the truth wou
 - **Old Skennis Petrovich:** Former leader of Clan Venatricho. He preserved the hidden history and trained Ivan to succeed him.
 - **Martha Petrovich:** Ivan, Emil, and Kiril's deceased mother. Her deathbed promise remains Ivan's central moral obligation: protect his brothers and do not let the Mists divide them.
 - **Ivan Petrovich:** Eldest son and intended successor. His inherited lycanthropy is currently suppressed by starvation, trauma, and exile.
-- **Kiril Petrovich:** Middle son. He discovered the northern pack, accepted corrupted power, and forced Ivan into exile.
-- **Emil Petrovich:** Youngest son. He was Ivan's closest confidant and later resisted Kiril after Ivan's departure.
+- **Kiril Petrovich:** Ivan's younger brother. He discovered the northern pack, accepted corrupted power, and forced Ivan into exile.
+- **Emil Petrovich:** Ivan's younger brother and closest confidant, who later resisted Kiril after Ivan's departure.
+
+The player-authored sources disagree about the relative order and ages of Emil and Kiril. Session 10 prep says to ask Rui; do not select an order or reconcile the ages in these plans.
 
 Petrovich is the fixed campaign surname for Ivan's brothers. Do not treat the source surnames Stoyanovich and Toranescu as their alternate identities unless the DM explicitly adopts that choice.
-The relationships, ages, and roles above follow Ivan's fixed backstory. Source-derived identities and histories for characters with the same names are not separate canon and apply only where adapted to this family.
+Use only the family relationships established by Ivan's fixed backstory; do not infer relative sibling order or ages where the player-authored sources conflict. Source-derived identities and histories for characters with the same names are not separate canon and apply only where adapted to this family.
 
-## 6. The Huntress and the Fane Naming Problem
+## 6. The Huntress and the Fane Accounts
 
-The campaign's DM canon identifies the Huntress's sacred place as the **Forest Fane at Yester Hill**. The southern clan's oral tradition uses older and less precise language, and some clan records call it the "Mountain Fane" because they associate the Huntress with the mountain ranges and the old hunting grounds.
+Campaign sources call the Huntress's sacred place the **Forest Fane at Yester Hill**. Ivan's fixed backstory calls it the **Fane of the Mountain**; his player-facing additional information also remembers the Forest Fane while saying its exact location is lost and the elders disagreed about the Huntress's fate. Session 10 prep explicitly leaves this for Rui to clarify.
 
-This is a naming error preserved by centuries of oral transmission, not a second Huntress fane. Ivan can sincerely remember the name he was taught without that memory establishing the Fane's true location.
-
-The player-facing material should not be silently rewritten. If this distinction becomes relevant in play, it can be revealed as a fragment of lost or corrupted clan history.
+Do not label one account a mistake, decide whether these names refer to the same place, or plan a correction/reveal for Ivan before that clarification. Preserve the campaign's terminology in DM notes while keeping Ivan's established knowledge unresolved.
 
 ## 7. Kiril's Discovery
 
@@ -114,11 +114,11 @@ Strahd awakens after the failed rebellion from the Village of Barovia. Around th
 
 Kiril consumes humanoid flesh and accepts the witch's corruption. He becomes stronger, more resilient, and increasingly unstable.
 
-Skennis then begins behaving strangely. Whether he is charmed, threatened, or sacrificing his authority to protect the clan remains unresolved. Publicly, he supports Kiril's succession.
+Skennis then begins behaving strangely. Whether he is charmed, threatened, or sacrificing his authority to protect the clan remains unresolved. Do not treat public support for Kiril's succession before Ivan leaves as established; Ivan's fixed account does not settle Skennis's public response.
 
-Kiril privately confronts Ivan. He does not tell Ivan about the northern pack or the full truth of his bargain. He tells Ivan only that Strahd's attention has turned toward the clan and that resistance will bring its destruction.
+Kiril privately tells Ivan that he has made an alliance with Strahd and threatens to unleash Strahd's wrath on the pack unless Ivan willingly surrenders his claim to leadership and leaves. He demands that Ivan leave that same night and threatens to carry out the deal if Ivan returns or tells the pack. Do not replace this fixed ultimatum with a different challenge-or-exile choice.
 
-Kiril offers Ivan a false choice: challenge him and endanger the clan, or leave and allow the clan to survive. Ivan chooses exile and writes the letter that makes his departure appear voluntary.
+Ivan chooses exile and asks to write a letter explaining a lie they concoct; Kiril agrees. Ivan leaves that night. The letter makes his departure appear voluntary.
 
 At this point, the southern clan remains unified. No ordinary member knows what has truly happened.
 
@@ -134,11 +134,11 @@ The southern clan is absorbed into the northern den:
 
 - Skennis is imprisoned and starved.
 - Emil resists Kiril and is defeated.
-- As of Session 8, Emil has not been taken to Castle Ravenloft. Whether, when, and how Kiril transfers him there remains undecided until after the session.
+- Emil had not been taken to Castle Ravenloft by the Session 8 crossroads. Whether, when, or how Kiril later transfers him there remains undecided; do not assume he becomes Strahd's prisoner.
 - Zuleika is imprisoned in Mother Night's shrine.
 - Some southern werewolves submit willingly; others obey from fear or confusion.
 
-By the time Ivan reaches Barovia, he does not know that his clan has moved north or that Skennis is alive. Emil's present location and later fate are not yet known to Ivan or established as Ravenloft imprisonment.
+By the time Ivan reaches the caravan on the road, he does not know that his clan has moved north or that Skennis is alive. Emil's present location and later fate are not yet known to Ivan or established as Ravenloft imprisonment.
 
 Weeks before any of this, while the northern pack still roamed freely beyond the Mists during Strahd's slumber, **Ravka Ashclaw** led one of its routine raids beyond the valley and destroyed the shadar-kai village of Ashcairn — the home of Caspian, another player character. The identity of the northern pack's leader at the time is not needed here. Ravka had no connection to Kiril's later coup, but backed it once Strahd's awakening recalled the pack home. See [Caspian's DM Plans](../caspian/dm_plans.md) for the full detail; this is the DM's tie between Ivan's and Caspian's backstories, revealed together at Arc L.
 
@@ -147,11 +147,11 @@ Weeks before any of this, while the northern pack still roamed freely beyond the
 These remain intentionally unresolved until they become useful in play:
 
 - Did Strahd ever learn the exact location of Clan Venatricho?
-- Was Skennis charmed, threatened, or acting according to a hidden plan when he endorsed Kiril?
+- If Skennis endorsed Kiril at any point, was he charmed, threatened, or acting according to a hidden plan?
 - How much of the southern clan's history survives in the hidden vault?
 - Did any southern werewolves resist Kiril openly after the move?
 - Does the northern pack believe Kiril is their true leader, or merely Strahd's appointed intermediary?
-- Can the old wards be restored without fully reconsecrating the Forest Fane?
+- Which Fane traditions and locations are connected to the old wards, and can those wards be restored without full reconsecration? Keep this open pending Rui's clarification of the Fane accounts.
 
 ## 11. Source Adaptation: Ivan's Backstory
 

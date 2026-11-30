@@ -5,67 +5,67 @@
 
 ## Arc Spine
 
-**Theme: division and return.** Martha's last words to her sons were "Do not let the Mists divide you." Ivan's exile was meant to prevent a division and caused one. His instinct is to protect people by leaving, hiding, and carrying the truth alone. He first has to choose his family over his fear; later, he can choose to restore the Huntress's bond with the land. The arc's final personal goal is not simply defeating Kiril or retrieving the spear, but deciding what Ivan will do with the inheritance those acts recover.
+**Theme: division and return.** Martha's last words to her sons were "Do not let the Mists divide you." Ivan's exile was meant to prevent a division and caused one. His instinct is to protect people by leaving, hiding, and carrying the truth alone. The arc can ask whether he still wants to protect his family at a distance or stand with them; later, he may choose whether to contribute to the Huntress's bond with the land. The arc's personal payoff is not simply defeating Kiril or retrieving the spear, but the choices Ivan makes about the inheritance those events place before him.
 
 - **Wound:** He ran, and the people he ran for believe he is a coward.
 - **False belief:** Protecting people means disappearing. He is not a leader. Infected werewolves are beyond saving and should be avoided.
 - **Table evidence (Sessions 2-7):** He buries the natural dead with care (Rose and Thorn), wants to destroy what he reads as unnatural (Walter, Doru), and after sparing Doru told the party "This is the last time you make me do something like this."
-- **What he learns:** The divided can be reunited. Mercy and purity are not opposites. A leader stands with the pack and tells it the truth. His family's gift is not only a private bloodline or a lost custom; it can help heal the Huntress's wounded relationship with Barovia.
-- **End state:** He accepts responsibility by choice. He may become a leader of his people, but his defining act is helping restore a living bond between the Huntress, her Wolfir, and the land.
+- **Possible growth:** Ivan could discover that division need not be permanent, that mercy and purity are not opposites, and that leadership can mean standing with the pack and telling it the truth. His family's gift may have a role in the Huntress's wounded relationship with Barovia.
+- **Possible end state:** Ivan may choose to accept responsibility or lead his people, but neither leadership nor participation in restoring the Huntress's bond is required for the arc or campaign to resolve.
 
 Ivan learns the lore in pieces. The Reveal Ledger at the end of this document tracks what he knows at each point; check it before moving a reveal earlier.
 
 ## Stages
 
-1. **Hunted** (Arc C): a direction and the first sign that home is tied to the valley's werewolves.
-2. **The First Moon** (Act II): his people are close, and his lie has a cost.
-3. **Pilgrimage** (Act III opening): he stands where his father said the Huntress was wronged, and Krezk shows him the curse is not one thing.
-4. **Kin** (Arcs L to P): he finds his family and chooses mercy where he once chose distance.
-5. **Alpha** (Arc Q): he faces Kiril and speaks to the pack.
-6. **Heir of the Huntress** (Arc T and Epilogue): he offers his Wolfir bond in the reconsecration of the Forest Fane. This deepens and empowers the ritual but is not required for the party to reconsecrate the Fanes.
+1. **Hunted** (Arc C, played in part): Ivan met Strahd under a false identity, heard his personal reading, and received the party's Tarokka clue to the Forest Folk and the sun's token. None of these reveals the family's present location.
+2. **The First Moon** (Act II): follow uncertain signs and rumors without assuming they identify Ivan's clan.
+3. **Pilgrimage** (Act III opening): he follows the Huntress's story through the campaign's locations, while the relationship between his Fane accounts remains open; Krezk shows him the curse is not one thing.
+4. **Kin** (Arcs L to P): he may find his family and decide what distance, mercy, or responsibility mean to him.
+5. **Alpha** (Arc Q): he may face Kiril; the outcome and any response to the pack remain open.
+6. **Heir of the Huntress** (Arc T and Epilogue): if Ivan chooses, he may offer his Wolfir bond during the Forest Fane's reconsecration. This can deepen the ritual but is not required for the party to reconsecrate the Fanes.
 
 ## Stage 1: Hunted (Arc C)
 
-Ivan starts Suppressed and unable to shift, with no idea where his clan is. Rahadin's sniff in Arc B told him the castle noticed him. This stage gives him a direction, not answers.
+Ivan starts Suppressed and unable to shift, with no idea where his clan is. Rahadin's sniff in Arc B told him the castle noticed him. The Arc C scenes below that already happened must be run from their logs, not from superseded prep.
 
-- **C2b, Strahd's greeting.** Strahd does not recognize Ivan as a member of Clan Venatricho and must not use the superseded "your line survives" greeting. He greets Ivan from the party's introduction and what his spies observed. Strahd knows Kiril pledged loyalty and has received a brief report of his southern origin, but has had little contact with him. If Ivan identifies Kiril as his brother or raises the clan, Strahd can acknowledge only that limited report; he does not know Ivan or Skennis are members or relatives. He does not automatically detect Wolfir or lycanthropy. Use the Ivan-specific disrespect lines in Arc C only if Strahd has learned Ivan is local; otherwise use the standard outsider lines.
-- **C4b, Eva's epithet.** Give Ivan an epithet that is true but opaque, such as "the wolf who shut the door behind him."
-- **C4d, Van Richten's manuscript.** It describes only infected werewolves. Ivan can say what it leaves out without saying how he knows.
-- **C4f, the Tarokka.** The Five of Swords reads "a den of wolves in the hills overlooking a mountain lake. The treasure belongs to Mother Night." Ivan hears Mother Night, not the Huntress, and can reasonably assume an infected pack that is not his own. Let him assume it.
-- **C4b/f, the Seeker's signs.** Eva's easy fondness for Muriel and her reading of the wolf-den card hint that the old faith's stories are connected to living people. Do not explain the Huntress's place in Eva's history here.
-- **C7a, the watching wolves.** Ivan alone can read the two larger wolves on the crag: paired lookouts, upwind, on high ground. That is Venatricho outpost craft, not feral behavior.
-- **C11, the Werewolves' Hunt.** The two dead werewolves bear fresh bite-scars, so they were infected recently, and they hunt as trained hunters. Optional: one wears a rough vertical line of blood on the brow, a corrupted version of Ivan's own Blood Rite. Someone is teaching infected werewolves his clan's customs.
+- **C2b, Strahd's greeting (played).** Ivan changed his appearance, introduced himself as Boris, and the party supported the claim that he was a Barovian townsman. Strahd said he would investigate further. Do not replay the superseded "your line survives" greeting or treat Strahd's private report about Kiril and Clan Venatricho as information he disclosed to Ivan. Strahd does not know Ivan or Skennis are members or relatives, and does not automatically detect Wolfir or lycanthropy.
+- **C4b, Eva's personal reading (played).** Ivan asked whether Strahd was responsible for what happened to him and received the answer, “She lent him strength; he swore the oath; one lord now holds the branches both.” This fragment does not confirm the extent or mechanism of Strahd's influence, or tell Ivan where his family is.
+- **C4d, Van Richten's manuscript (played).** It describes only infected werewolves. Use the Session 9 log for what Ivan and the party said or inferred; do not make his response automatic.
+- **C4f, the shared Tarokka reading (played).** The Five of Glyphs, the Druid, says: “On an old hill where the dead sleep beneath the roots, the Forest Folk keep the sun's token. Let the ravens guide you there.” The broad clue points to the Forest Folk at Yester Hill and the *Holy Symbol of Ravenkind*. Its exact location and custody, how the Forest Folk acquired it, when and how the party can recover it, and what replaces the werewolf-den reward and oath are still to be designed (Session 10 prep, Q011). Do not use the old wolf-den/Mother Night clue or treat the Symbol as the den's reward.
+- **C4b/f, the Seeker's signs.** The clues are already played; use the Session 8/9 logs and distinguish Ivan's interpretations from what Madam Eva revealed. Do not add a new explanation of the Huntress's place in Eva's history.
+- **C7a, the watching wolves.** If the scene occurs, Ivan may recognize the two larger wolves' paired, upwind, high-ground positioning as resembling learned outpost craft. It does not by itself establish their identity or prove his clan's location.
+- **C11, the Werewolves' Hunt.** Treat any fresh bite-scars as evidence of wounds only; they do not establish when the lycanthropy was acquired or that anyone is teaching the clan's customs. The vertical brow-mark is optional. Do not imply a teacher, recent infection, or link to Ivan unless separately established.
 
 Ivan already buried Rose and Thorn and later chose to spare Doru. Build on those played moments, not over them: he has demonstrated that he can honor the dead and make a hard choice to protect someone he distrusts. Let the pack notice this slowly, through reactions to his rites and his decisions, rather than telling him what his growth means.
 
 ## Stage 2: The First Moon (Act II, Neyavr 2 to 9)
 
-- **Arc E, Lake Baratok.** Ivan catches pine-resin smoke and old Venatricho trail-signs: the false trails and decoy camps he was taught to lay. His clan is here, in the country the Tarokka tied to Mother Night. He cannot find the den without a stakeout and a plan, but he now knows it exists.
-- **Optional Arc E change, Zsolt and Mathilda (E7).** If you want an earlier personal encounter, make the two werewolves members of Clan Venatricho. Mathilda, the quiet one, was one of the hard instructors who trained Ivan; Zsolt has accepted Kiril's new direction, while Mathilda has not. Her first words could echo his lie: "You wrote that you weren't ready." This reveals that the clan is in the west before Arc L, so use it only if you want to move that discovery earlier. Otherwise keep E7 as written and let it provide rumors only; Ivan's clan location remains unknown until Arc L.
-- **Arc E, rumors.** Kasimir's and Szoldar's "new, harsher alpha" now lands on a name Ivan already suspects.
+- **Arc E, Lake Baratok.** Ivan may notice pine-resin smoke or trail-signs resembling the false trails and decoy camps he was taught to lay. These signs alone do not prove his clan is nearby, identify the den, or connect it to the shared Tarokka reading, which pointed to the Forest Folk and the sun's token.
+- **Optional Arc E change, Zsolt and Mathilda (E7; unchosen).** If later adopted, this could make the two werewolves members of Clan Venatricho. Mathilda, the quiet one, could be one of Ivan's hard instructors; Zsolt could have accepted Kiril's new direction while Mathilda has not. Her first words might echo his lie: "You wrote that you weren't ready." This would reveal a clan connection before Arc L, so do not assume it or use these details unless the DM chooses this optional change. Otherwise keep E7 as written; Ivan's clan location remains unknown until later evidence.
+- **Arc E, rumors.** Kasimir's and Szoldar's reports of a "new, harsher alpha" do not establish that the figure is Kiril or that the southern clan is with the pack. Keep the optional E7 change unchosen; if it is later adopted, adapt the timing and reveal accordingly.
 - **Arc H, the first full moon (Neyavr 8).** A forced change without Emil beside him. Whether it is his first away from family depends on when the exile happened relative to the Octyavr 22 moon, which is yours to set. The change breaks through suppression: the blood still answers. It falls on the night of the Ethereal Plane ritual, so decide how to stage it (see Open Decisions).
-- **Arc I, Krezk and Berez.** Ivan smells the curse on Baron Dmitri, who is hiding it. Baba Lysaga catches Ivan's scent and treats it as a joke ("another of that boy's litter"); she confirms only that a wolf came begging for Strahd's favor and she gave him a gift. If Ivan is offered the Abbot's cure for lycanthropy, he refuses: "never deny the night" is one of his clan's taboos.
+- **Arc I, Krezk and Berez.** If the relevant scenes occur, Ivan may notice Baron Dmitri's curse, and Baba Lysaga may recognize his scent and joke about “another of that boy's litter.” She confirms only that a wolf came begging for Strahd's favor and received a gift. If Ivan is offered the Abbot's cure, leave his response to the player; “never deny the night” is a clan taboo, not a predetermined choice for Ivan.
 
 The Act II question is not yet "will Ivan lead the clan?" He still has no evidence that his people are nearby. It is whether he will act on what the signs suggest, and whether he can treat unfamiliar lycanthropes as individuals rather than as a category he was taught to fear.
 
 ## Stage 3: Pilgrimage (Act III opening, Arcs J and K)
 
-- **Arc J, the Huntress's monument and Yester Hill.** Ivan recognizes the neglected wolf monument as a remnant of his faith. At the hill, Kavan's ghost confirms that the Huntress's Fane is the Forest Fane and tells where the spear lies (King Dostron's tomb). This makes the Ravenloft heist Ivan's mission as well as Emil's rescue. Kavan also establishes that Strahd's corruption of the land is ongoing, not only a historical wound. If a PC holds the *wolf's tooth*, Kavan recognizes it as the Huntress's.
+- **Arc J, the Huntress's monument and Yester Hill.** Ivan may recognize the neglected wolf monument as a remnant of his faith. Kavan can share the campaign's account of the Forest Fane and the spear's location (King Dostron's tomb), but do not frame this as correcting Ivan's account or establish how the “Fane of the Mountain” and “Forest Fane” relate before Rui clarifies the player-authored versions (Session 10 prep, Q012). The Ravenloft heist may connect to the spear, but do not make it Ivan's required mission. Kavan can also establish that Strahd's corruption of the land is ongoing, not only historical. If a PC holds the *wolf's tooth*, Kavan may recognize it as the Huntress's.
 - **Arc J, the Whispering Wall.** Ivan's clan believes natural-dead children of the Huntress return to the Wall, and that Martha is there. Strahd invites the party in to face visions of their deepest desires. The module makes the Wall the Devourer's corpse, so whether Ivan's vision of his mother is real or bait is an open decision. The test is whether he can walk away from his dead, not combat.
-- **Arc K, Krezk.** The silver shackles in the cottage basement and Ilya's story show Ivan a boy of thirteen who was lied to, then killed his sister on his first moon. Ivan knows the training Ilya never had.
+- **Arc K, Krezk.** The silver shackles in the cottage basement and Ilya's story show Ivan a boy of thirteen who was lied to, then killed his sister on his first moon. Ivan may recognize the control and training Ilya lacked; leave what Ivan says or offers to the player.
 
 ## Stage 4: Kin (Arcs L to P)
 
 ### Arc L: The Den of Wolves
 
-By now Ivan knows the den exists, that his clan is in it, and that Kiril leads. The den confirms and complicates that: Skennis is alive and a prisoner, Emil is in Ravenloft, and a second clan exists. It is also the first major revelation of Caspian's backstory: this is the pack whose raiding party destroyed his home village of Ashcairn. See [Caspian's Campaign Integration](../caspian/dm_campaign_integration.md) for how the two reveals should share the scene without competing for focus.
+By now Ivan may have learned that a den exists and that his clan is in it; whether he knows Kiril leads depends on what clues and optional scenes were used. The den can reveal Skennis's status and the existence of a second clan. Emil's location after Kiril defeated him remains undecided; do not assume he is in Ravenloft or promise an Arc P encounter until his whereabouts are designed. The *Holy Symbol of Ravenkind* is no longer the werewolf den's established reward: its exact location and custody, recovery, and the den's replacement reward/oath remain open in Session 10 prep, Q011. The den is also a major revelation of Caspian's backstory: this is the pack whose raiding party destroyed his home village of Ashcairn. See [Caspian's Campaign Integration](../caspian/dm_campaign_integration.md) for how the two reveals should share the scene without competing for focus.
 
 - Bianca recognizes Ivan as Kiril's brother and becomes emotionally conflicted rather than simply treating him as another intruder.
 - Skennis recognizes Ivan by scent and voice. His reaction should be immediate, but his first priority is getting Ivan to understand that the exile was not what it appeared to be.
 - Skennis can reveal that Kiril discovered a forbidden part of their history, manipulated the clan, and moved them north after Ivan left.
 - Skennis should not explain every unresolved detail. His memory, starvation, and fear leave room for uncertainty about whether he was charmed, threatened, or attempting to protect Ivan when he supported Kiril.
 - Zuleika can explain Emil's perspective: Emil believed Ivan abandoned the family, but resisted Kiril after Ivan's departure.
-- The *Holy Symbol of Ravenkind* remains the immediate reason to cooperate with Zuleika. Rescuing Emil becomes Ivan's personal reason to accept the oath.
+- Adapt Zuleika's offer, the oath, and any replacement reward to the approved Symbol relocation before running the den. Do not assume the source oath or reward. Any personal reason Ivan has to accept an offer remains his choice.
 - Ilya is the Doru test again, with Ivan's own kind. Ivan is now the one best placed to argue for a cursed child and the only one who can teach him control. Let Ivan decide whether to begin; it starts what Emil continues in the Epilogue.
 - Ezmerelda's Black Terror story at the L3a campfire is told in front of Ivan. See Open Decisions.
 
@@ -75,9 +75,8 @@ If Emil's later disposition places him in Castle Ravenloft before Dinner with th
 
 ### Arc P: Ravenloft Heist
 
-- Ivan encounters Emil in Castle Ravenloft's dungeons.
-- Their scene should focus first on the emotional damage caused by the false farewell letter, then on Emil's imprisonment and Kiril's betrayal.
-- Emil does not need to know every detail of Kiril's bargain. He can confirm what he witnessed and identify which parts remain uncertain.
+Emil's post-defeat whereabouts are undecided. If later plans place him in Castle Ravenloft, Ivan may encounter him there; do not treat that rescue or location as established. If they meet, their scene can address the emotional damage caused by the false farewell letter and Emil's account of what he witnessed, while leaving uncertain what he could not know.
+
 - The *Spear of the Huntress*, also called *Bloodthorn* in the old histories, is the ancestral relic connected to the Wolfir and Kavan's corruption of the Huntress's gift. Kavan already told Ivan where it lies (Arc J). Once the Huntress blesses it, it grants *hunter's mark* without concentration, which pairs with Ivan's Prey; if Ivan presents it to her in Arc T, play that as his moment.
 
 ## Stage 5: Alpha (Arc Q)
@@ -90,27 +89,27 @@ If Ravka Ashclaw survived Arc L, she makes her last stand here alongside Kiril, 
 
 His transformation into the mutant lycan represents the final defilement of inherited Wolfir power through hunger, coercion, and Strahd's influence.
 
-After Kiril's death, Ivan may perform the Law of the Clean Kill and place stones over his brother's eyes. This gives Kiril a final human moment without excusing what he did.
+Do not predetermine Kiril's death or reconciliation. If Kiril dies, Ivan may choose whether to perform the Law of the Clean Kill and place stones over his brother's eyes; that possibility gives him room for a final human moment without excusing Kiril's actions.
 
-The encounter triggers as written (the Symbol, or failed scent-masking) or because Mathilda reported Ivan in Arc E.
+The source encounter's Symbol-based trigger depends on the still-pending relocation and redesign of the Symbol/reward (Session 10 prep, Q011); do not assume that it applies. Reassess it after that design. Other triggers remain conditional on the source encounter and any optional Arc E decision actually used.
 
-Split the module's pack-choice speech: Emil addresses the northern pack members who followed him, and Ivan addresses the southern clan members who knew him. What Ivan says to them is his first act as the leader he did not want to be.
+Do not assume Ivan gives a speech, takes leadership, or decides the pack's future. If the scene gives him a chance to address the southern clan, leave what he says and whether he accepts responsibility to the player; Emil's role and any address to the northern pack also depend on his whereabouts and choices.
 
-Kiril's flesh is humanoid, and clan law forbids feeding on it, so Ivan can only take the half-value hunting ritual to convert his Hunt Points. Let his brother's corruption and his own mechanic rhyme.
+Use Ivan's current [Hunt Point rules](werewolf_details.md) as written: a Hunt ends when Prey is reduced to 0 hit points or otherwise incapacitated; after combat, feeding on slain Prey for 1 minute converts the full table amount, while the 10-minute ritual converts half, rounded down. Either conversion must occur within 24 hours. Do not require Kiril to die, dictate whether Ivan feeds, or add a special rule for Kiril's flesh. Any cultural tension around the choice remains open.
 
-After Kiril falls, the first decisions fall to Ivan: Skennis's last days, Bianca, the surviving southern clan, and whether the rest of the pack can be redeemed.
+If Kiril dies, decisions about Skennis, Bianca, the southern clan, and the rest of the pack may follow. Present them as situations and leave Ivan's responses and leadership choices to the player.
 
 ## Stage 6: Heir of the Huntress (Arc T and Epilogue)
 
 ### Arc R: Trials of the Mountain
 
-Soldav is the first community Ivan has met that shares his faith. Burebis and the Mountain Folk confirm what Kavan told him: the Huntress's Fane is the Forest Fane at Yester Hill, not a "Mountain Fane." Ivan is corrected by people who mean it kindly. If a PC holds the *wolf's tooth*, Burebis recognizes it.
+Soldav may be the first community Ivan has met that shares his faith. Burebis and the Mountain Folk can describe their account of the Huntress's Fane. Do not script a correction of Ivan's “Fane of the Mountain” or decide whether the names refer to one place before Rui clarifies the player-authored accounts (Session 10 prep, Q012). If a PC holds the *wolf's tooth*, Burebis may recognize it.
 
 ### Arc T: The Three Fanes
 
 The party's existing Arc T route remains complete without Ivan: the necessary relationships are healed, the enchanted gems are recovered and buried, and the Fanes can be reconsecrated. Ivan is not a key the party must bring or a substitute for another character's quest.
 
-If Ivan is present, give him an optional but consequential role at the Forest Fane. The living Wolfir bloodline is a connection the original ritual does not require, but the Huntress can use it as an additional channel. Ivan chooses to run a Hunt around the stones, naming or marking a willing Prey and refusing to let the Hunt become a slaughter. The spear answers his call; this is the point where its blessing and his custom become one.
+If Ivan is present, he may be offered an optional, consequential role at the Forest Fane. The living Wolfir bloodline is not required by the existing ritual; any additional role, including whether to run a Hunt, is for the player to choose. Do not make the spear's response or a lasting benefit automatic.
 
 On success, the Huntress's spirit can manifest more clearly through the Fane and briefly contest Strahd's claim. A modest payoff could suppress one Forest-Fane benefit Strahd would otherwise wield in the final confrontation, or give the party one clear opening against it. If Ivan is absent, declines, or the party has not recovered the spear, the standard gem-and-quest reconsecration still succeeds; the Huntress is weaker or less present, but the campaign proceeds.
 
@@ -137,36 +136,38 @@ If Strahd is defeated and the Fanes are restored, Ivan and Emil may help rebuild
 
 | Where | Ivan learns | Still withheld |
 | --- | --- | --- |
-| C2 | Strahd has a brief report that Kiril pledged loyalty and came from Clan Venatricho; he does not recognize Ivan as a member | What Strahd learns after Eva's reading and as he pays more attention to the werewolves |
-| C4f | A den of wolves serving Mother Night lies by a mountain lake | Whose den |
-| C7a, C11 | Someone is making infected werewolves and teaching them clan craft | Who |
-| Arc E | Rumors point to a new alpha and increased aggression; if the optional Zsolt/Mathilda change is used, Ivan learns his clan is with the pack | Otherwise, clan location and Kiril's role remain unconfirmed |
+| C2 (played) | Ivan disguised himself as Boris; Strahd said he would investigate further | Strahd's DM-only report that Kiril pledged loyalty and came from the southern clan was not revealed; he does not know Ivan's or Skennis's connection |
+| C4b (played) | Eva's personal answer: “She lent him strength; he swore the oath; one lord now holds the branches both” | The extent and mechanism of influence; the family's location |
+| C4f (played) | The Forest Folk at an old hill keep the sun's token; the broad clue points to Yester Hill and the *Holy Symbol of Ravenkind* | Exact location/custody, acquisition, recovery, and the werewolf-den reward/oath redesign (Session 10 prep, Q011) |
+| C7a, C11 | The scene may offer observations about wolves and their tactics | Fresh wounds do not prove recent infection or a teacher; the optional brow-mark is not proof of a link |
+| Arc E | Rumors mention a new, harsher alpha; optional E7 could move a clan connection earlier if later chosen | Without that optional adaptation, clan location and Kiril's role remain unconfirmed |
 | Arc I | Kiril bargained with Lysaga for a gift | What it was and the price |
-| Arc J | His father's teaching confirmed at the place; the Fane's real name; her spear lies in Dostron's tomb | What reconsecration needs |
-| Arc L | Skennis lives; a second clan exists; Emil is in Ravenloft | The full schism history; Skennis's reason |
-| Arc P | Emil's account of the exile's aftermath | Kiril's full bargain |
+| Arc J | Kavan may share the campaign account of the Forest Fane and the spear's location in Dostron's tomb | How that account relates to Ivan's “Fane of the Mountain” knowledge; what reconsecration needs |
+| Arc L | The den may reveal Skennis's status and the second clan | Emil's whereabouts after his defeat; the full schism history; Skennis's reasons |
+| Arc P | If their paths bring them together, Emil may share what he witnessed after the exile | Whether he is in Ravenloft; Kiril's full bargain |
 | Arc Q | Kiril's side | Strahd's long-term interest |
-| Arc R | The Mountain Folk know the old faith and confirm the Huntress's Fane | What the Huntress will ask of him |
+| Arc R | The Mountain Folk may share their account of the old faith | How their account relates to Ivan's Fane knowledge; what the Huntress may ask of him |
 | Arc T | Ivan can freely choose to join the Forest Fane's reconsecration | His role is optional; the party's ritual does not depend on him |
 
 ## Open Decisions
 
 - **Full moon against the Arc H ritual (Neyavr 8).** Options: he changes at moonrise and enters the Ethereal Plane as a wolf whose scent works on spirits, giving him a role against Leo Dilisnya; or the change is a short scene earlier that evening. Avoid leaving him behind. Decide how much control he keeps (his notes say he recognizes friends).
 - **Zsolt and Mathilda as clan members.** Optional and not yet canon. If used, it moves "the clan has gone west" from Arc L to Arc E. Decide whether inherited clan members' bites spread the curse.
-- **The Black Terror.** Ezmerelda's attacker raided beyond the Mists two years ago, but Kiril only changed three months ago and the southern clan cannot cross the Mists. Either the Black Terror was a northern hunter Kiril replaced, or Arc L and Arc Q stop having Ezmerelda recognize Kiril.
-- **Emil and Zuleika.** Arcs I and K say Zuleika left Krezk 13 to 14 years ago, and she is Dmitri's elder sister (he has a 13-year-old son). Emil's player-authored profile says he is 19, but the revised memory says he was already 21 two summers before exile. His present age needs clarification; neither age can be assumed to reconcile the source relationship or its chronology. Adapting the relationship requires edits to those arcs as well as Arc L, or another relationship such as mentorship.
+- **Black Terror.** The campaign sources give conflicting two-year and five-year accounts for the Black Terror/Ezmerelda history. Keep the discrepancy unresolved; do not decide whether the accounts describe the same werewolf or alter either account in these plans.
+- **Emil, Kiril, and Zuleika.** Player-authored material conflicts on Emil's age (19 versus already 21 two summers before exile) and on the relative order of Ivan's two younger brothers. Session 10 prep says to ask Rui; do not select an age or sibling order. Arcs I and K also place Zuleika as Dmitri's elder sister and give her a departure 13–14 years earlier; adapt those relationships and dates only after the open player facts are clarified.
 - **The *wolf's tooth*.** Does any PC hold it? If Ivan does, Arcs J, R, and T pay off.
 - **The Whispering Wall.** Ivan's clan believes their dead go there; the module makes it the Devourer's corpse. Decide whether that belief is a corrupted memory, a trap, or true.
+- **The Fane accounts.** Ivan's player-authored material uses both “Fane of the Mountain” and “Forest Fane” while leaving location or tradition uncertain. Session 10 prep says to ask Rui. Do not label one account wrong, decide whether they name one site, or script a correction before he clarifies.
 - **Optional Forest-Fane payoff.** Choose one modest effect if Ivan participates: suppress one Forest-Fane ability Strahd would use, or grant the party one opening against his connection. Do not make his absence prevent reconsecration.
 
 ## Implementation Checklist
 
 - [ ] Keep all definitive clan history in [Clan Lore](clan_lore_dm.md).
-- [ ] Next session (Arc C): prepare Strahd's greeting for Ivan, Eva's epithet, the C7a posture, and the optional brow-mark at C11.
+- [ ] Arc C's C2/C4 scenes have been played; follow the logs rather than the obsolete greeting, epithet, and wolf-den clue. Preserve the C11 wound/mark guidance above if that encounter is still ahead.
 - [ ] Revise Arc L so Emil is not described as Skennis's chosen heir unless that decision is deliberately changed later.
 - [ ] Revise Arc L so Kiril is not described as an infected werewolf if the inherited Wolfir lineage remains canon.
 - [ ] Prepare Bianca's recognition of Ivan.
 - [ ] Prepare Skennis's reunion scene with incomplete but meaningful revelations.
-- [ ] Prepare Emil's prison conversation for Arc P.
+- [ ] Decide whether Emil's post-defeat whereabouts place him in Ravenloft before preparing any Arc P prison conversation.
 - [x] *Bloodthorn* enters the heist through Kavan in Arc J.
 - [ ] Decide the optional Forest-Fane payoff for Ivan's participation; keep the reconsecration available without him.

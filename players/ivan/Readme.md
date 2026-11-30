@@ -31,6 +31,7 @@ This DM-only document contains mutable plans for connecting Ivan's backstory to 
 
 - [Clan Lore](clan_lore_dm.md): Mutable DM canon for the two clans, their secrecy, Strahd's limited interest, Skennis's ward plan, family history, and Ivan's exile.
 - [Campaign Integration](dm_campaign_integration.md): Mutable campaign-facing consequences, arc hooks, revelations, and implementation notes.
+- [Personal Antagonists and the Hidden Network](../../_other/story_concepts/Personal%20Antagonists%20and%20the%20Hidden%20Network.md): Exploring concept to consult when developing personal arcs and antagonists.
 
 ## DM-only
 

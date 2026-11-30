@@ -1,7 +1,7 @@
 ---
 status: exploring
 player: ivan
-updated: 2026-11-21
+updated: 2026-11-30
 ---
 # Concept: The Wolfir Heir
 
@@ -10,15 +10,15 @@ updated: 2026-11-21
 
 ## Idea
 
-Ivan begins as an exiled son following signs that his family has been drawn into the werewolf conflict. He gradually uncovers the Wolfir history his clan preserved imperfectly, reunites with his family, and decides whether to accept responsibility for what remains. The Forest Fane offers a later culmination: Ivan can contribute his inherited bond to the Huntress in an optional rite that strengthens the party's effort to undo Strahd's control, but the campaign's Fane quest remains completable without him.
+Ivan begins as an exiled son following signs that his family has been drawn into the werewolf conflict. He may uncover the Wolfir history his clan preserved imperfectly, reunite with family, and decide whether to accept responsibility for what remains. The Forest Fane offers a later possible culmination: Ivan can contribute his inherited bond to the Huntress in an optional rite that strengthens the party's effort to undo Strahd's control, but the campaign's Fane quest remains completable without him.
 
 Ivan's [player profile](../player_profile.md) records observations but no confirmed player preferences. This direction reflects the DM's current goals, not an assumption about what the player enjoys.
 
 ## Arc beats
 
-1. **Hunted, Arc C:** Strahd notices Ivan; Eva and the werewolf clues point toward a den without revealing his family's fate.
+1. **Hunted, Arc C:** Ivan met Strahd under a false identity, heard Eva's personal answer about the witch, oath, and two branches, and received the played Tarokka clue to the Forest Folk and the sun's token. The clue does not reveal his family's fate or location.
 2. **Signs of home, Acts II-III opening:** Lake Baratok traces, the full moon, Krezk's werewolf family, Yester Hill, and Kavan's history connect Ivan's experience to the valley's divided lycanthrope traditions.
-3. **Kin, Arcs L-P:** Ivan finds Skennis and learns the clan was moved after his exile; he can rescue Emil and recover the Spear of the Huntress.
+3. **Kin, Arcs L-P:** Ivan may find Skennis and learn the clan was moved after his exile. Emil's whereabouts after Kiril defeats him remain open; any later reunion or rescue depends on where Emil is placed. The Spear of the Huntress is a separate possible lead.
 4. **Alpha, Arc Q:** Ivan confronts Kiril and chooses what to tell the southern clan. He may accept leadership as a responsibility, not a birthright he must obey.
 5. **Heir of the Huntress, Arc T/Epilogue:** Ivan may voluntarily run a Hunt at the Forest Fane, letting the Huntress use his Wolfir bond as an additional channel against Strahd's control. The party can still reconsecrate the Fanes if Ivan is absent or declines.
 
@@ -26,17 +26,17 @@ Ivan's [player profile](../player_profile.md) records observations but no confir
 
 This fills the gap between the southern clan's discovery of the northern pack and Kiril's rise to power. The sequence below is a proposal for the DM, not established canon until chosen.
 
-At the Session 8 crossroads, Strahd has had very little contact with Kiril. His attention has been occupied by punishing the village of Barovia, Osric, and other concerns. After his meeting with Madam Eva, he will begin paying closer attention to the werewolves, but the extent and consequences of that shift are for the DM to decide after this session.
+At the Session 8 crossroads, Strahd had had very little contact with Kiril. His attention had been occupied by punishing the village of Barovia, Osric, and other concerns. After his meeting with Madam Eva, he could begin paying closer attention to the werewolves, but the extent and consequences of that shift remain for the DM to decide.
 
 1. During his unauthorized hunt, Kiril encounters and kills a northern werewolf, learning that the northern pack serves Strahd. Skennis confirms the discovery but withholds the full history and location.
 2. After Strahd awakens, Kiril seeks Baba Lysaga and makes a bargain: she grants him corrupted power, and he pledges himself to Strahd. The exact channel and content of that pledge are undecided. Ludmilla could relay a brief report, but there has been no established detailed interview or personal meeting between Strahd and Kiril.
 3. Strahd may later investigate Kiril's origin, command, numbers, territory, loyalty, and military use. He may ask whether the southern clan's distinct customs or inherited lycanthropy connect to the Fanes. These are future questions, not information he has already collected. Kiril knows only fragments of the clan's older history and could not give Strahd the full Wolfir-Huntress account. Strahd would care about family ties only if they affected succession, loyalty, or leverage.
-4. Back home, Kiril privately reveals his alliance and threatens Ivan with Strahd's wrath against the clan. He demands Ivan leave that night and threatens the clan if Ivan returns or exposes the deal. Ivan asks to write the false farewell letter, and chooses exile to protect the clan.
+4. Back home, Kiril privately reveals his alliance and gives the ultimatum recorded in Ivan's fixed backstory: Strahd's wrath will fall on the pack unless Ivan willingly surrenders his claim to leadership and leaves. He demands Ivan leave that night and threatens the clan if Ivan returns or exposes the deal. Ivan asks to write the false farewell letter, Kiril agrees, and Ivan leaves. Do not substitute another choice or threat.
 5. Only after Ivan leaves does Kiril claim full authority and move the entire southern clan north under false pretenses. He reveals the northern pack after the clan leaves home and forces its absorption.
-6. Emil has not been taken to Castle Ravenloft by the Session 8 crossroads. After this session, decide whether and when Kiril sends him there, and whether Strahd personally learns anything from the transfer. His defeat by Kiril is in the existing clan plan; his whereabouts after that are not established as Ravenloft.
-7. By Session 8, Strahd knows Clan Venatricho exists and that Kiril came from the southern woods, based on a brief report relayed through Ludmilla. He may know Ivan's name from spies, but does not know Ivan belongs to the clan or is Kiril's brother. Do not use Arc C's *"Your line survives"* greeting unless Ivan first gives Strahd a basis for that conclusion; Strahd does not automatically detect Wolfir or lycanthropy. After this session, decide what Strahd learns as he turns more attention toward the werewolves.
+6. Emil had not been taken to Castle Ravenloft by the Session 8 crossroads. Whether, when, or how Kiril later transfers him there, and whether Strahd learns anything from a transfer, remain undecided. His defeat by Kiril is in the existing clan plan; his whereabouts after that are not established as Ravenloft.
+7. By Session 8, Strahd knew Clan Venatricho existed and that Kiril came from the southern woods, based on a brief report relayed through Ludmilla. This report was not revealed to Ivan at the crossroads: Ivan disguised himself as Boris, the party called him a Barovian townsman, and Strahd said he would investigate further. Strahd does not know Ivan belongs to the clan or is Kiril's brother, and does not automatically detect Wolfir or lycanthropy. Do not replay Arc C's superseded *"Your line survives"* greeting or treat the private report as player knowledge.
 
-Still for the DM to decide after Session 8: what Kiril's pledge to Strahd involved and how it was conveyed; how closely Strahd investigates Kiril and the southern clan; what Strahd learns about the clan's origin and its possible connection to the Fanes; and if, when, and how Emil becomes Strahd's prisoner.
+Still for the DM to decide: what Kiril's pledge to Strahd involved and how it was conveyed; how closely Strahd investigates Kiril and the southern clan; what Strahd learns about the clan's origin and its possible connection to the Fanes; and if, when, and how Emil becomes Strahd's prisoner.
 
 ### Working story: the migration, from Kiril's side
 
@@ -48,10 +48,10 @@ Still for the DM to decide after Session 8: what Kiril's pledge to Strahd involv
 #### Fixed player knowledge and limits
 
 - **Skennis and succession:** Skennis trained and favored Ivan, offered him succession, and saw him as the clan's shield against Kiril's volatility. Ivan did not accept or refuse. Keep that intact through his departure; do not make Skennis publicly endorse Kiril over Ivan beforehand. The Inner Circle chooses the leader: Ivan is the intended successor, not an automatically appointed alpha. What Skennis does after the letter and why are open.
-- **Kiril and exile:** Kiril is Ivan's brother and an inherited werewolf, not an infected outsider. His loyalty in Ivan's memories, jealousy, alliance with Strahd, threat, agreed false letter, and Ivan's departure that night all remain real. His unseen motives can add to these facts, not erase them or turn the alliance into a lie. Ivan is convinced Strahd influenced Kiril; the extent and mechanism remain open.
+- **Kiril and exile:** Kiril is Ivan's younger brother and an inherited werewolf, not an infected outsider. His loyalty in Ivan's memories, jealousy, alliance with Strahd, and actual ultimatum remain real: he threatened Strahd's wrath unless Ivan willingly surrendered his claim and left, demanded that Ivan leave that same night, and threatened him if he returned or told the pack. Ivan asked to write a false farewell letter, Kiril agreed, and Ivan left. His unseen motives can add to these facts, not erase them or turn the alliance into a lie. Ivan is convinced Strahd influenced Kiril; the extent and mechanism remain open.
 - **Wandering and the moon:** Ivan wandered alone for days, hunted when he could, and became depleted before reaching the caravan. All inherited clan members are compelled to change on a full moon, and recognize family even as animal instinct takes over. The example below places the extrapolated Octyavr 22 full moon **before** exile, avoiding an unrecorded lone transformation or a ruling that exhaustion cancels it. It is an illustrative date, not a confirmed account of what Ivan did on that moon.
-- **Faith and family:** Skennis taught Ivan about the Huntress, Strahd's desecration at Yester Hill and the fading bond. Do not have a later NPC reveal those facts as if Ivan had never heard them. His people's avoidance of infected werewolves, the 50-150-person hidden community, and its customs are established, not proof that every member has the same private reaction after the move.
-- **Player corrections and remaining questions:** Kiril is Ivan's younger brother and Emil is the youngest; the difficult moon at twelve is no longer described as Ivan's first; and the outpost no longer names Yester Hill. Emil's profile still says age 19, while the revised memory says he was already 21 two summers before exile. Its description of Emil's perspective also calls Kiril his younger brother. His age and that wording need Rui's clarification. The revised rescue describes ash-grey fur but also says Kiril stayed human; its opening image is ambiguous. See [Session 10 prep](../../../sessions/Session%2010/prep.md). Do not alter the player files to choose a resolution. The separate differences in Fane terminology and knowledge in [Clan Lore](../clan_lore_dm.md) and [Ivan's additional information](../extra_info.md) cannot be settled by declaring Ivan was never taught what his player-authored account records.
+- **Faith and family:** Skennis taught Ivan about the Huntress, the desecrated sacred circle atop Yester Hill, and the fading bond. Do not have a later NPC reveal those facts as if Ivan had never heard them. The player-authored material also uses both “Fane of the Mountain” and “Forest Fane”; keep their relationship and what Ivan understands about the Fane unresolved until Rui clarifies it (Session 10 prep, Q012). His people's avoidance of infected werewolves, the 50-150-person hidden community, and its customs are established, not proof that every member has the same private reaction after the move.
+- **Player corrections and remaining questions:** Ivan's two brothers are both younger than he is; the player-authored sources conflict on the relative order and ages of Emil and Kiril. Emil's profile says age 19, while the revised memory says he was already 21 two summers before exile; Emil's perspective also calls Kiril his younger brother. Session 10 prep says to ask Rui; do not choose an order or age. The difficult moon at twelve is no longer described as Ivan's first, and the outpost no longer names Yester Hill. The revised rescue describes ash-grey fur but also says Kiril stayed human; its opening image is ambiguous. See [Session 10 prep](../../../sessions/Session%2010/prep.md). Do not alter the player files to choose a resolution.
 
 #### Travel assumptions
 
@@ -149,12 +149,15 @@ Filled by the Integrator. Does not change any campaign file.
 - Does any player character hold the Wolf's Tooth relic?
 - How should the Neyavr 8 full moon overlap with Arc H's Ethereal Plane ritual?
 - Should Zsolt and Mathilda be southern clan members, moving that reveal into Arc E, or should the clan location stay unknown until Arc L?
-- Before Arc L is run, adapt its source-derived Emil/Kiril/Zuleika history (ages, leadership roles, relationships, and chronology) to fit Ivan's fixed backstory. Do not resolve the conflict by changing the backstory.
+- Ask Rui about the conflicting player-authored sibling order and ages before adapting Arc L's Emil/Kiril/Zuleika history. Do not choose an order or age or resolve the conflict by changing the backstory.
 - Adapt Arc L's source-derived account of Kiril being infected eleven years ago to the fixed player account that Kiril is Ivan's inherited-lycanthrope brother; do not make his lineage an open choice.
-- How does Ezmerelda's Black Terror, who attacked beyond the Mists two years ago, fit Kiril's recent history and the southern clan's isolation?
+- The campaign's Arc L and Arc Q accounts differ on whether the Black Terror history was five or two years ago. Keep this discrepancy unresolved; do not decide whether the accounts describe the same werewolf or change either account in this concept.
+- Where is Emil after Kiril defeats him? Leave it undecided until the DM chooses a placement; Arc P is not a guaranteed rescue.
 - Is the clan's belief that its dead return to the Whispering Wall literal, mistaken, or a belief the Dark Powers exploit?
 - What modest, optional benefit should Ivan's Hunt at the Forest Fane give the party?
 
 ## Decision
 
 No concept has been chosen. DM direction as of 2026-10-18: explore the staged family-to-Fane arc, preserving the Arc T ritual if Ivan is absent. Player-fit remains unconfirmed pending profile or DM guidance.
+
+On 2026-11-30, the DM requested continuity and agency corrections to this exploring concept and Ivan's mutable plans. The played C4f clue points to the Forest Folk and the sun's token; the Symbol's exact custody, recovery, and replacement den reward/oath remain to be designed. No optional E7 encounter, Fane interpretation, sibling order/age, Emil location, Black Terror reconciliation, Kiril outcome, or Ivan choice was selected. Status remains `exploring`; no campaign or session file was changed.
