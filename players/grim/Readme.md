@@ -22,6 +22,7 @@ These player-accessible documents record Grim's established background, knowledg
 This DM-only document contains mutable plans for connecting Grim's backstory to Barovian lore.
 
 - [DM Plans](dm_plans.md): Mutable DM canon for the Mist Creature's bargain, the fate of Milo, the Living Shadow, and the hag coven's role.
+- [Personal Antagonists and the Hidden Network](../../_other/story_concepts/Personal%20Antagonists%20and%20the%20Hidden%20Network.md): Exploring concept to consult when developing personal arcs and antagonists.
 
 ## DM-only
 

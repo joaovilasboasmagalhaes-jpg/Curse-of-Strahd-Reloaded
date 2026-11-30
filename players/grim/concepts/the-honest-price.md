@@ -1,7 +1,7 @@
 ---
 status: exploring
 player: grim
-updated: 2026-10-31
+updated: 2026-11-30
 ---
 # Concept: The Honest Price
 
@@ -178,7 +178,147 @@ How the kill and the pocket interact: if the coven dies early (F1), Milo's mind 
 
 **Free payoff in Arc U.** The Whispering Wall puts each player in a location built from their deepest desire, then turns it into their deepest fear. For Grim that is Will and Milo, then a nightmare version of them. It tests the arc's central question whichever option is chosen.
 
+## Vallaki and Berez workshop (2026-11-29)
+
+> [!info] Exploring, not integration
+> These opportunities remain in development, not approved campaign edits. The DM wants Morgantha as Grim's antagonist, dislikes an early deadly confrontation, and wants Stella's encounter to preserve the hag's power and mystery. The current decisions at the end of this note supersede older proposals that leave Milo undelivered or place him in the coven's sealed pocket.
+
+Grim has already heard Eva's reading pointing toward the drowned town and the hags. Morgantha has not yet been encountered in play. These are independent opportunities, not a required sequence: Grim can seek Berez directly, miss a clue, bargain, investigate, fight, or leave. If she finds and rescues Milo early, honor that success and let the story continue without an automatic recapture. His personality, exact circumstances, and response to Lysaga await the story the DM plans to request from Grim's player.
+
+### 1. The witch who left home: Fiona
+
+[Fiona](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20F%20-%20Lady%20Wachter%27s%20Wish.md) once stayed with Lysaga, whom she calls Lysa, and left to return to her own family. Lysaga treated that departure as betrayal. If Grim describes the woman in Eva's reading or asks about the swamp witch, Fiona could recognize her and, if willing, explain what she remembers of being in Lysaga's care.
+
+Fiona wants Vallaki and her children safe and seeks help against Izek; she may use the conversation to sound out the party, but need not demand his death in exchange for a basic warning. Grim can trust her, seek another source, or go straight to Berez. Fiona's account can foreshadow a possessive kind of care; she cannot know Milo's present situation merely because she knew Lysaga years ago. Lysaga's established hostility toward Fiona's name may matter if it comes up in Berez.
+
+**Knowledge question:** The DM asks whether Fiona would recognize Eva's description of a woman who nursed a prince. Fiona studied with Lysaga and learned of Strahd's legacy, but the sources do not explicitly say whether she learned Lysaga had been his nursemaid. That knowledge is plausible but not yet decided.
+
+### 2. A commission from Berez: the refugees
+
+**Proposed addition:** Wensencia, a Vallakian student of Lysaga, pays adult refugees to mend clothing for the Berez household. An order includes clothes for an adolescent boy; one worker may remember the details and, if the circumstances justify it, point the party toward Wensencia. If she has actually met Milo, Wensencia can confirm what she witnessed without knowing Grim's history.
+
+She seeks to serve Lysaga; the workers have their own reasons to value or distrust the income. Grim might question Wensencia, offer to help with a consenting worker's delivery, follow her, or seek Berez independently. Public interference could jeopardize the workers' arrangement. Decide how Wensencia travels, pays, collects the work, and identifies the boy before use; no delivery guarantees entry or access to Milo. This is a proposed link to the existing [refugee camp](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20H%20-%20The%20Lost%20Soul.md#h3a-inside-the-camp) and [Wensencia](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20I%20-%20The%20Walls%20of%20Krezk.md#i4a-approaching-the-ruins), not an established order.
+
+**DM concern:** It is hard to believe Grim would notice an ordinary order for a boy's clothes. The lead needs a credible reason to reach her and a reason for her to connect it to Milo; neither is settled.
+
+### 3. Morgantha offers to help
+
+If Grim learns enough to threaten Morgantha's cover and approaches her, Morgantha might offer useful information about the delivery in return for a limited period of silence. She wants to protect her business and resents her dependence on Lysaga; she does not regret killing Will. She can report that Milo was alive at delivery, not his present condition, and cannot speak for the Mists' bargain.
+
+Grim can negotiate, expose or attack her, seek evidence elsewhere, or leave. A deal could buy time for Morgantha to protect her operation; refusing may cost this source but not the rescue. Neither her survival nor Grim's revenge is guaranteed. This proposed later bargain does not replace Morgantha's composed first meeting in [Arc C](../../../Act%20I%20-%20Into%20the%20Mists/Arc%20C%20-%20Into%20the%20Valley.md#c9-old-bonegrinder).
+
+**DM concern:** Offering information makes Morgantha seem weak unless she has a credible underlying plan. Her specific objective, leverage and the advantage she expects from the offer need development; do not assume she volunteers help.
+
+### 4. Correspondence: the receipt for a child
+
+**DM interest:** The DM likes correspondence between the hags and Lysaga and wants documents developed. Messages could have traveled by magical means or constructs; the method, documents, authors, timing, and current locations remain open.
+
+One possible document is Lysaga's acknowledgment that she received Milo alive as tribute and an account of what protection or instruction the coven expects in return. Morgantha retains it to safeguard the agreement, not to guide Grim. A possible hiding place is the existing locked millstone compartment beside the coven contract at [Old Bonegrinder](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20H%20-%20The%20Lost%20Soul.md#h7a-raiding-the-windmill). Another document or witness could independently carry useful information if the first is missed or destroyed.
+
+Grim could seek, steal, negotiate for, or use the correspondence as leverage; it confirms what its author knew at the time, not Milo's present condition or the Mists' role. Work out why each letter survived, who delivered it, and how the party can discover it. The windmill contains no children during its Arc C appearance; Franz's children arrive on Arc H's timeline.
+
+**DM concern:** Morgantha is intended as Grim's personal antagonist, so avoid designing this lead around a deadly confrontation that ends their conflict early. The existing Arc H fight can still kill the coven; any redesign must offer fair alternatives without guaranteeing its survival.
+
+### 5. The girl behind the mirror: Stella
+
+[Stella](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20H%20-%20The%20Lost%20Soul.md) has seen a night hag near the refugee camp from the Ethereal Plane. If the party meets her and Victor and shares a useful description or other evidence, she could help them compare the hag with Morgantha's disguise. This connection is proposed, not automatic: Stella has her own urgent goal and knowledge, and her observation alone does not establish Morgantha's identity.
+
+Grim can investigate the peddler, help Stella and Victor, or prioritize Berez. Bringing this clue forward from Arc H requires checking timing and must not automatically start Franz's children's captivity early. In Victor's workroom, his undead cat and any nearby Erasmus can trigger Elga's Urn; determine their actual positions.
+
+**DM preference:** This connection makes the hag feel powerful and mysterious. Preserve that impression when developing it rather than later diminishing her to make an early confrontation easier.
+
+### 6. Ask the kidnapper to find him: Lysaga's scrying
+
+**DM interest:** The DM finds this intimidating and wants to develop it further. [Arc I](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20I%20-%20The%20Walls%20of%20Krezk.md#i4b-baba-lysagas-hut) already allows Lysaga to accept a comparable payment for a second *scrying*. If Grim requests a search for Milo before recognizing Lysaga's role, the witch must respond to a request that could expose her own household.
+
+Lysaga might refuse, offer a deal, deceive the party about what she is doing, or actually cast the spell; decide her response from what she knows, what Grim has revealed, and her motives. A genuine successful casting must show and sound like Milo's actual surroundings. The target's saving throw and the spell's normal limits still apply; Lysaga's own protection does not automatically protect Milo. The [2014 *scrying* text](../../../assets/references/rules/Player%27s%20Handbook.md#scrying) specifies a ten-minute casting time and concentration for up to ten minutes afterward.
+
+Grim can ask questions, negotiate, investigate, seek Milo directly, or withdraw. The party may never request the spell. Develop the household's layout and witnesses before using this opportunity, and do not invent a magical barrier merely to prevent an early rescue.
+
+**DM concern:** The scene's terror is appealing, but it may position Lysaga rather than Morgantha as Grim's antagonist. Their distinct roles and whether this scene still fits remain open.
+
+### 7. The rescue changes the story
+
+Lysaga has students, sentries, a hut and independent designs against the Keepers; getting Milo out can involve an audience, investigation, negotiation, stealth or a dangerous confrontation. Milo should have his own meaningful choices after his personality is developed with the player. A reunion can make room for grief for Will as well as relief.
+
+If Lysaga survives, decide her response from what she actually learns and her continuing goals; do not automatically recapture Milo. If Morgantha survives, Grim may still pursue Will's killer, and the coven's existing interest in Rahadin's soul can create a later intersection with Elga. Establish how the hags learn about Elga's work, and do not assume their ordinary soul bag can collect an entire freed choir. If either villain dies, their future operations end or change accordingly. Lysaga's later [Arc T retaliation](../../../Act%20IV%20-%20Secrets%20of%20the%20Ancient/Arc%20T%20-%20The%20Three%20Fanes.md#t2a-the-wizard-of-wines) is conditional, not guaranteed.
+
+### Shared connections and staging
+
+- **Agni and Vasili:** Milivoj's parents purchase Morgantha's pastries. The DM's [Agni concept](../../agni/concepts/vallaki-blood-research.md) proposes Vasili as their physician, but he does not automatically know the pastries' supernatural nature and has patient privacy to consider. Their stories intersect without merging Grim's missing-child search with Agni's treatment research.
+- **Arabelle:** Her search and her own choices remain important in their own right; she is not only a mirror for Milo.
+- **Senses:** When a scene is staged, check actual positions. **Agni's Blood Sense: check thirst stage/activation; tell the player if active** for eligible living creatures within 30 feet, including Milo if present, with their distances and entry/exit. **Elga's Urn glows: tell the player** if an undead creature is within 300 feet. Do not assign unmeasured distances or use either sense as an identity reveal.
+
+**Influence and transformation:** Washington Irving's *The Legend of Sleepy Hollow*, as summarized in the existing [source note](../../../.github/skills/creative-inspiration/references/legend-of-sleepy-hollow.md), suggests how different interested witnesses can shape a place's reputation. Fiona's and Wensencia's distinct experiences of Lysaga adapt that general mechanism to their own motives; the story's distinctive characters and plot are not imported.
+
+## Workshop direction: A son, a brother, and two bargains (2026-11-30)
+
+> [!info] Exploring, not integration
+> The DM likes this combined direction and asked to record it. The offers, confinement and routes below are a story design, not played events or approved campaign edits. Their details and mechanics remain open.
+
+**The conflict.** Lysaga has Milo hidden and difficult to reach in Berez. She empowered Kiril, whose own choices remain his; she does not automatically control him. Grim seeks Milo, and Ivan has reason to oppose the witch who helped Kiril. Either witch may try to exploit that tension, but neither character's response is predetermined.
+
+**Lysaga's offer: a son for exile.** If Lysaga learns who Ivan is and has reason to see him as a threat to Kiril, she can offer Milo's release in exchange for Ivan publicly recognizing Kiril's leadership and leaving his family alone. She seeks to protect an ally useful to Strahd, not merely to divide the party. Establish how she learns the family connection: Ivan's cover and private conversations do not automatically reach her. Her promise cannot guarantee Kiril's behavior, the clan's safety or Strahd's approval. A sincere accepted bargain must deliver what she actually promises.
+
+**Morgantha's offer: the way in.** Morgantha helped deliver Milo and, in this proposal, retained knowledge of a genuine route through Lysaga's protection. She cannot herself guarantee his release. To serve her own interests, she offers the route in exchange for an intact silverthorn collar and its key, intending to study Lysaga's craft and gain leverage. What the collar and key actually do, why Morgantha cannot obtain them herself, what the party can realistically acquire, and what Morgantha could do with them remain to be developed. Do not assume she already knows Ivan's identity, the Mists' bargain, or Milo's present condition without a source.
+
+**Collar workshop: study the lock (proposed, not chosen).** [Arc L](../../../Act%20III%20-%20The%20Broken%20Land/Arc%20L%20-%20The%20Den%20of%20Wolves.md#l4e-shrine-of-mother-night) establishes that Lysaga made collars for Kiril: they prevent a wearing lycanthrope's regeneration and transformation, and attempting to open one without its key endangers the wearer. Kiril holds the keys; [Arc Q](../../../Act%20III%20-%20The%20Broken%20Land/Arc%20Q%20-%20A%20Shining%20Beacon.md) specifies two, not a master key. The effect on Ivan's inherited Wolfir abilities needs its own ruling.
+
+Morgantha may want one empty, intact collar and its matching key to study Lysaga's craft and improve her own bargaining position. She could attempt to steal one herself, but prefers the party to bear the risk of antagonizing Kiril and potentially damaging her arrangement with Lysaga. Her Ethereal movement does not automatically make acquiring a collar and key safe; it is not blocked by a newly invented weakness. Give her a plausible source for knowing about the collars before she makes an offer.
+
+The party has independent reasons to reach the den and could learn about the collars there. They may negotiate, steal a key, or obtain it during a confrontation, then ask a freed wearer whether they may take the empty collar. An occupied collar is not required as payment. A key taken away may be needed by another prisoner; establish which key opens which collar rather than assuming either is universal. Morgantha gains a functioning restraint and an opportunity to study it, not automatic mass production, tracking or control over Wolfir.
+
+The offer needs a genuinely useful route to Milo, supported by a credible, recent source rather than a promise about his condition. The party may refuse or find him independently. If Milo is rescued before the den, the route loses its value and Morgantha must find another offer or pursue her goal another way. Alternatives worth considering are wanting the collar as evidence against Lysaga, or wanting it for an identified future captive; both need a concrete recipient or target and motive.
+
+**Proposed payoff: a snare for the choir.** Morgantha wants to study how the collar maintains a difficult-to-remove binding and adapt that principle into a new device to capture Rahadin's dusk-elf choir after it is unbound. The collar itself cannot trap souls, and acquiring one does not automatically give her a working device. Her existing soul leech remains aimed at Rahadin's own soul. Elga's Unbinding, or another viable means of severing the anchor, would have to free the choir before the proposed snare could attempt to seize it.
+
+The bargain can therefore connect Grim's search, Ivan's people and Elga's work: the party could trade the collar without knowing its intended use, investigate first, refuse, destroy it, or later discover and disrupt Morgantha's prototype. If she never obtains a collar, her other ambitions continue, but this particular research route may fail or change. Establish how Morgantha learns about Rahadin's binding and Elga's work, how her device would function, and fair ways to discover and stop it. An ordinary [night hag soul bag](../../../assets/references/rules/Monster%20Manual.md) holds only one eligible soul and cannot already collect the whole choir. This snare is an exploring invention, not an established item or rule.
+
+**Independent paths.** Milo is not irretrievably lost merely because Lysaga dies: her death may remove the easiest route or source of information, but difficult, discoverable alternatives must exist. Possible approaches include following a provisioner, finding confinement records, and investigating or breaching the hiding place. Determine a real location, its protections, clues and access before using them; these examples are not yet established. Milo can contribute clues or act on his own after his personality is developed with the player. An earned early rescue succeeds without automatic recapture.
+
+**Agency and consequences.** Grim and Ivan can share either offer, refuse, negotiate, investigate, rescue Milo, or act in another way. Cooperation can thwart the villains' attempt to divide them; a secret or betrayal is not required. Session 0 permits PvP only with the involved players' in-character consent. Check out of character whether both players welcome this kind of pressure without exposing the planned reveals. Neither villain's survival is guaranteed; their operations and the leads they leave behind respond to the party's choices.
+
+**Roles and continuity.** Morgantha caused Grim's loss and seeks to profit from her desperation; Lysaga controls the present captivity and has her own connection to Ivan. Morgantha's independent interest in Rahadin remains separate. [Arc H](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20H%20-%20The%20Lost%20Soul.md) currently permits a binding circle and a deadly fight against the coven. If this direction is integrated, any changes must give fair alternatives without protecting Morgantha from earned defeat. Earlier Dreaming Boy and mandatory late-reunion proposals do not apply.
+
 ## Test integration (dry run)
+
+### Vallaki focus: draft integration
+
+> [!info] Working draft
+> This focuses the current concept on the Vallaki part of Act II. It proposes edits and clues for discussion, not campaign changes or a required scene order. The older 2026-10-18 test below is retained as history; where it conflicts, use the later decisions and this draft.
+
+**Purpose.** Give Grim a reason to investigate both the swamp witch and the baker, and make Morgantha's child-taking and her connection to Lysaga something Grim can discover and act on. End Act II with actionable leads, not a required reunion or a guaranteed surviving enemy. Grim can go to Berez earlier if she chooses.
+
+**What is already known.** The text of Eva's reading describes a drowned town, the hands that marked Grim and took her boy, and a woman who nursed a prince. In Session 8, Grim asked for and received directions to the drowned town, paid attention to the mention of hags, and later shared her loss, deal and heart pouch with the party. She was confused by the reading's final verses and wanted to investigate the woman and the region's history. Do not assume she understood every line or asked Eva's separate questions about the kidnapper or bargain-maker. Session 9 ended with the party at Tser Pool; Morgantha has not been met in play.
+
+**Anchors and timing.** The next possible encounter is Morgantha at Old Bonegrinder on the road to Vallaki, then the refugee camp and town. Act II's default arrival is Neyavr 2, the feast is Neyavr 7, and the full moon and Stella ritual are Neyavr 8; these are campaign scheduling anchors, not guaranteed player choices. Arc H's Franz and missing children belong to its later timeline, not the Arc C visit. Old Bonegrinder is two hours from Vallaki by road. Berez is a separate possible destination; do not make a trip there or to the werewolf den a prerequisite for Vallaki's other stories.
+
+#### Threads to develop
+
+1. **The baker on the road - Arc C, C9.** Morgantha recognizes Grim, hides her surprise and tries to learn what Grim knows while protecting her disguise and business. Grim has not seen the coven's human forms and cannot identify her on sight. Her Living Shadow's proposed reaction is a warning to investigate, not proof of identity or a location signal. If challenged, Morgantha follows the existing parley and escape options; if ignored, she continues her business. Do not assume the Mists' bargain is known to her. **Proposed edit:** a short conditional Grim callout in [Arc C, C9](../../../Act%20I%20-%20Into%20the%20Mists/Arc%20C%20-%20Into%20the%20Valley.md#c9-old-bonegrinder).
+
+2. **What the pastries cost - Arc D, D2a, and the refugee camp.** Milivoj can already explain that his parents buy Morgantha's pastries and describe their effects. Refugees can also identify the peddler and her customers. This gives Grim a reason to find or question Morgantha again and lets Agni's proposed physician thread intersect without giving Vasili secret knowledge. It does not by itself prove the baker is a hag or reveal Milo. If Grim does not ask Milivoj, the camp remains an independent way to learn where the seller works. **Proposed edit:** a brief cross-reference in [Arc D, D2a](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20D%20-%20St.%20Andral%27s%20Feast.md#d2a-confronting-milivoj) and a timing-sensitive note in [Arc H, H3a](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20H%20-%20The%20Lost%20Soul.md#h3a-inside-the-camp); do not introduce Franz's later bargain early.
+
+3. **A woman called Lysa - Arc F, F2c.** If the topic arises, Fiona can describe the swamp mentor who sheltered her and resented her departure. This is a plausible, personal reason to talk about Berez and a possible warning about possessive care. **Open decision:** whether Fiona knows Lysa nursed Strahd and therefore recognizes that particular line of Eva's reading. She cannot know Milo is there without a separate source. A basic warning need not be contingent on killing Izek. **Proposed edit:** an optional answer in [Arc F, F2c](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20F%20-%20Lady%20Wachter%27s%20Wish.md#f2c-drinks-in-the-parlor).
+
+4. **The unseen hag and the stolen children - Arc H, H2-H3.** Stella has seen a night hag near the camp; Franz can later name Morgantha as the person who took Fyodor and Myrtle. These independent observations let the party connect the peddler to the haunting through investigation without Stella magically recognizing her disguise. Grim can help the children, pursue Milo, negotiate, or take another course; Franz, his sister and the children have their own needs and choices. Keep Stella's uncanny sight and Morgantha's menace intact. **Proposed edit:** a small Grim investigation cross-reference in [Arc H, H2-H3](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20H%20-%20The%20Lost%20Soul.md), without altering the established timing.
+
+5. **A record of tribute - Arc H, H7a.** Proposed correspondence in the millstone compartment: Morgantha keeps Lysaga's acknowledgement of a living boy delivered as tribute and the protection or instruction expected in return, as evidence of their arrangement. If the DM chooses to name Milo in it, that supports an actionable Berez lead; it cannot establish his present condition. The party could seek or obtain it through investigation, stealth, bargaining or victory. Decide why the document survived and how it was delivered. Also prepare a separate witness or household record, so killing or bypassing the coven cannot erase all routes to Milo. **Proposed edit:** the compartment in [Arc H, H7a](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20H%20-%20The%20Lost%20Soul.md#h7a-raiding-the-windmill).
+
+6. **A bargain, not a guarantee - Arc H and later.** The existing heartstone bargain concerns Rahadin's soul leech. The collar-for-access proposal is a distinct possible later offer, not an extra compulsory term or an available Vallaki item: the known collars and keys are tied to the werewolf den. Morgantha must first learn of them by a plausible channel, have useful information about Milo and judge the trade worth its risks. If the party reaches Berez or rescues Milo first, adapt or abandon the offer. If the party wins the existing binding-circle battle, respect that the coven can die; if the DM wants a different early encounter, design fair alternatives without guaranteeing survival. **Proposed edit:** conditional information and branch notes in [Arc H, H7](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20H%20-%20The%20Lost%20Soul.md#h7-old-bonegrinder), only after the bargain and encounter are developed.
+
+7. **Berez is an opportunity, not an act-ending gate - Arc I, I4.** If Grim asks Lysaga to scry for Milo, the witch must respond based on what she has actually learned. A genuine successful casting observes Milo's real surroundings; the caster, not automatically the party, sees the sensor's view. Lysaga may decline or deceive instead, and her own divination protection does not automatically protect Milo. Prepare the hidden location, a clear confinement mechanism and independent discovery/rescue routes before introducing a death-related loss of access. The later exile offer requires a credible way for Lysaga to learn Ivan's relationship to Kiril. **Proposed edit:** conditional material in [Arc I, I4b-I4c](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20I%20-%20The%20Walls%20of%20Krezk.md#i4b-baba-lysagas-hut).
+
+**Party and rules checks.** Keep Arabelle's own wishes central to her search in Arc E; do not make her an instrument of Grim's growth. Elga has her own Stella and Rahadin threads. In H1, Erasmus is a poltergeist: when Elga is within 300 feet, **Elga's Urn glows: tell the player**; also check Victor's undead cat and all other actual positions. For a scene involving Agni, **Agni's Blood Sense: check thirst stage/activation; tell the player if active** for eligible living creatures within 30 feet, including Morgantha if she enters range; determine actual distances and entry/exit when staging, without treating detection as identity. The [Dungeon Master's Guide, Social Interaction](../../../assets/references/rules/Dungeon%20Master%27s%20Guide.md#social-interaction) offers a published negotiation procedure using an NPC's attitude and motives; it does not force Morgantha or Fiona to agree.
+
+**DM decisions before integration.**
+- Does Fiona know Lysaga's nursemaid history, and what would she share with Grim?
+- What exactly do the coven-Lysaga letters say, who carried them, and what second source can substantiate Milo's delivery?
+- Where is Milo hidden, what makes access difficult, and what concrete alternatives remain if either witch dies?
+- What makes the coven a powerful continuing threat while Arc H remains fair and its outcomes consequential?
+- How does Morgantha learn of the collars and the choir, and is the collar bargain meant for Act II or a later opportunity?
+
+**Self-check:** Session logs remain unchanged; no campaign or player-plan file is edited. This draft uses the existing Act II schedule as conditional and treats the network, collar research, scrying outcome and individual scenes as unintegrated. The earlier DM plans that say Morgantha did not take Milo must be reconciled only if the DM approves integration. Separate continuity review has not been requested.
 
 **Run on 2026-10-18.** The Integrator and Continuity Reviewer reviewed this proposal without changing campaign files. The next player-facing lead is deliberately narrow: Madam Eva points Grim toward Morgantha, and Morgantha's reaction confirms that the lead is real without revealing Milo's location or the Mists' deal.
 
@@ -273,4 +413,14 @@ Grim gains a fair lead: a baker with a cart, met on the road to Vallaki, is some
 
 **Partial decision (2026-10-31):** The DM considers Grim's story from the original loss through the end of Arc C definitive for this concept. The hags who marked Grim are Morgantha's coven; they took Milo and killed Will as revenge. The Mists offered Grim a separate, honest bargain and gave her the pouch and Living Shadow, without promising a reunion; the hags do not know about the bargain. The coven's arrangement with Baba Lysaga is also definitive: they intend Milo as tribute and seek her protection from Strahd's notice and her rites. Lysaga accepts, while Morgantha privately resents submitting to her. In Arc C, Eva can point Grim toward the woman with the baker's cart, and Morgantha recognizes Grim, stays composed, and tests what she knows without revealing Milo's location or the Mists' bargain.
 
-This fixes the story direction and the Arc C setup, not every later beat. Whether Milo has already been delivered to Lysaga, the precise time gap, and the extent of Morgantha's probing beyond the established Arc C encounter remain open. The overall concept stays `exploring`; later arc choices are not final, and campaign files have not been updated.
+This fixes the story direction and the Arc C setup, not every later beat. At that point, whether Milo had already been delivered to Lysaga, the precise time gap, and the extent of Morgantha's probing beyond the established Arc C encounter remained open. The overall concept stays `exploring`; later arc choices are not final, and campaign files have not been updated.
+
+**Milo's location (2026-11-29):** The DM places Milo in Berez: the coven has already delivered him to Baba Lysaga. This fits Eva's reading. His exact situation and how he can remain present as a character are still to be developed. The DM will ask Grim's player for a story with Milo to better understand how he acts before deciding his response to Lysaga. The earlier undelivered-tribute and coven-held Dreaming Boy options are superseded; the concept remains `exploring`.
+
+**The heart (2026-11-29):** The DM recalls the intended answer as a real heart tied to Milo, but not the heart in his body and not a complete duplicate that mirrors it. Keep this direction open to revision. How it can truthfully be called "his heart" under the Mists' honest-bargain rule, and the precise limits of its bond, still need an answer. Do not treat its pulse as a compass or a measure of his condition.
+
+**Vallaki and Berez workshop (2026-11-29):** The DM likes all eight options and asks to record them. The coven-Lysaga correspondence and the possibility of requesting Milo's location through Lysaga's *scrying* are particularly promising and need further development; magical delivery and constructs are possible correspondence channels. No specific documents, delivery method, scrying outcome, scene order, or campaign integration has been chosen.
+
+**Workshop feedback (2026-11-30):** The DM wants Morgantha as Grim's antagonist and to avoid a deadly confrontation so early; her information offer needs an underlying plan. Stella's encounter should preserve the hag's power and mystery. The clothing lead needs a credible way to reach Grim, and the scrying scene's focus on Lysaga raises a question about antagonist roles. The Blinsky toy beat was removed from this concept at the DM's direction. Fiona's knowledge of Lysaga's nursemaid history remains to be decided.
+
+**Two bargains (2026-11-30):** The DM likes the combined workshop direction in which Lysaga holds Milo and may bargain for Ivan's renewed exile, while Morgantha may sell a route to him for a silverthorn collar and key. Difficult independent ways to rescue Milo must exist. The collar's workings and Morgantha's reason for needing the party are being developed; the concept remains `exploring`.
