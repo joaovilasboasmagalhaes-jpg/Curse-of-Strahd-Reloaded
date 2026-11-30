@@ -10,16 +10,16 @@ Caspian's personal story enters the campaign in stages, running parallel to Ivan
 1. Early wolf encounters read as *wrong* to Caspian — too disciplined, too coordinated for ordinary infected lycanthropes — without revealing why yet.
 2. Rumors in Vallaki connect recent werewolf aggression to a change in pack leadership, sharpening Caspian's hunt.
 3. Arc L reveals that the pack responsible for Ashcairn's destruction is the same one holding Ivan's family, and that Ravka Ashclaw personally led the raid.
-4. Arc L and Arc Q create a direct, ongoing tension between Caspian (who wants the pack destroyed) and Ivan (who wants his family saved).
-5. Arc L also reveals that some of Ashcairn's taken children survived, newly cursed — turning Caspian's fight with Ravka into a rescue against a ticking clock, not only a reckoning.
-6. Arc Q gives Caspian his reckoning with Ravka alongside Ivan's confrontation with Kiril.
-7. Arc S and the climax pay off Caspian's Shadowfell nature as something distinct from the werewolf plot entirely.
+4. Arc L may create tension between Caspian's pursuit of justice and Ivan's wish to save his family, depending on Caspian's choices. Do not assume Caspian wants the whole pack destroyed or force a conflict between the players.
+5. Arc L may reveal what became of Ashcairn's taken children; their survival, condition, and any cure remain unresolved rather than a predetermined ticking clock.
+6. If Ravka is alive and the party's choices bring them into conflict, a later confrontation can give Caspian a further reckoning. Do not reserve or force this outcome.
+7. Arc S and the climax could pay off Caspian's Shadowfell nature as something distinct from the werewolf plot, if that concept is retained.
 
 ## Act I: Early Foreshadowing
 
 ### Arc A: Escape From Death House
 
-- Death House sits on unusually thin, shadow-soaked ground. Give Caspian a brief, unexplained sensory beat here (a pressure behind the eyes, a taste of ash) — the first quiet hint of his [Shadowfell Resonance](dm_plans.md), well before anyone can connect it to anything.
+- Do not add or retroactively assign a Shadowfell-resonance beat in Death House. Session 2 records Caspian noticing a shadow move across a window, but does not establish a connection to this planned hook.
 
 ### Arc C: Into the Valley
 
@@ -30,7 +30,7 @@ Caspian's personal story enters the campaign in stages, running parallel to Ivan
 
 ### Arc E: The Missing Vistana
 
-- When Kasimir and Szoldar describe the pack's recent shift toward more aggressive, centralized behavior under new leadership, Caspian should seize on this immediately as the first real lead on Ashcairn's destruction — in contrast to Ivan, who receives the same information with dread rather than eagerness.
+- When Kasimir and Szoldar describe the pack's recent shift toward more aggressive, centralized behavior under new leadership, present it as a possible lead for Caspian to pursue. Do not prescribe his reaction; the same information may carry different stakes for Ivan.
 - Do not let this scene name Kiril or reveal the Petrovich/Venatricho history. It should read only as "the pack has a new, harsher leader."
 
 ## Act III: The Werewolf Climax
@@ -40,38 +40,37 @@ Caspian's personal story enters the campaign in stages, running parallel to Ivan
 This arc is the first major revelation for both Caspian and Ivan, and should be prepped as a single scene with two payoffs.
 
 - Caspian recognizes the den's territory, scent-markers, or captured plunder as matching what was taken from Ashcairn.
-- **Ravka Ashclaw** is present in the den (see [DM Plans](dm_plans.md)) and can be identified — by Caspian's own tracking, by a captive's testimony, or by her own boasting — as the raid's leader. She should not be shy about it; she is proud of what she did.
-- The den also holds Ashcairn's taken children, newly cursed with lycanthropy but not yet past their first transformation (see [DM Plans](dm_plans.md)). Finding them alive reframes the encounter: defeating Ravka before the next full moon is the surest way to lift their curse, giving Caspian a rescue to complete, not only a kill to make.
-- This creates the arc's central party tension: Caspian wants the pack (Ravka above all) destroyed outright, while Ivan is simultaneously discovering that this pack holds his father Skennis, his brother Emil, and the remnants of his own clan. Some of the werewolves Caspian wants dead are the very people Ivan is trying to save.
-  - Let the party navigate this rather than resolving it for them. Ravka herself is not sympathetic and can be a clean target for Caspian without forcing a fight against Ivan's family — but incidental pack members present in the den are a genuine point of friction.
-- Ravka should not die accidentally offscreen; reserve her for a personal confrontation with Caspian, ideally while Ivan is occupied with Skennis or Emil elsewhere in the den, so both payoffs can land without competing for the table's attention.
+- If Ravka is present and the party uncovers her role, she can be identified through Caspian's tracking, testimony, or her own words. Her presence and confrontation are not guaranteed; follow the party's choices and do not force a boss scene.
+- If the den holds any of Ashcairn's taken children, their survival, condition (including whether any curse took root), and possible cure remain unresolved (see [DM Plans](dm_plans.md)). The raid predates Strahd's awakening and Arc L follows multiple full moons, so do not assume a pre-first-transformation state or a ticking cure deadline.
+- This may create tension with Ivan, who is discovering that the den holds his family and clan, but do not assume Caspian wants the whole pack destroyed or decide how he responds to Ivan's family. Offer the competing stakes and leave the characters' choices to their players.
+- Do not protect Ravka from consequences or guarantee a later confrontation. Her fate should follow what happens in play; if she survives and the party pursues her, a later scene remains possible.
 
 ### Arc Q: A Shining Beacon
 
-- If Ravka survived Arc L, this is her last stand alongside Kiril. She should fight to prove herself to him one final time, giving Caspian the reckoning Arc L may have denied him.
-- Kiril's confrontation remains primarily Ivan's scene (per [Ivan's Campaign Integration](../ivan/dm_campaign_integration.md)); Caspian's role here is closing his own account with Ravka, not competing for Kiril's narrative focus.
-- If any Ashcairn children were rescued but not yet cured in Arc L, resolve whether the party found a way to lift their curse before the next full moon — this can land here or slightly earlier, but should not be left open indefinitely.
+- If Ravka survived Arc L and the party's choices bring them to her, she could appear alongside Kiril. Do not guarantee her survival, return, or a personal confrontation for Caspian.
+- Kiril's confrontation remains primarily Ivan's scene (per [Ivan's Campaign Integration](../ivan/dm_campaign_integration.md)). If Caspian and Ravka have a confrontation, it should not compete for Kiril's narrative focus.
+- If the children become part of play, let their circumstances and any possible response develop from what is established then. Do not impose a cure deadline or decide their fate in advance.
 
 ## Act IV: Secrets of the Ancient
 
 ### Arc S: A Sword of Sunlight (The Amber Temple)
 
-- The vestiges sense that Caspian already carries a shard of the Shadowfell in his blood and single him out with a more personal, more insistent temptation than the rest of the party (see [Shadowfell Resonance](dm_plans.md)). This is unconnected to Ravka or Ashcairn — it is about who Caspian is, not what happened to him.
+- If the [Shadowfell Resonance](dm_plans.md) is retained, the vestiges could offer Caspian a temptation related to his nature. Keep it as an opportunity, not a predetermined outcome or mechanical penalty.
 
 ## Climax & Epilogue
 
 ### The Grand Conjunction
 
-- Strahd's plan to tear the Mists open manipulates the same planar seam Caspian has lived beside his whole life. He should be the character who first notices something is wrong with the fabric of the Mists as the ritual nears completion, giving him a meaningful, non-combat way to help the party understand or disrupt it.
+- If the Shadowfell-resonance thread is retained, Caspian could have an opportunity to notice or respond to a disturbance in the Mists. Do not make him the only one who can act or the key the party needs to succeed.
 
 ## Implementation Checklist
 
 - [ ] Keep all definitive Ashcairn/Ravka history in [DM Plans](dm_plans.md).
 - [ ] Keep Caspian's and Ivan's early wolf-related foreshadowing threads separate through Act I and Act II.
-- [ ] Prepare Kasimir/Szoldar's rumor scene in Arc E to land differently for Caspian (eager) than for Ivan (dreadful).
-- [ ] Prepare Ravka's identification and confrontation in Arc L as a scene that runs alongside, not instead of, Ivan's family reveal.
+- [ ] Prepare Kasimir/Szoldar's rumor scene in Arc E as a possible lead for Caspian, while leaving his and Ivan's reactions to their players.
+- [ ] If Ravka is present in Arc L, prepare a possible way to identify her without requiring a confrontation or displacing Ivan's family reveal.
 - [ ] Decide whether incidental pack members create an active conflict between Caspian and Ivan during Arc L, or remain a background tension the players resolve themselves.
-- [ ] Prepare the rescued Ashcairn children as a ticking-clock objective in Arc L, and decide their fate (cured, lost, or left open) no later than Arc Q.
-- [ ] Prepare Ravka's return (or death recap) for Arc Q if she survives the den.
-- [ ] Prepare Caspian's personalized Amber Temple temptation in Arc S.
-- [ ] Prepare Caspian's Shadowfell-resonance beat for the Grand Conjunction climax.
+- [ ] If Ashcairn's children enter Arc L, decide only what is needed for that scene; keep their condition, cure, and fate open rather than imposing a ticking clock.
+- [ ] If Ravka survives the den, let her later role follow the party's choices; do not require a return in Arc Q.
+- [ ] If the Shadowfell-resonance thread is retained, consider a personalized Amber Temple temptation for Caspian.
+- [ ] If retained, consider an optional, non-exclusive Caspian contribution connected to the Shadowfell resonance at the climax.

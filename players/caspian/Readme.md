@@ -23,6 +23,7 @@ These DM-only documents contain mutable plans for connecting Caspian's backstory
 
 - [DM Plans](dm_plans.md): Mutable DM canon for Ashcairn, the Order of the Blades academy, the Northern Pack raid that destroyed Caspian's home, and the raid's leader, Ravka Ashclaw.
 - [Campaign Integration](dm_campaign_integration.md): Mutable campaign-facing consequences, act-by-act DM hooks, the shared throughline with Ivan's Arc L/Arc Q, and Ravka's boss encounter.
+- [Personal Antagonists and the Hidden Network](../../_other/story_concepts/Personal%20Antagonists%20and%20the%20Hidden%20Network.md): Exploring concept to consult when developing personal arcs and antagonists.
 
 ## DM-only
 
