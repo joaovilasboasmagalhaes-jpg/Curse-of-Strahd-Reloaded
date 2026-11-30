@@ -32,6 +32,10 @@ Pending.
 - **Q005** How did the corpse not get eaten or carried away?
 - **Q006** Consider finding a way to identify the graves of the villagers. Reminder that Sister Elga has access to the list of lost villagers.
 
+### C11. The Werewolves' Hunt
+
+- **Q013** for session 10 prep, i imagine we're gonna run the wolf encounter and i thought of something really cool and chilling to say during the session. once the players tart noticing the wolves approaching by sound or something, ivan will most likely ask for a perception check and i'll grant him one with disadvantage. then he'll ask why, and i'll say "you're upwind". ivan mostly uses scent like a wolf, so trying to track the other wolves would need a good way. the wolves are good hunters so theyll be downwind from their prey. include this as an item in session 10 prep so i don't forget. this and making sure the wind is described and the direction is correct
+
 ## 3. Resolved and adapted (lock)
 
 - **Q012 - Partially resolved; Emil's age still needs Rui's clarification:** Rui's revised [backstory](../../players/ivan/backstory.md) calls Kiril Ivan's younger brother, not the youngest. The revised [memories](../../players/ivan/core_moments_memories.md) make Emil the youngest; describe the difficult full moon at twelve without calling it Ivan's first; and replace Yester Hill in the outpost view with an unnamed mountain hill. They also say Emil was already 21 two summers before exile, but his [player-authored profile](../../players/ivan/player_version/Character%20Overview/Connections/Ivan%C2%B4s%20Connections/Emil%20Petrovich%203877cda83edc8013a007e58031d2dcae.md) and the [connections export](../../players/ivan/player_version/Character%20Overview/Connections/Ivan%C2%B4s%20Connections%203877cda83edc80d4bea3c3e283a502a2_all.csv) still give his age as 19. That profile also describes Kiril as Emil's younger brother in Emil's perspective, conflicting with Emil being youngest. Do not select or edit his present age or rewrite the player-facing profile without Rui.
