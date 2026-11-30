@@ -9,6 +9,7 @@
 
 ### Identity & Background
 * **Name & Title:** Doctor Osric Valemont, called "the Count's physician" in Ravenloft. He used the cover name **"Vasili"** at Widow's Peak. He is not Barovian and has no connection to Strahd's alias "Aurel Veshtor" (see [History of Barovia](../../Chapter%202%20-%20The%20Land%20of%20Barovia/History%20of%20Barovia.md)).
+* **Separate Vallakian physician (intended, not yet integrated):** The living physician Vasili, whom Osric trained before leaving Barovia, is a different person from Osric's Widow's Peak identity. Osric used his former apprentice's given name as a cover at Widow's Peak. The physician inherited the practice and has had no contact with Osric since his return; he does not know about the experiments or Osric's use of his name. His surname, specific encounters, and what he may learn remain open. Do not treat this intended history as knowledge the characters already have.
 * **Role:** An elder vampire spawn and master alchemist serving in Castle Ravenloft. Centuries ago, prior to his turning, Osric was a physician obsessed with humoral alchemistry, blood transmission, and the threshold between mortal vitality and undead preservation.
 * **Relationship to Strahd:** Osric was turned by Strahd directly. While fanatically loyal, Osric considers himself a scientist and artist of the blood, working under Strahd’s broader patronage (and occasionally collaborating with Ludmilla Vilisevic on arcane pathology).
 
@@ -67,16 +68,16 @@
 * When Strahd awoke from his slumber, his psychic and blood summons reached his actual spawn and servants, demanding their immediate return to Castle Ravenloft. Osric received that command; Agni did not. Strahd opened the border for the servants he recalled, which is how Osric came back inside.
 * Osric had designed the final formula to remain dormant until it received a strong pulse from the master vampire's bloodline. He expected to trigger and observe that final phase himself using the smaller activation event he had prepared for Widow's Peak. Strahd's unexpected awakening sent a far larger pulse months early, at the same moment that the recall forced Osric to return.
 * Osric was forced to abandon Widow’s Peak immediately. The village-wide awakening was therefore a rushed and uncontrolled final test that replaced his planned ritual, not a convenient appointment Osric had arranged with Strahd. He had no time to separate successful subjects, administer counteragents, or learn whether the process could be reversed.
-* **Osric's report to Strahd.** On returning to Ravenloft, Osric admits that he left without leave, explains his blood-alchemy and its failures, and reports that Strahd's awakening triggered the Widow's Peak cohort prematurely. He wanted Strahd's patronage for the research, not absolution for the departure. Strahd reprimands him for crossing the Mists without permission, but shares his curiosity about the work and authorizes its continuation under his oversight. Osric reports that Agni and Milosh were his strongest candidates and that the cohort awakened in blood-hunger; because he left before assessing the aftermath, he cannot report whether either survived, what happened to Mavis, or where Agni went. Strahd therefore knows Agni's name and that he may be a significant result before meeting him at the crossroads, but does not know the result's full nature or Agni's choices.
+* **Osric's report to Strahd.** On returning to Ravenloft, Osric admits that he left without leave, explains his blood-alchemy and its failures, and reports that Strahd's awakening triggered the Widow's Peak cohort prematurely. He wanted Strahd's patronage for the research, not absolution for the departure. Strahd reprimands him for crossing the Mists without permission, but shares his curiosity about the work and authorizes its continuation under his oversight. Osric reports that Agni and Milosh were his strongest candidates and that the cohort awakened in blood-hunger; because he left before assessing the aftermath, he cannot report whether either survived, what happened to Mavis, or where Agni went. Strahd therefore knew Agni's name and that he might be a significant result before meeting him in Session 8. Strahd did meet Agni and asked whether he had been feeling urges; the log does not record Agni's answer or establish that Strahd learned the experiment's full outcome or Agni's choices.
 * **Future development reminder (open).** Develop the experiment as an ongoing story beyond Widow's Peak: decide how Strahd's oversight becomes active, what further experiment-related events or evidence emerge across Barovia and Osric's other cohorts, and how Agni can discover and affect those developments through play. Keep these consequences undecided until their clues, timing, and player choices are designed.
 * **The Horror of the Awakening & The Divergence:**
   * The villagers who drank the wine awoke in their homes gripped by ravenous, uncontrollable blood-hunger.
-  * In Agni's home, both Agni and young Milosh awoke starving. While Agni stepped outside to fetch meat from the tavern, the hunger overwhelmed the boy: Milosh fed directly on his own mother, Mavis.
+  * In Agni's home, both Agni and young Milosh awoke hungry. While Agni stepped outside to fetch meat from the tavern, he left Milosh waiting inside.
   * Outside, Osric stood before his tavern, dropping his elderly guise to reveal his true vampiric form and grinning as lights flickered on across the doomed village.
-  * When Agni raced back home, he found Mavis dead in a pool of blood with Milosh asleep in her arms, face drenched in her blood. Agni resisted feeding directly on living flesh; in desperate grief, he harvested what remained of Mavis's blood into a stash to keep his own hunger at bay without taking a living humanoid's life.
+  * When Agni raced back home, he found Mavis dead in a pool of blood with Milosh asleep in her arms, face drenched in her blood. Agni's fixed backstory does not say whether Milosh drank any blood; that remains unresolved. Agni resisted feeding directly on living flesh; in desperate grief, he harvested what remained of Mavis's blood into a stash to keep his own hunger at bay without taking a living humanoid's life.
 * **The Crucial Distinction Between Father and Son:**
-  * **Milosh (The Sealed Threshold):** Because Milosh directly drank living humanoid blood during the awakening, the vampiric strain fully locked into his developing body. His affliction is deep and permanent unless cleansed through all 3 stages of the cure (the Stabilizer, the Amber Temple Catalyst, and Strahd's death).
-  * **Agni (The Unsealed Threshold):** Agni has **not** taken a living humanoid's blood. His Dhampir state remains conditional and unsealed. As long as he upholds his vow and refuses to feed on humanoid life, his body can still be directly saved/cured. However, if Agni ever gives in to Blood Frenzy and feeds on living humanoid blood, he crosses the permanent threshold just like his son.
+  * **Milosh (Threshold unresolved):** The fixed backstory establishes that he was found asleep with blood on his face, not that he drank it. If later established that he fed on living humanoid blood, the planned model treats his threshold as sealed and uses all 3 cure stages (the Stabilizer, the Amber Temple Catalyst, and Strahd's death). Until then, do not treat that condition or cure requirement as established.
+  * **Agni (The Unsealed Threshold):** Agni has **not** taken a living humanoid's blood. His Dhampir state remains conditional and unsealed. As long as he upholds his vow and refuses to feed on humanoid life, his body can still be directly saved/cured. However, if Agni ever gives in to Blood Frenzy and feeds on living humanoid blood, he crosses the permanent threshold; whether Milosh crossed it remains unresolved.
 
 ### The Mists and Milosh
 * The Mists surround Barovia and return ordinary creatures to the domain if they try to leave. Teleportation, *plane shift*, and similar transport magic cannot bypass this boundary. Agni therefore cannot visit Milosh or bring Milosh into Barovia while the Mists remain.
@@ -93,22 +94,24 @@ The cure is designed as an escalating, multi-act restorative quest that combines
 
 ```mermaid
 graph TD
-    A[Tier 1: Alchemical Stabilizer] -->|Halts Milosh's decay & restores Agni's vitality| B[Tier 2: Primordial Catalyst]
-    B -->|Discovered in Amber Temple at Vampyr's Tomb| C[Tier 3: Severing the Bloodline]
-    C -->|Destroy Strahd & Administer Panacea| D[Milosh Fully Cured & Agni Fully Restored]
+    A[Tier 1: Alchemical Stabilizer] --> C[Tier 3: Severing the Bloodline]
+    A --> B[Tier 2: Primordial Catalyst, if Milosh's sealed path is established]
+    B --> C
+    C --> D[Possible cure, if requirements and choices align]
 ```
 
 ### The Two Paths to Salvation
 1. **For Agni (Unsealed Threshold):** Because Agni has maintained his restraint and never drank living humanoid blood, the alchemical *Blood-Stasis Philter* (Tier 1) combined with the severed bloodline upon Strahd's defeat (Tier 3) is enough to fully purge the taint from his body and return him to mortal life. 
-2. **For Milosh (Sealed Threshold):** Because Milosh drank living humanoid blood, his affliction has fused with his spiritual essence. Saving him requires **all three tiers**:
+2. **For Milosh (conditional path):** The fixed backstory does not establish whether Milosh drank living humanoid blood. If that is later established, this plan treats his affliction as sealed and requires **all three tiers**:
    - **Tier 1 (The Stabilizer):** Keeps him alive and prevents feral degeneration.
    - **Tier 2 (The Catalyst):** The *Rite of Severed Ichor* from the Amber Temple to unlock the deep metaphysical transmutation.
    - **Tier 3 (Severing the Root):** Slaying Strahd to release the supernatural hold on the bloodline.
+   Until his blood-feeding and the cure requirements are established, keep his condition and route to treatment open.
 
 ### Tier 1: The Blood-Stasis Philter (Alchemical Collaboration with Sister Elga)
-* **The Problem:** Milosh’s developing body is in danger of deteriorating into a feral beast or wasting away from starvation without regular blood, and Agni cannot reach him while the Mists remain.
+* **The Problem:** The proposed stabilizer could address a possible risk from Milosh's condition, but no present deterioration or countdown is established. Agni cannot reach him while the Mists remain.
 * **The Solution:** In Vallaki, Agni recovers Osric's research notes, a small distillation apparatus, and one sealed ampoule of stabilized vampire ichor from the auxiliary laboratory. The notes reveal that Osric adapted the guide's **Potion of Vitality** into a weaker, safer stabilizer rather than a cure. The relevant brewing rules are in [Potion Brewing and Ingredient Gathering](../sister_elga/potion_brewing.md).
-* **Elga's Urn:** The laboratory and the strongbox are in Vallaki, near Wachterhaus, where Leo Dilisnya lies entombed beneath the manor as a vampire spawn. **DM-only warning: Elga's Urn glows (undead within 300 feet); tell the player.** Check the exact distance when placing the safehouse, and add any vampire spawn guarding it.
+* **Elga's Urn:** The laboratory and strongbox are planned for Vallaki, near Wachterhaus. Arc H says Leo Dilisnya's spawn body died and his spirit joined the castle guards as a gallows speaker; do not treat him as an undead spawn still entombed beneath the manor. Check the gallows speaker's actual location and any other undead's distance before staging. **DM-only warning: Elga's Urn glows if an undead is actually within 300 feet; tell the player.**
 * **Sister Elga's Role:** Sister Elga is proficient with the appropriate kit, not an expert. She can learn and attempt the simplified common recipe with Agni's help, but the party must gather the ingredients and accept the possibility of failure. Agni's knowledge of his own symptoms supplies the missing practical observations; it does not replace Elga's brewing check.
 
 #### Recipe and Ingredients
@@ -127,9 +130,9 @@ graph TD
 5. A successful brew produces three sealed doses. On a failed check, the plant ingredients can be recovered according to the guide, but the 50 gp is lost and the ampoule of stabilized ichor is spent. A new ampoule is required for another attempt.
 
 #### Effects
-* **Milosh:** Used in person after the Mists part, one dose lasts 7 days. It prevents further deterioration, quiets the immediate compulsion toward humanoid blood, and allows a ration of animal blood to sustain him during that period. It does not cure the permanent condition, remove the need for blood, or undo the fact that he has crossed the threshold.
+* **Milosh (proposed, if suitable to his condition and he chooses to take it):** Used in person after the Mists part, one dose would last 7 days. It is intended to prevent deterioration, quiet the immediate compulsion toward humanoid blood, and allow a ration of animal blood to sustain him during that period. It does not by itself establish that he has crossed a threshold or cure his condition.
 * **Agni:** One dose lasts 24 hours. It gives Agni advantage on Blood Frenzy saving throws and prevents Blood Sense from activating against his will during that time. It does not restore the Thirst Points already lost, remove the soft connection to Osric, or make feeding on humanoid blood safe.
-* **Limits:** The philter is a stabilizer, not a cure. Milosh still requires the Amber Temple catalyst and Strahd's defeat, while Agni's unsealed condition remains salvageable so long as he does not drink living humanoid blood.
+* **Limits:** The philter is a stabilizer, not a cure. If Milosh's sealed threshold is established, he would still require the Amber Temple catalyst and Strahd's defeat; otherwise his condition and cure requirements remain open. Agni's unsealed condition remains salvageable so long as he does not drink living humanoid blood.
 * **Game Effect:** 
   * The philter cannot reach Milosh before the Mists part; no doses cross the boundary. It is first a tool for Agni and proof that the cure is possible.
   * It provides Agni with a consumable item that can temporarily stabilize his own *Thirst Points* in high-stress situations without needing to consume blood.
@@ -137,11 +140,11 @@ graph TD
 ### Tier 2: The Primordial Catalyst (Amber Temple / Arc S)
 * **The Mystery:** Osric's mortal science could only create a stabilizer, not a true cure for sealed thresholds, because vampirism in Barovia is not merely a biological pathogen—it is a dark-divine metaphysical curse born from the **Vestige of Vampyr**.
 * **The Discovery:** In the Amber Temple ([Act IV - Secrets of the Ancient/Arc S - A Sword of Sunlight.md](Act IV - Secrets of the Ancient/Arc S - A Sword of Sunlight.md)), carved upon the amber sarcophagus of the Vampyr, lies the ancient sacred formula: the *Rite of Severed Ichor*.
-* **The Panacea Recipe:** Combining Osric's alchemical serum with the primordial dust of Vampyr's tomb and pure holy water produces the *Panacea of the Sunlit Vein*. This is the mandatory catalyst to break Milosh's sealed curse.
+* **The Panacea Recipe:** Combining Osric's alchemical serum with the primordial dust of Vampyr's tomb and pure holy water produces the *Panacea of the Sunlit Vein*. If Milosh's sealed condition and need for this catalyst are established, it is the planned means to break that curse; otherwise keep the cure requirements open.
 
 ### Tier 3: Severing the Master Bloodline (Defeating Strahd)
 * Even with the completed *Panacea*, as long as Strahd lives, the supernatural root of the bloodline continuously pulls upon every creature infused with his vampiric strain.
-* Slaying Strahd shatters the foundational anchor of the curse across Barovia, allowing the *Panacea* to permanently purge the vampiric taint from Milosh's veins when administered after the campaign.
+* Slaying Strahd is the planned final step for a sealed curse. If Milosh's threshold and need for the *Panacea* are established, this could allow it to purge the vampiric taint when administered after the campaign; otherwise keep his cure requirements and outcome open.
 * **Agni's Destiny:** Having preserved his humanity by refusing to feed on living humanoid blood, Agni is completely freed of the taint upon Strahd's death (or may choose to retain his Dhampir martial gifts under full self-control as a guardian).
 
 ---
@@ -168,6 +171,6 @@ graph TD
 
 | Starting State | Arc Progression | Final Transformation |
 | :--- | :--- | :--- |
-| Broken, guilt-ridden, suicidal drive for vengeance | Learning self-control; discovering the science & magic behind his condition; bonding with allies | Master of the inner Beast; a true protector and alchemical scholar of the blood |
+| Grief-stricken, self-condemning, driven to save Milosh | Learning self-control; discovering the science & magic behind his condition; bonding with allies | A self-directed protector who chooses what his condition and future mean to him |
 | Believes himself "beyond redemption" and a monster | Helping Doru and finding solidarity with Sister Elga | Realizing that humanity is defined by choices and protective devotion, not by the blood in one's veins |
-| Hopeless about Milosh's future | Synthesizing the 3-tiered cure and recovering his maker's journals | Returning to Widow's Peak with the cure, redeeming his family, and teaching Milosh how to live with strength and honor |
+| Self-condemning, yet still hopeful for Milosh and convinced he must save him | Pursuing research, accepting help, and deciding what "saving" means | Reunites with Milosh and offers whatever treatment proves appropriate; Agni's future and Milosh's response remain his and Milosh's choices |

@@ -1,7 +1,7 @@
 ---
 status: exploring
 player: Agni
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 # Concept: The Physician's Lost Work
 
@@ -16,7 +16,7 @@ Agni can follow traces of the Count's physician, discover why Osric preserved re
 
 The DM is pausing Agni's development to consider another player's story. This concept remains `exploring`: the directions below are intended plans and shared opportunities, not played events or integrated campaign canon. Read the next player's Readme, fixed background, plans, current logs and relevant opposition before developing their thread; do not assume they meet Vasili or follow any particular lead.
 
-**Shared anchor chosen by the DM.** Vasili, the living physician trained by Osric, has his principal patient connection with Milivoj's family and a smaller, independent role trying to help the refugees. The DM likes the church and Blue Water Inn as possible meetings and wants the note, office plaque and receipt as multiple quiet opportunities to learn his first name, not a required sequence. His surname, practical schedule and specific encounters remain open. No meeting or name reveal is guaranteed.
+**Shared anchor chosen by the DM (intended, not integrated).** Vasili, the living Vallakian physician trained by Osric, is a different person from Osric's Widow's Peak cover identity. Osric used his former apprentice's given name as that cover. Vasili has his own practice, patient relationships and choices; his principal patient connection is with Milivoj's family, with a smaller, independent role trying to help the refugees. The DM likes the church and Blue Water Inn as possible meetings and wants the note, office plaque and receipt as multiple quiet opportunities to learn his first name, not a required sequence. His surname, practical schedule and specific encounters remain open. No meeting or name reveal is guaranteed, and the characters do not know this connection unless they discover it in play.
 
 **Connections to explore in the next player's workshop:**
 
@@ -24,14 +24,14 @@ The DM is pausing Agni's development to consider another player's story. This co
 - **Dream pastries and the hags:** Both of Milivoj's parents became dependent on the pastries after the attack; he can explain their effects if asked. This can prompt investigation of Morgantha and the hags and may intersect [Grim's](../../grim/Readme.md) story. The pastries' supernatural nature and any relationship to Grim's past are not automatically known to Vasili or the characters; establish each clue's source and avoid assuming the party pursues it. The [refugee camp](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20H%20-%20The%20Lost%20Soul.md#h3a-inside-the-camp) separately includes people affected by the pastries.
 - **The refugees:** Vasili's smaller role is to try to help with care and supplies independently of the party, giving his work a life beyond Agni's mystery and an intersection with Ireena's existing concern. Exactly how he obtains access or transports supplies remains open; Vallaki's gate restrictions still apply.
 
-**Agni thread to resume later.** Osric trained Vasili before leaving; Vasili has not seen or contacted him since his return. Strahd's approved intended order is not to seize or maim Agni without permission while the party is assessed; the actual conversation has not been played. The borrowed name is a clue, not proof of identity. The independent evidence linking Osric to Widow's Peak, the research cache and its reason for surviving, Osric's active moves and the philter's unresolved mechanics still need development. Do not rely on the superseded supplier-only or post-return clinic simulations below.
+**Agni thread to resume later.** Osric trained Vasili before leaving; Vasili has not seen or contacted him since Osric's return. Strahd's approved intended order is not to seize or maim Agni without permission while the party is assessed; the Osric–Strahd conversation establishing that order has not been played. Strahd did meet Agni in Session 8 and asked whether he had been feeling urges. Osric's use of the name is a clue, not proof that the two men are one person. The independent evidence linking Osric to Widow's Peak, the research cache and its reason for surviving, Osric's active moves and the philter's unresolved mechanics still need development. Do not rely on superseded supplier-only or post-return clinic simulations below.
 
 **Next step:** Ask the DM whose backstory to develop next. Use these intersections as optional starting points, distinguish the DM's approved direction from unresolved implementation, and bring proposed campaign-file changes back for approval. Session logs and fixed player backstories remain unchanged.
 
 ## Arc beats
 
 1. **Several doors into the mystery.** Ordinary commercial activity can reveal the physician's name and a place to investigate. No single informant is mandatory.
-2. **The private cache.** Osric kept working copies and a sample outside Ravenloft for a reason connected to his own interests. The party decides how to obtain them; records establish why Vasili and Valemont are the same person.
+2. **The private cache.** Osric kept working copies and a sample outside Ravenloft for a reason connected to his own interests. The party decides how to obtain them; records can establish that Osric used "Vasili" as a cover at Widow's Peak. They must not imply that Osric and the separate living Vallakian physician are the same person.
 3. **Research as play.** Osric's notes contain several candidate substances and observations, not a fully deciphered shopping list. The players can compare notes, samples, and the potion guide to learn what the promising mixture needs.
 4. **Gather and brew.** Ingredients give reasons to explore or negotiate, but each has more than one possible source. Elga and Agni decide whether and how to collaborate.
 5. **A choice, not a verdict.** If the brew succeeds, Agni decides whether to use or save a dose. The result is a temporary stabilizer; the eventual cure and Milosh's response remain future matters.
@@ -203,11 +203,11 @@ He presents the clinic as medical work while concealing the nature of the experi
 - **A family name:** Vasili was the given name of Osric's father, associated with the family house. Osric borrows it to support his claim of a connection to Widow's Peak; he is not impersonating his father or claiming to be his own descendant.
 - **A practical alias:** He simply chose an unrelated name while concealing his identity. It needs no hidden significance; the important revelation is who used it and why he was in the village.
 
-#### The real Vasili: a proposed name lead
+#### Older alias-source branch: superseded by the intended physician-apprentice history
 
-The DM suggests that Osric borrowed the name from someone still living in Vallaki, whom Agni can meet. This is a new direction for the alias, not yet integrated or a decision that either earlier option is rejected.
+The older workshop below explored the living Vallakian Vasili as a supplier or clinic assistant. The current intended direction above is that he is Osric's former physician-apprentice, a distinct living person whose given name Osric used at Widow's Peak. This concept remains `exploring`; neither the relationship nor an encounter is integrated or known to the characters. Retain the old branches for comparison only, not as the current planned role.
 
-**Recommended: a clinic assistant.** A proposed living Vallakian called Vasili once supplied Osric with herbs or equipment before Osric left Barovia. The ordinary transaction put a usable name in Osric's mind; when he needed a cover in another world, he borrowed it without expecting anyone to connect them. After the recall, Osric employs the same person to help procure supplies and manage the proposed clinic. Vasili wants dependable work and to help patients; the Count's physician also inspires caution. Decide whether Vasili suspects anything about the research, rather than assuming either complete innocence or full knowledge.
+**Earlier option (superseded): a clinic assistant.** A proposed living Vallakian called Vasili once supplied Osric with herbs or equipment before Osric left Barovia. The ordinary transaction put a usable name in Osric's mind; when he needed a cover in another world, he borrowed it without expecting anyone to connect them. After the recall, Osric employs the same person to help procure supplies and manage the proposed clinic. Vasili wants dependable work and to help patients; the Count's physician also inspires caution. These role details are not the current intended history; the surname and remaining specifics are open.
 
 If Agni asks around for Vasili, a supplier, the clinic or another townsperson can direct him to this Vasili. The man is plainly not the elderly tavern keeper Agni met. If approached, he can share what he actually knows: Doctor Valemont bought supplies before disappearing, then reappeared and employed him at the clinic. If trust and circumstances justify it, he can show an order bearing Valemont's name or point to the clinic. His name and employment are a **lead, not proof** that his employer used the alias; the separate Widow's Peak/Vasili record can establish that connection. He does not know about the outside experiment unless another credible channel is established.
 
@@ -217,12 +217,12 @@ If Agni asks around for Vasili, a supplier, the clinic or another townsperson ca
 
 Keep other leads available if the party misses him or he refuses to help. In a staged encounter, check **Agni's Blood Sense** for a living Vasili within 30 feet and **Elga's Urn** for undead within 300 feet; their precise positions and other nearby creatures are not yet set.
 
-#### Played-out alternatives: Osric and Vasili
+#### Older exploratory simulations: Osric and Vasili
 
 > [!info] Exploratory simulations
-> These are possible histories and futures, not events established in play or a choice of Vasili's role. Separate character perspectives produced different possible farewells; the wording below is an option for each branch, not a transcript of an established event.
+> These older options are not events established in play and are superseded where they conflict with the intended physician-apprentice history above. Separate character perspectives produced different possible farewells; the wording below is an option for each branch, not a transcript of an established event.
 
-**Common ground.** Vasili is a living Vallakian supplier of herbs and equipment. Before Osric's original departure, they do business and develop a cordial acquaintance. Vasili knows him as **Doctor Osric Valemont**, not as a vampire or as the man from Widow's Peak. Osric values his reliability and company, but keeps his real work and nature to himself. Later, seeking an ordinary cover name in Widow's Peak, he remembers Vasili and borrows his name: a familiar name that will not identify Osric, not an attempt to impersonate the supplier. Vasili does not know this.
+**Common ground (older branch only).** This supplier-based version is superseded by the intended history above. It is retained for comparison and is not the current plan.
 
 **Time away: account for both clocks.** The [DM plans](../dm_plans.md#the-century-of-slumber-635735-bc) establish that Osric left during Strahd's approximately century-long slumber, not when in that century he left. He returned to Barovia about three months before the current campaign on Barovia's clock. His earlier cohorts and the months at Widow's Peak happened on his own clock, which cannot be converted into a Barovian duration: the Mists have no fixed time ratio. His absence from Vallaki could therefore be years or decades, not merely the months he spent in Widow's Peak. A living Vasili can have met him before departure only if the departure was recent enough on Barovia's clock.
 
@@ -250,11 +250,11 @@ Osric's offer serves both a real medical operation and his concealed research. H
 
 Vasili can refuse, ask questions, protect patient privacy, or tell Osric about a visitor if he has a reason to do so; none is automatic. Agni might earn his trust, pursue another lead, investigate the premises, warn Vasili, or leave him alone. If Osric learns of the inquiry through a plausible channel, decide his response based on what he actually hears. Neither Vasili nor Osric automatically knows Agni's private conversations or Milosh's condition.
 
-**Trade-off and recommendation.** The assistant offers a more personal relationship and a reason to see Osric's public work close up; the supplier is easier to place and gives Vasili firmer independence, but a thinner view of the research. The DM likes the assistant direction, but has not chosen its details. A genuine bond *before* the departure would make their reunion after a long absence more significant; that earlier assistantship still needs its own development.
+**Trade-off and recommendation (older branch only).** These options are superseded by the intended physician-apprentice history. Their details remain workshop material, not established history.
 
 ### Two investigations
 
-**Osric's proposed first move:** after Strahd returns and has an opportunity to speak with him, Strahd tells Osric that Agni is alive in Barovia. This conversation has not been logged. Osric wants to observe how his experiment developed, regain control of his private materials and preserve his work's value to Strahd. He does not know what happened to Milosh, what Agni has told the party, or that Agni seeks his research.
+**Osric's proposed first move:** after Strahd has an opportunity to speak with him following Session 8, Strahd may tell Osric that Agni is alive in Barovia. This conversation has not been logged or timed. Osric wants to observe how his experiment developed, regain control of his private materials and preserve his work's value to Strahd. He does not know what happened to Milosh, what Agni has told the party, or that Agni seeks his research.
 
 Osric sends a paid, living courier to collect the sealed ichor and selected papers from the shed for further work at the castle; the courier knows the collection instructions and route, not the experiment's secrets. Choose the courier and an actual departure and arrival time before use. This collection happens for Osric's own research whether or not Strahd tells him about Agni, not because he automatically knows Agni is investigating. Agni can precede, encounter or miss the courier, depending on play.
 
@@ -303,9 +303,11 @@ Not yet requested. No campaign files have been changed. Exact scene placement, o
 4. Does the 50 gp represent production, learning, or an intentional special cost? The guide prices common-recipe learning and production separately.
 5. The current philter prevents involuntary Blood Sense activation; Thirsty Blood Sense is normally always active and unsuppressible. Does the philter override that state, and what happens to Predatory Focus? Decide explicitly before play.
 6. If Elga does not brew, what other plausible avenues exist? Do not assume another capable alchemist has already agreed.
-7. **Continuity issue:** Agni's plans say Leo Dilisnya remains a vampire spawn below Wachterhaus. [Arc H](../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20H%20-%20The%20Lost%20Soul.md) instead says his spawn body died and his spirit joined the gallows speaker. Check the speaker and all other undead's actual positions; do not promise an Urn glow solely from his bones. Campaign text wins.
+7. **Continuity correction applied:** [Arc H](../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20H%20-%20The%20Lost%20Soul.md) says Leo's spawn body died and his spirit joined the castle guards as a gallows speaker; Agni's plans now follow that account. Check the speaker's actual position and other nearby undead before warning that Elga's Urn glows; bones alone do not trigger it.
 8. For any staged scene: **Elga's Urn glows: tell the player** if an undead creature is within 300 feet. **Agni's Blood Sense: check thirst stage/activation; tell the player if active** for living creatures within 30 feet, giving actual positions and health information without identifying them. Exact staging is not yet chosen.
 
 ## Decision
 
-The DM chose the physician-apprentice history, Strahd's intended no-seizure order, no post-return contact between Osric and Vasili, Milivoj's family as Vasili's main patient connection, a smaller refugee-relief role, and multiple possible quiet first-name reveals. See the handoff above. Dates, specific meetings, exact leads, research locations, testing procedures and consequences remain open. The concept remains `exploring` and is not integrated.
+The DM chose the physician-apprentice history, Strahd's intended no-seizure order, no post-return contact between Osric and Vasili, Milivoj's family as Vasili's main patient connection, a smaller refugee-relief role, and multiple possible quiet first-name reveals. See the handoff above. Dates, specific meetings, exact leads, research locations, testing procedures and consequences remain open.
+
+**Correction recorded (2026-11-30):** The intended Vallakian physician Vasili is a distinct living person from Osric's Widow's Peak cover identity; Osric trained him and borrowed his given name. Older supplier-only and clinic-assistant branches are rejected as the current direction because they conflict with this physician-apprentice choice, but remain clearly marked as archived workshop material. No encounter, name reveal, surname, schedule, or further detail is integrated. The concept remains `exploring` and is not integrated.

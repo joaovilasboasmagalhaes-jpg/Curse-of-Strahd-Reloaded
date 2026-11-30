@@ -25,6 +25,7 @@ These DM-only documents contain mutable plans for connecting Agni's backstory to
 
 - [DM Plans](dm_plans.md): Mutable DM canon for Doctor Osric Valemont, the Widow’s Peak experiment, the 3-tiered cure, and thematic NPC foils.
 - [Campaign Integration](dm_campaign_integration.md): Mutable campaign-facing consequences, act-by-act DM hooks, scene adjustments, inter-party alchemical collaboration with Sister Elga, and boss encounters.
+- [Personal Antagonists and the Hidden Network](../../_other/story_concepts/Personal%20Antagonists%20and%20the%20Hidden%20Network.md): Exploring concept to consult when developing personal arcs and antagonists.
 
 ## DM-only
 
