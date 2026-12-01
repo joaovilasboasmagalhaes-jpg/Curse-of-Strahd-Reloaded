@@ -22,6 +22,7 @@ Pending.
 - **Q010** Ask the players what they bought in Bildrath's Mercantile.
 - **Q011** "add a task to design this for session 10." (The design is the move of the *Holy Symbol of Ravenkind* to the Forest Folk at Yester Hill, including how they came by it, when and how the party can recover it, and what changes to make to the werewolf-den reward and oath.)
 - **Q012** make a task for session 10 to resolve them.
+- **Q014** "write down this clarification in the questions for session 10 so i don't forget" — Ask Rui to clarify Emil's present age (21 two summers before exile in the memory, versus 19 in his profile), the profile calling Kiril Emil's younger brother despite Emil being the youngest, and whether Kiril was human or wolf-shaped when he first struck the dire wolf in the rescue memory. See Q012 in Section 3 for the sources and corrections already received.
 
 ### C6. The Watchtower
 
@@ -32,11 +33,13 @@ Pending.
 - **Q005** How did the corpse not get eaten or carried away?
 - **Q006** Consider finding a way to identify the graves of the villagers. Reminder that Sister Elga has access to the list of lost villagers.
 
-### C11. The Werewolves' Hunt
+### C7a. The Ravine
 
-- **Q013** for session 10 prep, i imagine we're gonna run the wolf encounter and i thought of something really cool and chilling to say during the session. once the players tart noticing the wolves approaching by sound or something, ivan will most likely ask for a perception check and i'll grant him one with disadvantage. then he'll ask why, and i'll say "you're upwind". ivan mostly uses scent like a wolf, so trying to track the other wolves would need a good way. the wolves are good hunters so theyll be downwind from their prey. include this as an item in session 10 prep so i don't forget. this and making sure the wind is described and the direction is correct
+- **Q013** For the wolf ravine fight (C7a), not the later werewolf fight (C11): establish the wind and its direction before the wolves approach. If Ivan tries to smell them from upwind, use the line "you're upwind"; any disadvantage should apply to scent, not automatically to sight or hearing. Prepare a way to reward Ivan in C11 if he remembers this lesson and uses the wind to anticipate the hunters' approach.
 
 ## 3. Resolved and adapted (lock)
+
+- **Q013 - Placement and purpose decided:** Use "you're upwind" in C7a's wolf ravine fight. This sets up a possible payoff in the later C11 werewolf fight: if Ivan remembers and acts on the wind, let his preparation provide useful information or a positional opportunity rather than repeating the same surprise. The specific payoff and encounter implementation remain to be designed in Section 4.
 
 - **Q012 - Partially resolved; Emil's age still needs Rui's clarification:** Rui's revised [backstory](../../players/ivan/backstory.md) calls Kiril Ivan's younger brother, not the youngest. The revised [memories](../../players/ivan/core_moments_memories.md) make Emil the youngest; describe the difficult full moon at twelve without calling it Ivan's first; and replace Yester Hill in the outpost view with an unnamed mountain hill. They also say Emil was already 21 two summers before exile, but his [player-authored profile](../../players/ivan/player_version/Character%20Overview/Connections/Ivan%C2%B4s%20Connections/Emil%20Petrovich%203877cda83edc8013a007e58031d2dcae.md) and the [connections export](../../players/ivan/player_version/Character%20Overview/Connections/Ivan%C2%B4s%20Connections%203877cda83edc80d4bea3c3e283a502a2_all.csv) still give his age as 19. That profile also describes Kiril as Emil's younger brother in Emil's perspective, conflicting with Emil being youngest. Do not select or edit his present age or rewrite the player-facing profile without Rui.
   - The revised Kiril rescue says an ash-grey-furred streak struck the wolf but also says Kiril stayed human. Ask Rui if a literal initial wolf form or human form is intended; neither is settled by this note. The revised Skennis hunt takes place on ridges bordering Yester Hill, far from the southern clan home. The six-hour hunt need not include the outward or return journey; allow separate travel rather than changing the memory or moving the caves.
