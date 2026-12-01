@@ -1,12 +1,21 @@
 ---
 status: exploring
 player: ivan
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Kiril: Before the Exile
 
 > [!warning] DM-only narrative - exploring
-> The first scene retells an [established memory](../core_moments_memories.md#kiril); the last follows [Ivan's fixed backstory](../backstory.md). The intervening scenes, dialogue, private thoughts, and specific bargain are a proposed reconstruction, not established history. Dates follow the illustrative timeline in [The Wolfir Heir](wolfir-heir.md) and are not confirmed.
+> The first scene retells an [established memory](../core_moments_memories.md#kiril); the last follows [Ivan's fixed backstory](../backstory.md). The intervening scenes, dialogue, private thoughts, and specific bargain are a proposed reconstruction, not established history. Most dates remain illustrative; the DM has confirmed the southern clan's arrival on **Neyavr 1 morning, 735 B.C.**, as recorded below.
+
+> [!important] Werewolf chronology anchor - DM-confirmed 2026-11-30
+> **Neyavr 1, 735 B.C., morning:** the southern clan arrives at the northern pack, bringing both communities together under Kiril. Use this date for all subsequent werewolf planning. Kiril's first northern arrival and acquisition of northern leadership happen earlier, not on this date. At the party's current position just after midnight on Neyavr 2, the communities have been together for less than a day; do not assume an established, cohesive merged society or prolonged post-arrival imprisonment. This is DM-only knowledge, not something Ivan automatically knows. The concept remains `exploring`; the confirmed anchor does not approve every surrounding event or integrate campaign files.
+
+> [!important] Responsibility and returning hunting parties - DM decision 2026-11-30
+> Do not retroactively attribute the northern werewolves' existing raids, hunts or other operations to Kiril. Activities already underway remain the responsibility of those who initiated and conduct them, even if they continue after Neyavr 1. Their participants do not come under Kiril's new operational direction until they **return to the pack** and receive his orders; the calendar date alone does not update their knowledge or instructions. For each encountered group, establish when it departed, who set its task, whether it has returned since the change, and what orders it then received. Kiril's earlier personal choices and northern takeover remain his own actions; they do not make him the author of the pack's pre-existing operations. This distinction governs future werewolf planning and preserves other individuals' responsibility.
+
+> [!important] C11 hunters' knowledge - DM decision 2026-12-01
+> Ivan, like Caspian, has reason to question the two northern hunters. They have no knowledge of the southern clan, except that they saw Kiril when he first came to take control of the northern pack. Do not treat them as witnesses to the later migration or sources on Ivan's family relationships or the planned Skennis/Emil events. Exactly what they witnessed during Kiril's first visit, what they know, and what they would disclose remain open. Prepare this through [backlog task B002](../../../_other/backlog.md#b002); see also [Caspian's linked concept](../../caspian/concepts/the-blade-at-the-threshold.md).
 
 ## I. The Fourth Night
 
@@ -181,13 +190,16 @@ Kiril knew nothing of what she had seen. He doubled back, watched the sky and hi
 He had obtained no brew and made no pledge. Whether he would return to Lysaga remained undecided.
 
 > [!note] Open bridge to the exile
-> This first meeting ends without an agreement. Ivan's fixed backstory establishes that Kiril later makes a genuine alliance with Strahd; how he moves from this meeting to that pact, what terms reach him, and when and how he takes Lysaga's brew from [Arc L](../../../Act%20III%20-%20The%20Broken%20Land/Arc%20L%20-%20The%20Den%20of%20Wolves.md) remain to be decided. The existing plan has a later brief report about the southern clan reach Strahd through Ludmilla; when and why Kiril discloses that information remains open. He has no established personal meeting with Strahd.
+> This first meeting ends without an agreement. Ivan's fixed backstory establishes that Kiril later makes a genuine alliance with Strahd. See [Decision](#decision) and [Workshop: the road to the bargain](#workshop-the-road-to-the-bargain) for the direction the DM liked and the proposed bridge; its details remain open. The existing plan has a later brief report about the southern clan reach Strahd through Ludmilla; when and why Kiril discloses that information remains open. He has no established personal meeting with Strahd.
 >
 > Morgantha's roadside encounter, the sentry and the feather and goat tests at this earlier date are proposals. [Grim's concept](../../grim/concepts/the-honest-price.md#decision) settles an arrangement between Morgantha's coven and Lysaga by Arc C, but does not date it relative to this encounter or settle Milo's delivery. Morgantha's customer story could be true or a way to conceal what she already knows; neither her knowledge nor her dealings with Lysaga at this point are established. The sentry alerts Lysaga to an approaching stranger, not to Kiril's identity or nature. Her single successful *scrying* observes him for at most ten minutes, not indefinitely; Kiril's precautions do not guarantee secrecy from magic. The extra days away from home, travel and searching are estimates; any later messenger exchange and return journey need their own time.
 
 ## IV. The Farewell
 
 *Octyavr 23, 735 B.C. - proposed*
+
+> [!info] Revision pending
+> The [agreed return-and-uprising outline](#working-decisions-northern-leadership-before-the-migration) below supersedes this draft's placement of weeks at home immediately before the confrontation. Kiril returns from the north and seeks Ivan out immediately. The exact date and final prose remain to be revised.
 
 Weeks passed. The clan still spoke of Ivan as Skennis's likely successor. Ivan had neither accepted his father's offer nor refused it, but the prospect hung over the family and the pack.
 
@@ -211,7 +223,7 @@ Ivan thanked his brother for what he had done for him, and for their years toget
 
 As he went, Ivan was ashamed that he had failed to see Kiril's jealousy and hunger for power. Yet he could not believe jealousy alone had broken the bond between them. To him, something was wrong with his brother; Ivan was certain Strahd had influenced him.
 
-Kiril remained. The letter would tell the clan one story. What he would tell them himself, and how the Inner Circle and Skennis would respond, had not yet been decided.
+Kiril remained. The letter would tell the clan one story. The DM's chosen continuation, including the public confrontation with Skennis, is recorded below under "Chosen continuation: Skennis's defeat and the stolen focus."
 
 ---
 
@@ -221,8 +233,128 @@ Kiril remained. The letter would tell the clan one story. What he would tell the
 > - The lead and first negotiation are proposals. Kiril neither takes a brew nor pledges himself in this scene. Any later brew's effects are narrative, not a new stat block or a rule that an inherited werewolf must consume a humanoid to shift.
 > - In this revised discovery, the stranger escapes and does not identify a pack, Strahd, or a witch. His private account is that he killed the scout after being confronted while hunting; the scout had followed signs of him beyond the perimeter. Kiril did not witness the killing. Since this is not a full-moon night, the transformed stranger must be a born lycanthrope or an infected werewolf who has embraced the curse; which is undecided. The encounter, the scout's death, and what the two ordinary hunters do with their knowledge are proposals. This differs from the killed, informative stranger and Inner Circle hunters in [Clan Lore](../clan_lore_dm.md#7-kirils-discovery) and [The Wolfir Heir](wolfir-heir.md); those plans need adaptation if this version is chosen.
 > - Kiril makes a genuine alliance and threat. Strahd's precise role in influencing him is intentionally unresolved; Ivan's conviction is not presented as proof of a particular mechanism. No personal meeting with Strahd or knowledge of the private ultimatum is assumed.
-> - Skennis still favors Ivan before the exile in this proposed reconstruction. [Clan Lore](../clan_lore_dm.md) leaves his public response to Kiril's succession unresolved; do not treat either response as established. The clan's response and migration remain open in [The Wolfir Heir](wolfir-heir.md).
+> - Skennis still favors Ivan before the exile in this proposed reconstruction. For his subsequent public challenge and defeat, follow the DM's chosen continuation below rather than the unresolved response in [Clan Lore](../clan_lore_dm.md) or the older reconstruction in [The Wolfir Heir](wolfir-heir.md). Other migration details remain open unless separately confirmed.
 
 ## Decision
 
-On 2026-11-30, the DM requested a wording correction to preserve the ultimatum in Ivan's fixed backstory: Kiril threatens Strahd's wrath unless Ivan surrenders his leadership claim and leaves, demands he leave that night, and threatens him if he returns or tells the pack. The scene remains exploratory; no other proposed events or outcomes were chosen.
+On 2026-11-30, the DM requested a wording correction to preserve the ultimatum in Ivan's fixed backstory: Kiril threatens Strahd's wrath unless Ivan surrenders his leadership claim and leaves, demands he leave that night, and threatens him if he returns or tells the pack.
+
+The DM liked the direction in which Kiril is **indirectly involved in Strahd's attack on the village of Barovia**. The workshop connects that involvement to Kiril's pursuit of strength and his later alliance. The scene and exact mechanism remain exploratory; the DM has not chosen every proposed detail below.
+
+### Working decisions: northern leadership before the migration
+
+On 2026-11-30, the DM accepted the following as a good starting outline, with details still to resolve. These decisions develop this concept; they do not integrate it into campaign files or make invented events player knowledge. Status remains `exploring`.
+
+#### Agreed sequence
+
+1. **Bargain before northern leadership.** The first Lysaga visit still ends without a bargain. After a later bargain empowers him, Kiril finds the northern pack, impresses Ravka and secures its leadership **before** bringing the southern clan. He does not arrive unannounced with an entire community and only then attempt a takeover. The means of finding the den, impressing Ravka and replacing its previous leader remain open.
+2. **Prepare in the north, not through a secret campaign at home.** Kiril secures northern backing and a destination before returning south. Practical arrangements for receiving the families should precede their arrival; their precise scope is open. He must leave someone able and willing to maintain his northern position while he fetches his people. Ravka doing so is a candidate, not an assigned fact.
+3. **Return directly to Ivan.** Kiril seeks Ivan out alone as soon as he returns, rather than spending days covertly recruiting southern supporters. The DM specified that he explains his absence to Ivan by claiming to have visited Strahd: **that personal visit is a lie; the alliance is real**. Any immediate questions from other clan members need only a brief response or deferral until the gathering, not an elaborate secret interval.
+4. **Preserve the fixed ultimatum and departure.** Kiril threatens Strahd's wrath unless Ivan willingly surrenders his leadership claim and leaves that night, with consequences if he returns or tells the pack. Ivan requests the false farewell letter, Kiril agrees, and Ivan leaves that night. Do not replace these facts with a benevolent warning, staged threat or new choice.
+5. **Public challenge the following morning.** With Ivan gone, Kiril gathers the clan, explains his absence through his discovery of the northern pack, brings evidence and accuses Skennis of concealing the truth and betraying their trust. The discovery is real; the claim that concealment amounts to betrayal is Kiril's interpretation. Ivan's letter makes his withdrawal appear voluntary and removes the obvious alternative successor.
+6. **A contested uprising, not instant unanimity.** Skennis defends secrecy as protection and warns about the northern pack's allegiance and customs. Some members see his reasons; others see withheld choices and a failing policy. Kiril offers an already-secured destination and practical help. Skennis physically challenges him and is defeated and injured, as confirmed below; Kiril's display adds fear and respect without proving his accusations. Enough of the Inner Circle chooses him under pressure, preserving its established role in selecting the leader. Others can travel to remain with their families without endorsing his accusations or trusting him.
+7. **Decision, then preparation and migration.** Allow time after the public break for debate, scouting, packing and gathering families. Do not force all of it into the following morning to preserve an old date. The northern pack is revealed before departure in this outline; Kiril can conceal the coercive terms and present the destination as allies and shelter rather than forced absorption. This supersedes the older proposal that ordinary members learn of the north only after leaving home.
+
+#### Chosen continuation: Skennis's defeat and the stolen focus
+
+> [!important] DM-confirmed direction - 2026-12-01
+> The DM chose **Skennis falsely accused and confined at the den; Emil rebels to free him and is subsequently sent to Castle Ravenloft**. The following decisions supersede incompatible older proposals within this storyline. They do not integrate campaign files, rewrite fixed backstories, or make these events known to Ivan. The broader concept remains `exploring` because other parts are unresolved.
+
+**Before the migration:**
+
+1. After Ivan leaves, Kiril exposes Skennis's concealment of the northern pack to the southern clan, as in the agreed public gathering. This does not establish that he reveals the private ultimatum or admits that Ivan's farewell letter is false.
+2. Skennis physically challenges Kiril. Skennis is no longer as powerful as he once was; Kiril defeats and injures him while demonstrating his enormous strength before the clan.
+3. The display earns Kiril a measure of respect and fear among the southerners, not unanimous agreement or affection. Skennis's injuries further reduce his fitness for subsequent fights. Their specific nature, recovery, and any mechanical consequences remain undesigned; no permanent disability or new rule is assumed.
+4. Emil is enraged by his father's treatment but understands that he cannot defeat Kiril directly. His initial restraint is not acceptance of what happened.
+
+**After the confirmed Neyavr 1 morning arrival:**
+
+5. Skennis defends someone against mistreatment by a northern pack member and makes an enemy. His standing as the new leader's father deters a physical attack against him; it does not prevent resentment or later retaliation. The person defended and the particular misconduct remain open.
+6. Meanwhile, two northern hunters have stolen Ravka's precious focus, her only item allowing communication with Patrina, hoping to gain power for themselves. They do not know Emil when they take it. Their mission, access to the focus, departure, and knowledge must be placed explicitly around the arrival; no northern operation is retroactively Kiril's order.
+7. In the chosen plot's intended branch, the hunters lose the focus and return without it. Their northern friend covers for the theft by accusing Skennis. He resents the southern influx, fears Kiril's power without respecting him, and has the additional grievance from Skennis's intervention. The hunters themselves do not originate the accusation.
+8. Ravka is furious at losing her sole channel. Skennis is confined at the den on an unresolved accusation, without irrefutable proof of guilt. Kiril allows the detention to continue; removing his father's interference also benefits him. This is not a sound conviction or an unavoidable consequence of the evidence.
+9. Emil's rebellion is an attempt to free Skennis after the detention. He is caught and demonstrates that he is a capable fighter or organizer and a credible active threat. His actual defiance is a more serious challenge to Kiril's authority than the unproven theft allegation against his father.
+10. Kiril sends Emil to Castle Ravenloft rather than keeping him confined with the clan. The distinction is the danger of Emil organizing further resistance, not merely Kiril being angrier with him. Skennis remains imprisoned locally. Kiril's choice still compromises his family's safety; political usefulness does not absolve him.
+
+**Still to design:**
+
+- **Evidence and timing:** How the accuser makes Skennis a credible suspect and shields the hunters. If the theft precedes the southern arrival, establish why the apparent disappearance window includes Skennis; a proven pre-arrival disappearance would defeat a claim that he personally stole it after arriving. No specific false sighting, planted wrapping, or other evidence is approved yet.
+- **The physical transfer:** The DM approved two conditional routes in [Caspian's concept](../../caspian/concepts/the-blade-at-the-threshold.md#conditional-crystal-acquisition---dm-approved-2026-12-01): deliberate placement for a false ritual, abandoned only if retrieval becomes unsafe; or surrender in exchange for a trapped companion's safe passage. Encounter placement and execution remain to design. Equipment melds into wolf form; an accidental combat drop is not a solution. Their empty-handed return is a planned branch, not permission to override combat outcomes, move the focus automatically, or force a PC to accept it. Keep C7 and C11 separate; Caspian's eventual contact is an unexpected opportunity for Patrina.
+- **The detention and rebellion:** The conditions and duration of Skennis's confinement, his own response, Emil's allies and actions, and how the rebellion fails. Keep Skennis active in his defense rather than conveniently silent.
+- **Castle custody:** The report, Strahd's reason to accept Emil, Kiril's requested and accepted terms, escort, route, and actual arrival date. None is automatically supplied by Kiril's decision to send him. This follows the hunters' return and cannot already have occurred at the Session 8 crossroads.
+- **Revelation and aftermath:** How the players can expose the frame, what the families know and do, and how Kiril responds to evidence. Clearing Skennis does not erase Kiril's responsibility for prolonged detention or Emil's transfer.
+
+For the focus's connection to Ashcairn and Patrina, see [Caspian's concept](../../caspian/concepts/the-blade-at-the-threshold.md). Its trance mechanism, provenance, and the separate proposed lens remain undeveloped; choosing this theft plot does not approve their other proposed powers or history.
+
+#### Motive under development
+
+The DM wants more than Kiril's jealousy alone and raised two possibilities: northern experience convinces him Ivan would intervene and risk being killed, or Ivan is the strongest competing southern figure besides Kiril and must be removed. The working recommendation combines them: Ivan is a credible rallying point against the pact and relocation; Kiril also tells himself exile will keep Ivan alive. The balance and triggering northern event are **not decided**. Kiril's affection, jealousy, ambition and responsibility all remain real. His belief about how Ivan would respond is a prediction, not a newly invented past action or a decision for Ivan's player.
+
+Exile rather than murder can preserve that bond while avoiding a martyr and making the false letter politically useful. Emil's lack of Ivan's succession position and Kiril underestimating him are possible reasons Emil is not also removed; these explanations remain proposals.
+
+#### Personality and evidence checks to develop
+
+- **Marek:** His pursuit of the stranger makes early support for action plausible. He can corroborate what he saw, not Skennis's hidden knowledge or an alliance he did not witness.
+- **Dena:** Her caution and concern for companions support demanding investigation and protection for families, not automatically endorsing a coup. Qualified support or dissent remains possible.
+- **Emil:** His established hurt over Ivan's apparent abandonment can coexist with concern for Skennis and vulnerable clan members. Accompanying an evacuation need not mean approving Kiril. Preserve room for his later resistance.
+- **Skennis:** Keep him calculating and capable of answering the accusation. He need not deny a true discovery, confess every secret, or become conveniently silent. He favors Ivan before the exile.
+- **The Circle and families:** Longstanding trust in Skennis does not vanish at a speech. Possible conditions include independent scouts, keeping families together and preserving customs. No individual Circle vote or new Circle personality has been assigned.
+- **Proof:** Marek and Dena's discovery account supports the existence of another werewolf and the scout's death, not every claim Kiril makes. A northern representative, recognizable evidence or an admission from Skennis could establish the concealed branch. Which evidence Kiril brings remains open; his increased strength alone proves neither Skennis's betrayal nor the destination's safety.
+
+#### Lysaga's help and the siege
+
+The DM wants Lysaga's assistance considered as part of the deal, including getting the clan past the siege. The form and terms remain open. Her interest is consolidating a useful force under Strahd, not altruism.
+
+The proposed low-impact option is a guide and scouts identifying a viable crossing away from the blocked road. If passage requires moving undead or arranging noninterference, establish a message, the cooperation of whoever actually commands that section, a time window and travel time for the agents involved. Do not assume Lysaga commands the horde or that her presence, a token or daylight makes the families safe. Success could reinforce Kiril's credibility without making every clan member loyal to him. None of this changes the played siege or establishes that Strahd knows Kiril's private ultimatum.
+
+#### Travel findings, not selected dates
+
+- The logistics check estimated **Berez to the den: 10 miles / 3 hours 20 minutes** on the stated route, before finding it or detours; allow roughly a day with a reliable lead. Sources: [Arc Q](../../../Act%20III%20-%20The%20Broken%20Land/Arc%20Q%20-%20A%20Shining%20Beacon.md) and [Arc L](../../../Act%20III%20-%20The%20Broken%20Land/Arc%20L%20-%20The%20Den%20of%20Wolves.md).
+- **Den to southern home:** roughly 10-12 hours of reference walking including the concept's unmapped 2-4-hour cave approach; allow two solo travel days before concealment or other delays. This is not a measured off-road route.
+- **Family migration:** retain roughly five days as a planning allowance, not a guaranteed duration. Add decision and preparation time separately; provisions, the siege and shelter for 50-150 newcomers still require solutions.
+- The agents proposed a later northern arrival around **Octyavr 13**, consolidation on **14-17**, return south on **18-19**, and exile on **23**. **Do not adopt that sequence unchanged:** the subsequently agreed immediate confrontation means return and exile occur the same night, not four days apart.
+- No exact arrival, coup, exile or departure dates were chosen. Recalculate around Ivan's fixed days of wandering, the inferred Octyavr 27 caravan, full moons, the approximately Octyavr 22 siege start and the expanded pack's position by the Session 8 crossroads. The original Octyavr 24-28 migration is not binding.
+
+#### Follow-up: when the southern clan arrives
+
+**DM-confirmed on 2026-11-30: the morning of Neyavr 1, 735 B.C., before the Session 8 crossroads encounter.** The DM explicitly identified this as an important anchor for all future werewolf planning. It means the southern families' arrival, not Kiril's earlier solo arrival and northern takeover. This supersedes its initial designation as a provisional working target.
+
+The DM also specified that ongoing northern operations are not caused by Kiril merely because he now rules the combined pack. Groups already away continue their existing activities under their original responsibility until they return to the pack and receive new orders. Do not recast an old raid or an uninterrupted hunt as his scheme; track the group's return and briefing before attributing a changed task to him.
+
+A matching provisional schedule is: Kiril returns and exiles Ivan on **Octyavr 23 at night**; the public gathering and initial preparations occupy **Octyavr 24**; the clan departs on **Octyavr 25**; movement and overnight camps occupy **Octyavr 25-28**, with the final approach to the den on **Neyavr 1 in the morning**. Every month has 28 days. This retains five travel dates, separates preparations from departure, and leaves Ivan several days alone before the inferred Octyavr 27 caravan.
+
+This schedule has little slack: Kiril must have secured northern cooperation and reception beforehand, and Lysaga's still-undesigned assistance must make the siege crossing feasible. The final camp must be near enough for an early arrival. Debate, packing, the crossing and the encounter's precise time still need checking; the upstream schedule remains provisional, but the arrival anchor is now confirmed. If those do not fit, revise the upstream schedule rather than shorten travel by assertion, move the confirmed arrival or change the logs. The families arrive into Kiril's existing northern rule; this is not the day he first wins leadership.
+
+**Rejected or superseded:** bringing the southern families before securing northern leadership; a days-long secret persuasion campaign after returning home; an unexplained interval between returning and approaching Ivan; automatic unanimous support; bypassing the Inner Circle without explanation; and compressing preparation merely to protect illustrative dates. Earlier chapter prose and the older chronology are not a second, concurrent version of these decisions.
+
+## Workshop: the road to the bargain
+
+> [!info] Proposed bridge, not yet integrated
+> The character-by-character workshop produced the following possible sequence. It is not a new account of played events, and the existing chapter III does not yet include it. Preserve Ivan's fixed backstory: Kiril's bond with Ivan, his genuine alliance and the threat are real; Skennis still favors Ivan before the exile.
+
+1. **A reason to return.** After the first meeting, Kiril gets home safely as far as he knows. New, unidentified tracks near an outpost unsettle him after the scout's death. He wants to investigate beyond the boundary; Skennis refuses because he fears exposing the clan. Kiril's concern for their safety and his resentment at being told to wait both help motivate a second journey to Berez. The tracks do not prove the stranger has returned.
+2. **A deliberate risk.** Kiril tells Lysaga that he can take a wolf's shape and keep his mind, and offers his own service, not his clan's. He withholds his family and home. This is a risk, not a guarantee that she or Strahd cannot eventually trace him.
+3. **A service with consequences.** Lysaga has a plausible lead suggesting that people have hidden supplies intended for the village of Barovia, which is preparing for Strahd's threatened punishment. She asks Kiril to track them and report what he finds. He knows his report may put villagers' food in danger, but accepts for a chance at strength and recognition. The observers, carriers, cache, lead, task, and outcome still need to be established; a sighting of bundles alone does not prove a cache exists or reveal its location.
+4. **The brew.** In the workshop's hypothetical successful version, Kiril finds the cache, reports it, and Lysaga has the account verified. She offers the brew after he demonstrates his controlled transformation, warns that it can heighten pride and bloodlust, and cannot guarantee his judgment will remain unchanged. He drinks voluntarily, believing he can master it. His choice and the risks are not yet a written scene or a settled mechanical effect.
+5. **The alliance is separate.** A proposed chain has Lysaga send his deed and personal offer through a witch to Ludmilla, who chooses whether to present it to Strahd. Strahd may accept, and an acknowledgment could return via an agreed meeting point. Their individual reasons and the actual terms need developing; Lysaga cannot promise Strahd's acceptance, and the brew alone is not an alliance. No personal meeting, promise of authority, or order to threaten Ivan is assumed.
+6. **The exile.** Over time the brew may intensify Kiril's existing pride and bloodlust, while Ivan remains Skennis's favored successor. Kiril ultimately makes the genuine threat recorded in Ivan's backstory. His earlier love for Ivan was real, and the brew does not remove responsibility for his choice; the exact role of Strahd's influence remains open.
+
+**Workshop result:** An alternative conversation about exposing a raven roost ended without a bargain: Kiril refused after Lysaga said her strix would hunt the ravens. The later cache exchange was a separate hypothetical test, not a continuation or established event. Kiril's and Lysaga's Writers accepted its proposed terms and, assuming the cache was found and verified, Kiril chose to drink; the successful search and all downstream results still require a credible story.
+
+**Scale of the harm:** The DM liked Kiril's indirect involvement in the attack, not a rewrite of the siege. One possible consequence is the loss of a particular reserve, with a real cost to its intended recipients. Do not claim Kiril caused Strahd's decision to attack, that the cache fed the whole village, or that specific deaths followed without separately establishing those facts. The village's preparations and the events played in [Session 4](../../../sessions/Session%204/log.md) and [Session 6](../../../sessions/Session%206/log.md) remain intact.
+
+**Older plans:** The discovery and immediate bargain in [The Wolfir Heir](wolfir-heir.md) and [Clan Lore](../clan_lore_dm.md) do not match this narrative and workshop. Do not treat them as the same sequence; reconcile them only if this bridge is chosen for integration.
+
+## Test integration
+
+## Open questions
+
+- [ ] **The cache and its people:** Who gathers the supplies, for whom, and why store them outside the village? Where is the cache, how long does it remain, and how can Kiril find it? Who observes the carriers, how does the information reach Lysaga, and how is his report verified?
+- [ ] **Consequences for Barovia:** What does Lysaga or another servant actually do with the supplies, who experiences the loss, and how does that affect preparations without contradicting the siege or session logs?
+- [ ] **Return and secrecy:** What makes the new tracks and Skennis's refusal credible? How does Kiril account for repeated absences and avoid leading observers toward his clan? His precautions cannot guarantee secrecy.
+- [ ] **Bargain and alliance:** Set the actual task, reward, warning and terms; decide what Kiril offers personally, why Lysaga values it, how Ludmilla and Strahd respond, and how an answer reaches him. Do not assume the brew, a petition, or Lysaga's recommendation automatically establishes Strahd's acceptance.
+- [ ] **Clan disclosure:** Why and when does Kiril allow the brief report of the southern clan, its broad origin, inherited lycanthropy and distinct customs to reach Strahd through Ludmilla? What does he withhold, and why does he judge the risk worthwhile?
+- [ ] **From strength to ultimatum:** What changes over the weeks, what is the brew's effect versus Kiril's own choices, and what prompts him to confront Ivan that particular night? Preserve the fixed threat and letter without assuming Strahd ordered them.
+- [ ] **Travel and calendar:** Schedule each home-Berez journey, the search, verification and two-way messages, allowing for the estimated two-day travel legs, concealment, delays and the clan's forced full-moon transformations. All illustrative dates remain unconfirmed.
+- [ ] **Morgantha's knowledge:** Decide whether her arrangement with Lysaga predates meeting Kiril; the proposed timing would make the customer story a cover, but Milo's delivery remains open. Check [Grim's concept](../../grim/concepts/the-honest-price.md#decision).
+- [ ] Next time this thread is developed, determine a believable way Kiril impresses Ravka when he arrives seeking leadership, using both characters' personalities.

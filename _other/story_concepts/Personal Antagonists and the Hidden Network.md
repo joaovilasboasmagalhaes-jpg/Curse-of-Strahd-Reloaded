@@ -18,6 +18,7 @@ She does not need to be the author of every tragedy. Other antagonists have inde
 ## Antagonist and rival
 
 - **Personal antagonist:** An established major opposing force with power, resources, and a reason to stand in the character's way. The DM wants these figures already formidable rather than becoming powerful alongside the party.
+- **Long-game presence:** Seed the personal antagonist early through their actions, agents, or consequences; escalate their pressure across the story toward a climactic confrontation near the end. A late name reveal or boss fight without an earlier footprint is not enough. This is a pacing goal, not plot armor: if the players defeat the antagonist early, let that victory stand.
 - **Rival:** A character whose bond, competing aims, or choices create a recurring personal conflict without necessarily making them the main enemy. Ivan and Kiril are brothers and rivals in the spirit of Naruto and Sasuke or Goku and Vegeta. Their conflict may be severe, but reconciliation is possible and neither its outcome nor Ivan's choice is predetermined. Kiril's own choices and their consequences remain real.
 
 This distinction describes the intended roles in this concept, not a universal rule that a rival cannot be powerful or an antagonist cannot change.
@@ -101,4 +102,4 @@ Not requested or performed. No campaign, player, or session files have been chan
 
 ## Decision
 
-On 2026-11-30, the DM established the desired overall direction: each player character has a powerful personal antagonist; Kiril is understood as Ivan's rival rather than simply his enemy; and Anastrasya pulls many hidden strings by connecting existing ambitions rather than originating every tragedy. The candidate lineup and individual network connections remain in development. No integration has been approved.
+On 2026-11-30, the DM established the desired overall direction: each player character has a powerful personal antagonist; the antagonist should be seeded early, build across the story, and have a climactic confrontation near the end; Kiril is understood as Ivan's rival rather than simply his enemy; and Anastrasya pulls many hidden strings by connecting existing ambitions rather than originating every tragedy. The candidate lineup and individual network connections remain in development. No integration has been approved.
