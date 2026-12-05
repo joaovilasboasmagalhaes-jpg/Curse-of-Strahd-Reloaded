@@ -1,0 +1,3 @@
+History of the North—Return of the Beast (1367- ?):
+
+Sages, philosophers, historians, and priests alike feel an ill-boding in the chill air. They predict a slow change over the next decade, but within the lifetime of men born on the first day of this age. They believe that the beasts that once ruled the land plan to return to claim what's rightfully theirs, imprisoning and enslaving the crowns. Where elves once reigned, men now rule, but their hold—as true for all civilizations before—is tenuous at best.

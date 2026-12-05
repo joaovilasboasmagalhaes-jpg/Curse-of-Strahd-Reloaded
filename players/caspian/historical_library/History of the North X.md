@@ -1,0 +1,5 @@
+History of the North—1370, Year of the Tankard:
+
+Even before spring has graced the Savage North, reports of treants massing in the High Forest have reached all of the northern cities. It seems that all of the creatures of the forest have mobilized to restore the High Forest after the fall of Hellgate Keep. Something must still reside below the ruins of Hellgate Keep, however, for the Company of the Jaded Heart never emerged from the depths below the city. The treants have since blocked entrance into the ruins, sealing whatever evil still lurks within far below the sight of man.
+
+But there is other activity in the North as well. Luskan still flirts with war, tempting neighboring cities and yet staying just below the wrath of Waterdeep. The barbarians still brew in the north, quick to take offense at innocent incursions into their sacred holdings. Rumors of Zhentarim agents scouring the Fallen Lands for powerful magic from long-lost Netheril continue to circulate. And adventurers still abound in the Savage Frontier.
