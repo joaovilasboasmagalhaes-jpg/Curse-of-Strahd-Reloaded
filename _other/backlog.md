@@ -20,7 +20,7 @@ Tasks here are not associated with a session. Origin information is retained for
 - **Origin:** DM's Caspian/Ivan concept discussion, 2026-12-01; [Caspian's focus and interrogation concept](../players/caspian/concepts/the-blade-at-the-threshold.md) and [Ivan's northern-pack chronology and hunter-knowledge limits](../players/ivan/concepts/kiril-before-exile.md).
 - **Scope:** Decide what each hunter actually knows about Ravka, the pack's raids beyond the Mists, the stolen focus, its speaker, and Kiril's first visit; distinguish firsthand observations, hearsay, ignorance, and anything they might conceal or lie about. Caspian can seek leads to Ashcairn's attackers without their being assumed participants in the raid; Ivan can seek information about Kiril and his clan.
 - **Confirmed boundary:** They have no knowledge of the southern clan, except that they saw Kiril when he first came to take control of the northern pack. Do not give them knowledge of the later migration, Ivan's family relationships, or the planned Skennis/Emil events. Their precise observations, departure timing, and disclosures remain to be designed consistently with this limit and the confirmed Neyavr 1 arrival.
-- **Context:** Details deliberately left open. This task does not schedule an interrogation, guarantee cooperation or revelations, or automatically become session prep. Caspian's stronger history-based connection to the focus remains a separate open design question in his concept.
+- **Context:** Details deliberately left open. This task does not schedule an interrogation, guarantee cooperation or revelations, or automatically become session prep. Caspian's chosen saved-briefing hook does not depend on interrogation; a further history-based connection remains open in his concept.
 
 ### B003
 
@@ -33,3 +33,12 @@ Tasks here are not associated with a session. Origin information is retained for
 - **Book ideas:** For Sergei's wedding, consider an incomplete account that announces the wedding and stops abruptly, or a later account that reports it as cancelled or clouded in mystery. Treat the latter as possible claims, not established facts, and respect existing accounts. A separate small book could mention the Vistani helping a wounded Strahd; this is a smaller-scale story, not a major history-book entry. Establish each author's knowledge and how the book reached its collection.
 - **Boundaries:** Preserve existing books, access conditions, discoveries, and mystery gates, including the Baron's library having no text that identifies the platinum ring. Distinguish documented facts, author bias, folklore, and DM-only secrets; do not turn the collections into omniscient campaign summaries. Any browsing/check procedure remains to be agreed.
 - **Context:** Approved for the non-session backlog only. No books or campaign changes have been adopted, and this task does not automatically become session prep.
+
+### B004
+
+- **Priority:** Unassigned
+- **Status:** Open
+- **Task:** Develop the magical connection that lets Patrina contact a holder of her Tenebrous-shard focus from her existing refuge.
+- **Origin:** DM's Caspian focus discussion, 2026-12-06; [The Blade at the Threshold](../players/caspian/concepts/the-blade-at-the-threshold.md#mist-guide-and-rituals---exploring-2026-12-06).
+- **Scope:** Reconcile the Tenebrous shard's link with Patrina's refuge hidden in the Vampyr's psychic link despite amber's magical insulation. Specify a credible mechanism and its limits, including what each party can perceive; distinguish it from the shard's ordinary vestige contact. Consider the proposed bridge and its implications without assuming it is already designed.
+- **Boundaries:** The DM has accepted that Patrina can contact Caspian and that Tenebrous can tempt a holder, but has not chosen the bridge's mechanics, whether Patrina knows Tenebrous can still contact holders, or a move of the refuge. Preserve the existing refuge unless a change is separately approved. The exact temptation mechanics are also open. This deferred task does not automatically become session prep.
