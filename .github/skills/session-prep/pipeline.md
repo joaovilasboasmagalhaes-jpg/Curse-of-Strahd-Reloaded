@@ -2,7 +2,7 @@
 
 **Do:**
 
-- Determine session length.
+- Use four hours as the session length unless the DM specifies otherwise.
 - Determine where the session starts.
 - Identify the story beats that could reasonably occur.
 - Account for likely exploration, roleplay, and derailment.
