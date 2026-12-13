@@ -6,6 +6,7 @@ This directory contains reference material and campaign-planning notes related t
 
 > This snapshot combines established character facts with campaign hooks. Treat planned revelations as DM notes, not as information Agni or the other players already know.
 
+- **DM-confirmed home and year:** Widow's Peak near Daggerford, Toril; left in **1366 DR**. His earlier birthplace remains open. See [Party Origins](../../_other/story_concepts/Party%20Origins%20-%20Shared%20World%20and%20Timeline.md).
 - **Main goal:** Find Vasili and save his son Milosh from the vampiric curse that has taken hold of them both.
 - **Most distinguishing feature:** Agni is a Dhampir swordsman struggling with blood hunger and a powerful Blood Sense. He is determined not to feed on anyone without consent.
 - **Story and NPC hooks:** His burgundy eyes, scarred hand, and reactions to blood or undead can prompt questions. Doru and Father Donavich mirror Agni's fear for Milosh; Vasili's identity and the search for a cure are his central leads. See [Backstory](backstory.md), [Vampire Details](vampire_details.md), and [Campaign Integration](dm_campaign_integration.md).
