@@ -1259,26 +1259,80 @@ As the players travel west from the River Ivlis Crossroads, read:
 <div class="description"><p>You leave the crossroads behind and resume your westward journey. You follow the road as it bends around, then ascends the cliff, trudging up its steep, rocky incline. </p>
 <p>The fog is thick here, obscuring the top of the cliff overhead. The road itself grows narrow and treacherous, with loose stones and deep ruts that make it difficult to maintain your footing. </p>
 <p>Soon enough, though, the road levels out, continuing past a ruined three-story watchtower perched atop the edge of the cliff. </p>
-<p>The tower's old stone walls are covered in moss and ivy, its rotten wooden door hanging off its hinges. Nearby, two fresh graves sit against the road. An animal's corpse seems to lie in the tall grass not far away.</p></div>
+<p>The tower's old stone walls are covered in moss and ivy, its rotten wooden door hanging off its hinges. Nearby, two fresh graves sit beside the road.</p></div>
+
+The road is roughly 15–20 feet wide here. The graves lie clear of the road on the same side as the tower, before it on the party's approach. The tower is roughly 30 feet across, with its entrance facing the road. It stands on a raised rocky spur, giving its old lookouts a view along the road and across it toward the cliff and valley below. When the party comes level with the graves, describe [[#The Graves]] before the scent below.
+
+The wind generally blows downhill toward the crossroads. The wolf lies behind the tower as seen from the graves, screened from the approaching party by the tower and low bushes; its scent does not initially reach the graves. After describing the graves, a brief shifting gust carries a faint scent around the tower. Tell Ivan:
+
+<div class="description"><p>A faint, sour-sweet smell reaches you on the breeze, mingling with the scent of wet grass and earth. It is the smell of something dead, long past fresh.</p></div>
+
+If Ivan is elsewhere, or the party takes another route, give him the scent when he moves downwind of the wolf instead. Do not prevent the players from finding the wolf or leaving without investigating the graves.
+
+> [!warning]+ **DM Only: Elga's Urn and Agni's Blood Sense**
+> No undead are established at the watchtower; the wolf and the people in the graves are dead, not undead. If the skeletal rider or horse nevertheless comes within 300 feet of Elga, her Urn glows: tell the player.
+>
+> **Agni's Blood Sense: check thirst stage/activation; tell the player if active.** Ireena, Muriel in raven form if accompanying the party, and any other living companions or characters are detected only while within 30 feet; check their positions as they enter or leave range. The sense reveals location, bloodied status, and which detected creature has the lowest current HP, not identity. The dead wolf and buried bodies do not trigger it.
 
 Pause to allow the players to act or react. If the players remain silent, continue to [[#C7. The High Road]] below. Otherwise, allow the players to explore the area.
-## The Watchtower
-The ruined watchtower was built as a lookout post by the Order of the Silver Dragon long ago. It has the same structure as the <span class="citation">Guard Tower (p. 157)</span> at Tsolenka Pass, with the following changes:
+## Tracks and Signs
+Ivan's clan passed the watchtower several days ago. A broad patch of grass beside the road has been crushed and the earth beneath it scuffed; near the wolf is a partial footprint in softer ground. These signs do not prove who passed or that every member of the clan was present.
 
-* The tower door has been half-pulled from its hinges and can be opened easily.
-* The temperature and wind in the tower are far less severe.
-* There is no dire wolf's head mounted above the hearth.
-* There are neither statues nor skeletons atop the battlements.
+If a player examines the signs or follows the trail, use the following Wisdom (Survival) checks. Ivan has advantage where indicated because he knows his clan's habits.
+
+| Sign or action | DC | Ivan has advantage | What the player learns |
+| --- | :---: | :---: | --- |
+| Clan's trail | 35 | ✅ | The faint traces continue west, and the player can follow them while the trail remains discernible. |
+| Crushed grass and scuffed earth | 16 | ✅ | Many people passed this way several days ago, leaving a broad disturbance rather than just a few isolated tracks. |
+| Partial footprint near the wolf | 16 | ❌ | Someone approached the wolf, but the incomplete impression does not identify who it was. |
+
+Following the trail requires another check after each rest. On a failure, the player loses the trail; searching for it again outdoors takes one hour. The stone on the wolf and the signs of a large group may lead Ivan to suspect his clan, but do not confirm its identity or its members' safety.
+
+## The Watchtower
+The ruined watchtower was built as a lookout post by the Order of the Silver Dragon long ago. It has the same structure as the <span class="citation">Guard Tower (p. 157)</span> at Tsolenka Pass. Its door has been half-pulled from its hinges and can be opened easily.
+
+### Ground Floor
+When the players enter the tower, read:
+
+<div class="description"><p>The ruined door gives way with a soft scrape. Inside, the stones hold a damp chill, but the air is calmer than it is on the exposed road. A hearth faces the entrance, its ashes long since settled. Three windows let in a dim, gray light. Along the south wall, worn stone steps climb to the floor above.</p></div>
+
+The stairs rise 20 feet to the upper floor.
 
 If the players explore the watchtower, they find a broken silver pendant carved to resemble a dragon lying on the ground of the first floor, close to the entrance. The pendant is always cold to the touch.
 
-From atop the battlements of the watchtower, the players can see Tser Falls to the northwest and Tser Pool to the northeast. To the south, above and beyond the slopes of Mount Ghakis, they can see only an impenetrable wall of thick, gray fog.
+### Upper Floor
+When the players reach the upper floor, read:
+
+<div class="description"><p>Gray light enters through windows set around the upper room. A stone hearth sits beneath a bare wall. An iron ladder, rusted but fixed in place, reaches a wooden hatch overhead. A faint draft stirs the dust.</p></div>
+
+The hatch opens onto the rooftop.
+
+### Rooftop
+When the players reach the rooftop, read:
+
+<div class="description"><p>The hatch opens onto empty battlements, forty feet above the ground. To the northwest, Tser Falls descends through the valley, while Tser Pool lies to the northeast. To the south, above and beyond the slopes of Mount Ghakis, an unbroken wall of thick gray fog obscures the view.</p></div>
+
+There are no statues or skeletons atop the battlements.
 ## The Graves
+When the players come level with the graves, read:
+
+<div class="description"><p>Two low mounds of earth lie side by side beyond the edge of the road. On each grave, small, pale pebbles flecked with rust have been pressed close together into the soil, forming a rising sunburst. One of the sunbursts is visibly incomplete: a single pebble is missing, leaving a clear gap in one of its rays.</p></div>
+
 The two graves hold the remains of two Barovian refugees who were slain by wolves during the journey to Vallaki some time ago. A DC 12 Wisdom (Survival) check reveals that the graves are no more than a few weeks old.
 
-Small pebbles have been arranged in the soil atop each grave to form the shape of a rising sunburst.
+Neither grave bears a name. Elga's record mentions villagers who departed for Vallaki, including an unnamed group, but the graves alone do not establish which people are buried here.
 ## The Corpse
-The corpse belongs to a wolf killed by spears and crossbow bolts, and has mostly rotted away. The Barovian refugees left it here after slaying it and driving off the other members of its pack.
+The wolf lies a little way off the road, about 10–15 feet behind the tower wall as seen from the graves, partly hidden among low bushes. It is out of sight from the party's approach.
+
+If the players approach the corpse, read:
+
+<div class="description"><p>The remains of a wolf lie partly hidden beneath the tangled branches of low bushes. Patches of matted gray fur cling to its decaying body, and bone shows through in places. A single pale, rust-flecked pebble rests in one of its empty eye sockets.</p></div>
+
+The corpse belongs to a wolf killed by spears and crossbow bolts, and has mostly rotted away. The Barovian refugees left it here after slaying it and driving off the other members of its pack. Partly concealed in the bushes off the road, it has not been fed on or carried away by scavengers.
+
+A member of Ivan's clan took the pebble from one grave's sunburst and placed it over the wolf's eye after the refugees passed. The traveler saw the pebble as something already set aside for the dead and shared it with the wolf, without intending to dishonor the grave.
+
+The pebble is pale and rust-flecked like those on the graves. If the players compare them, point out the resemblance; it is a clue, not proof that this pebble filled the gap. If Ivan sees it, tell him that it recalls his custom of covering a dead creature's eyes to shield its spirit from the Mists; the stone alone does not reveal who placed it.
 # C7. The High Road
 The journey from the River Ivlis Crossroads to Tser Falls is seven-and-a-half miles long, or two-and-a-half hours.
 ## C7a. The Ravine

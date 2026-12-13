@@ -42,3 +42,11 @@ Tasks here are not associated with a session. Origin information is retained for
 - **Origin:** DM's Caspian focus discussion, 2026-12-06; [The Blade at the Threshold](../players/caspian/concepts/the-blade-at-the-threshold.md#mist-guide-and-rituals---exploring-2026-12-06).
 - **Scope:** Reconcile the Tenebrous shard's link with Patrina's refuge hidden in the Vampyr's psychic link despite amber's magical insulation. Specify a credible mechanism and its limits, including what each party can perceive; distinguish it from the shard's ordinary vestige contact. Consider the proposed bridge and its implications without assuming it is already designed.
 - **Boundaries:** The DM has accepted that Patrina can contact Caspian and that Tenebrous can tempt a holder, but has not chosen the bridge's mechanics, whether Patrina knows Tenebrous can still contact holders, or a move of the refuge. Preserve the existing refuge unless a change is separately approved. The exact temptation mechanics are also open. This deferred task does not automatically become session prep.
+
+### B005
+
+- **Priority:** Low
+- **Status:** Open
+- **Task:** Decide how returning home from Barovia works, including the destinations and times available to travelers from different eras.
+- **Origin:** [Party origins investigation, Section 8](<story_concepts/Party Origins - Investigation.md#8-returning-home-and-revealing-the-truth>).
+- **Context:** The ideas that the Mists retain a trail to each traveler's departure and protect the Priory's fate after Strahd's defeat are deferred proposals, not integrated rules. The mechanism and consequences remain undecided; this task does not automatically become session prep.
