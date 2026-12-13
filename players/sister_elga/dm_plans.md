@@ -167,23 +167,23 @@ Ferd held souls because he could not bear to lose them, and accidentally built t
 ## Monastery Event Summary (DM Notes)
 
 ### The Convergence & The Creation of the Heart of Sorrow (351 B.C.)
-- **The Initial Lock-On:** In their home world, Abbot Ferd and the Priory of the Ven initiated a grand soul-cleansing divination rite designed to search the multiverse for the deepest concentration of undead suffering. The ritual locked directly onto the most cataclysmic dark event of that era: the **Wedding Massacre at Castle Ravenloft in 351 B.C.**, where Strahd forged his pact with the Dark Powers, slew Sergei, drove Tatyana off the Overlook, and butchered his guards.
+- **The Initial Lock-On:** During Elga's week away in **1580 DR**, Abbot Ferd and the Priory of the Ven near Uthmere on Toril initiated a grand soul-cleansing divination rite. It reached across time and space to the **Wedding Massacre at Castle Ravenloft in 351 B.C.**, where Strahd forged his pact with the Dark Powers, slew Sergei, drove Tatyana off the Overlook, and butchered his guards. The Toril year of the wedding remains unknown.
 - **The Misguided Attempt at Salvation:** As the Priory received overwhelming, horrific visions of the carnage unfolding in Castle Ravenloft, Abbot Ferd and his monks panicked. In a desperate act of religious duty, they channeled all their sacred soul-gathering rites through the dimensional conduit to *rescue* and purify the escaping souls of the slaughtered guards and wedding victims.
 - **The Planar Inversion & The Heart’s Birth:** Because Barovia was simultaneously tearing away from reality into the Demiplane of Dread, the Priory’s divine soul-gathering matrix inverted. Instead of ushering the souls to Kelemvor's Fugue Plane, the colossal spiritual vacuum congealed the blood, despair, and trapped spirits of Strahd's first victims into a massive, crystalline soul-engine hovering at the apex of Ravenloft's high tower: **The Heart of Sorrow**.
-- **The Temporal Backlash:** The dimensional feedback destroyed the monastery in the material world and dragged the entire structure through time and space, depositing it as a smoking, half-ruined priory in the shadow of Mount Ghakis / Argynvostholt in early **352 B.C.** (383 years before the current 735 B.C. campaign).
+- **The Temporal Backlash:** The feedback dragged the central structure and surviving brethren through time and space, depositing the damaged priory near Mount Ghakis / Argynvostholt in early **352 B.C.**, about 383 Barovian years before 735 B.C. Real fire, rubble, and bodies remained on Toril for Elga to find. Her rune journey is separate and brings her to Barovia in 735 B.C.; its origin remains unresolved.
 
 ### Strahd's Hunt for the "Author" & The Rahadin Prototype
 - **Strahd Discovers the Heart:** When Strahd surveyed the wreckage of his castle the morning after the massacre, he found the dried husks of his victims and the mysterious Heart of Sorrow pulsing above. He recognized that an alien, astonishingly sophisticated soul-containment matrix had formed it, but could not fully comprehend or command its potential.
 - **Hunting the Source:** Intrigued, Strahd sent scouts and searched the valley to find the "author" of this miracle. Within years, he discovered the disoriented Priory of the Ven hidden in the foothills.
-- **Sacking the Priory & Rahadin's Experiment (~360–375 B.C.):**
+- **Sacking the Priory & Rahadin's Experiment (~370–375 B.C.):**
   - Strahd raided the monastery, capturing Abbot Ferd and pillaging the Ven's research on soul-anchoring vessels and urn-craft.
   - Before applying this lore to himself, Strahd used Rahadin as a living test subject. The ritual anchored Rahadin against true death, but suffered an uncalculated side effect: the screams and lingering spirits of the dusk elves Rahadin had personally butchered became permanently bound into his spiritual aura, forming his terrifying psychic death-chorus.
-- **Weaponizing the Heart (590–595 B.C.):** Decades later, with the Ven's complete soul-framework deciphered, Strahd captured the vestige of the Devourer from the Amber Temple, sealed it within the Heart of Sorrow, and channeled the stolen power of the Ladies Three (the Fanes) into it, binding the life of Barovia itself to his own survival.
+- **Weaponizing the Heart (590–595 B.C.):** Roughly 215–225 years after the sack, Strahd captured the Devourer from the Amber Temple, sealed her within the Heart, and learned soul magic from her before channeling the Fanes' power into the Heart. His stolen Ven research can supplement this work; it does not replace the Devourer's teaching or his earlier bond to the Fanes.
 
 ### Present State (735 B.C.) & Sister Elga’s Arc
-- **The Monastery Ruin:** The monastery is now a 380-year-old ancient ruin in Barovia (detailed in [players/sister_elga/silent_cloister.md](players/sister_elga/silent_cloister.md)). Within it lies:
+- **The Monastery Ruin:** The priory arrived about 383 Barovian years ago and became a ruin roughly 360–365 years ago (see [Silent Cloister](silent_cloister.md)). Within it lies:
   - The charred remnants of the original *Tome of Records*.
-  - The trapped, restless spirits of Elga's long-lost brethren waiting to be shepherded home by her Urn.
+  - The trapped, restless spirits of Elga's long-lost brethren; her rites can offer local peace, but cannot shepherd them beyond the Mists while they remain.
   - The tragic, sealed fate of Abbot Ferd, who witnessed the horrific consequences of his well-intentioned rite.
 - **Cross-Campaign Breadcrumbs & World Touchpoints:**
   1. **Rahadin's Arrival ([Arc B](Act I - Into the Mists/Arc B - Welcome to Barovia.md#Rahadin’s%20Proclamation)):** His deathly choir triggers a violent purple resonance in Elga's Urn; Rahadin mocks her dead church and dismisses her urn as a harmless trinket.
