@@ -1,4 +1,4 @@
-History of the North—1370, Year of the Tankard:
+History of the North—1358, Year of Shadows:
 
 Even before spring has graced the Savage North, reports of treants massing in the High Forest have reached all of the northern cities. It seems that all of the creatures of the forest have mobilized to restore the High Forest after the fall of Hellgate Keep. Something must still reside below the ruins of Hellgate Keep, however, for the Company of the Jaded Heart never emerged from the depths below the city. The treants have since blocked entrance into the ruins, sealing whatever evil still lurks within far below the sight of man.
 

@@ -1,4 +1,4 @@
-History of the North—1368, Year of the Banner:
+History of the North—1356, Year of the Worm:
 
 As the dwarves settled in for the winter in their reclaimed city of Felbarr, a group of Zhentarim-sponsored adventurers broke into Great Worm Cavern, slaying Elrem the Wise, shaman leader of the Great Worm tribe. As the tribe's warriors descended into the ranks of the evil adventurers, teleportation magic spirited at least three of those responsible—as well as a vast amount of treasure stolen from Elrem—to safety.
 

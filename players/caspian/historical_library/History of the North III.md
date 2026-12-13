@@ -1,6 +1,6 @@
 History of the North—Recent History of the North:
 
-In the waning summer months of 1367, an immense orc horde descended from the Spine of the World, intent on winding its way south into the trade lands of the North. This force of orcs, led by King Greneire, surged its way south between the Moonwood and the Cold Wood, stopping just outside the Citadel of Many Arrows.
+In the waning summer months of 1355, an immense orc horde descended from the Spine of the World, intent on winding its way south into the trade lands of the North. This force of orcs, led by King Greneire, surged its way south between the Moonwood and the Cold Wood, stopping just outside the Citadel of Many Arrows.
 
 King Obould, orc ruler of the Citadel of Many Arrows, was terrified at the prospect of another orc horde, despite the fact that he knew they should be working together against the humans of the North and the spawn of Hellgate Keep. His tribal shamans, however, had been predicting a treacherous fall of the citadel—and they'd told the king that he'd be disposed by other orcs.
 

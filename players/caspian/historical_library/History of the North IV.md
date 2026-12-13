@@ -1,6 +1,8 @@
 History of the North—The Elven Exodus:
 
-This era left behind elven strongholds ripe for pillaging by humans and orcs. When elves chose to leave the North and travel to Evermeet, their works quickly disappeared, leaving only places like the Old Road and a ruined port in the High Forest to mark Eaerlann's passing. And yet it was not only the elves who would disappear from their long-held homes; the human nation of Netheril also stood on the brink of history.
+This era left behind elven strongholds ripe for pillaging by humans and orcs. When elves chose to leave the North and travel to Evermeet, their works quickly disappeared, leaving only places like the Old Road and a ruined port in the High Forest to mark Eaerlann's passing.
+
+And yet it was not only the elves who would disappear from their long-held homes; the human nation of Netheril also stood on the brink of history.
 
 Doom for Netheril came in the form of a desert, devouring the Narrow Sea and spreading to fill its banks with dry dust and blowing sand. Legend states that when the great wizards of Netheril realized their land was lost, they abandoned it and their countrymen, fleeing to all corners of the world and taking the secrets of wizardry with them. More likely, this was a slow migration that began three thousand years ago and reached its conclusion fifteen hundred years later.
 

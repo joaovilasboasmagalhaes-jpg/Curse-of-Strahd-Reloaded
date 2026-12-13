@@ -1,4 +1,4 @@
-History of the North—1369, Year of the Gauntlet:
+History of the North—1357, Year of the Prince:
 
 The tumultuous climate of Hellgate Keep continued to provide adventuring activity. A group of Harpers infiltrated the city using cloaking magic and revealed that Tanta Hagara was actually an annis. This revelation did nothing to hamper the Blue Bear's respect for their powerful chieftain however, and the city responded to the unmasking by attacking caravans en route to Sundabar. In addition, a few expeditionary forces of tanar'ri were sent to harass the Citadel of the Mists, Sundabar, and Silverymoon. Tanta Hagara informed her "loyal troops" that gates existed in these cities that could allow other tanar'ri to "join us in the glorious battles to come as we take control of all of the North!"
 
