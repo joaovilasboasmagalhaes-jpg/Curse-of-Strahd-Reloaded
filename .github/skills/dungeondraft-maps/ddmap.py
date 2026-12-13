@@ -283,7 +283,7 @@ def preview(data, out, scale=8, lvl="0", marks=()):
     image.putdata(pixels)
     image = image.resize((width * scale, height * scale))
     draw = ImageDraw.Draw(image)
-    for obj in level_data["objects"]:
+    for obj in sorted(level_data["objects"], key=lambda item: item["layer"]):
         x, y = to_squares(obj["position"])
         r = crown_radius(obj)
         color = (79, 66, 49) if "dead_tree" in obj["texture"] else (43, 64, 43)

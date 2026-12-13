@@ -20,7 +20,7 @@ python .github/skills/dungeondraft-maps/ddmap.py fix-arrays "<map>" "<new map>"
 - **Never overwrite a map.** Write a new, descriptively named copy (`ddmap.save_new` refuses to overwrite). Name the base file you started from. The DM deletes old variants, so check what exists before referring to one.
 - Python on Windows: the path has non-ASCII characters. Pass it as a script argument or import it from a `.py` file. Piping a script to `python -` that contains the path, or `open()`-ing a literal path, can fail with `Errno 22`.
 - Reuse only asset paths already in the map (or in a DM map) by deep-copying an existing object. The asset pack manifest disallows third-party reading, so do not inspect `.dungeondraft_pack` files.
-- You cannot see a native render. The preview is schematic: terrain blend plus estimated circles for crowns. Say so, and ask the DM to open the file and confirm it loads and looks right.
+- You cannot see a native render. The preview is schematic: terrain blend plus estimated circles for objects (including rocks), drawn by object layer rather than native art. Say so, and ask the DM to open the file and confirm it loads and looks right.
 - Prefer the DM's exported image or `.dd2vtt` for review of hand-made art; read the `.dungeondraft_map` JSON for exact positions, terrain and counts.
 
 ## File format (format 3, build 1.2.0.1)
@@ -31,6 +31,7 @@ python .github/skills/dungeondraft-maps/ddmap.py fix-arrays "<map>" "<new map>"
 - **Terrain:** `texture_1..8` name the slots (`ddmap.terrain_slots`). `splat` holds weights for slots 1-4 and `splat2` for 5-8, RGBA bytes, 4 samples per square edge: each is `width*4 * height*4 * 4` bytes. Native files sum the 8 weights to 252-255; use `encode_weights` for 255. Feather edges over about 0.3-0.5 squares to avoid hard lines.
 - **Cave masks must match the size even when empty:** `bitmap` and `entrance_bitmap` are `((width*4+3)*(height*4+3)+7)//8` bytes. A wrong size makes Dungeondraft load forever. `tiles.cells` and `tiles.colors` need `width*height` entries (`-1` / `ffffffff` when empty). After resizing, run `fix-arrays` (only for empty caves/tiles).
 - **Objects:** `position` (map units), `rotation` (radians), `scale`, `mirror`, `texture`, `layer`, `shadow`, `node_id` (hex). New objects need unique IDs, and `world.next_node_id` must exceed all of them (`ddmap.add_object` handles this).
+- **Object layers are draw order, not map levels.** Within `world.levels["0"].objects`, the `layer` integer controls stacking: use a lower layer for rocks and a higher layer for trees or other objects that must cover them. The DM's Dungeondraft 1.2.0.1 example saved objects on layers `100`, `200`, `300`, `400`, `700`, and `900`; the Ravine uses `100` for rocks and `200` for trees and shrubs. Do not rely on JSON list order to stack objects. Preserve existing layers unless the task calls for changing them, and confirm the result in Dungeondraft; layer numbers alone do not set Foundry token elevation or collision.
 - Estimated crown radius in squares: about `scale * 1.35` for trees and `scale * 0.85` for shrubs. "Massive" trees look large at about `0.65x` scale. These are estimates for spacing checks, not the art's exact size.
 - Dungeondraft does not export walls or lights here unless they are drawn. Foundry vision blockers and difficult terrain are added in Foundry afterwards.
 
@@ -38,7 +39,7 @@ python .github/skills/dungeondraft-maps/ddmap.py fix-arrays "<map>" "<new map>"
 
 1. Run `info` and `validate` on the source. Note size, terrain slots, objects and empty layers.
 2. Agree the layout in words with the DM if it is not given: direction of travel, what is on and off the map, and what each route choice is for.
-3. Write a generator script in the session `files/` folder: load the source, change only what is needed, then assert that other fields are unchanged, IDs are unique, and the route clearances and gaps you promised hold.
+3. Write a generator script in the session `files/` folder: load the source, change only what is needed, then assert that other fields are unchanged, IDs are unique, object layers give the intended stacking, and the route clearances and gaps you promised hold.
 4. `save_new`, then `validate`, then `preview`. Look at the preview yourself before reporting. Fix sparse or crowded areas, blocked routes and straight lines.
 5. Report the new file, the base it came from, what changed, measured route savings and what still needs native confirmation. Keep a working version the DM confirmed as the next base.
 
@@ -62,6 +63,10 @@ python .github/skills/dungeondraft-maps/ddmap.py fix-arrays "<map>" "<new map>"
 
 ## Foundry walls and difficult terrain
 
+**Manual image export:** Open the map in Dungeondraft and choose **Export**. Set **Export Mode: WEBP**, quality 100, Grid on, Lighting on, and Grid PPI 70. Export the whole map without added padding into the world's `assets\maps` folder (`%LOCALAPPDATA%\FoundryVTT\Data\worlds\curse-of-strahd\assets\maps`); wait until the file size stops growing. A 50 x 50 map exports at 3500 x 3500 pixels. This is a regular image, not **Universal VTT** (`.dd2vtt`).
+
+For a simple map, select that image as the Foundry scene background and align the scene grid to 70 pixels per 5-foot square. The image alone does not provide Foundry walls, lighting or difficult terrain; the grid is already drawn into the image, so avoid displaying a second grid over it. For the optional overhead canopy, use the two matching exports described below instead. For generated Foundry walls and regions, use the scene workflow that follows.
+
 [foundry_scene.py](foundry_scene.py) turns a map into an importable Foundry v14 scene (dnd5e), using the same grid as the image the DM exports from Dungeondraft. It needs `shapely` (`pip install shapely`).
 
 ```powershell
@@ -82,13 +87,24 @@ python .github/skills/dungeondraft-maps/foundry_scene.py "<map>" assets/foundry/
 ## Overhead canopy (tokens under the trees)
 
 Foundry cannot tint or mask a token. Instead, split the art: the background holds only the ground, and a full-scene **overhead tile** holds only trees and shrubs above the tokens. The tile has elevation 10 and Radial occlusion (`occlusion.modes [4]`), so the foliage thins (to `--canopy-alpha`, default 0.35) in a circle around a token underneath it. It is locked, lets light through and blocks weather. Its `alphaThreshold` of 0.75 means tokens on the open road do not trigger it. Change the leaf opacity in Foundry under the tile's Overhead tab. **In v14, a tile's `x, y` is its texture anchor point, not its corner.** With the default anchor of 0.5, store the centre (`offset + size / 2`). Storing the corner centres the tile on the background's top-left corner, so it looks smaller and shifted up-left.
+
+## Learnings
+
+- Dungeondraft's [terrain documentation](https://dungeondraft-encyclopaedia.gitbook.io/guide/all-the-tools/terrain-tab/terrain-brush#disabling-terrain) says disabling terrain makes the exported background transparent. For a direct foliage-only export, copy the source, retain the canopy objects unchanged, remove other visible content and set `terrain.enabled` to `false`; export the whole map without grid or padding as WEBP or PNG at the ground image's PPI. Confirm the result opens, has transparency and aligns in Dungeondraft/Foundry: the Ravine copy's file structure was validated, but its native export has not yet been checked.
+- Preserve the source scene's `_stats.coreVersion` in generated Foundry import JSON; use the actual version of its schema, not a guessed version. Foundry treats missing `_stats` as pre-v10 and applies legacy migrations: in v14 this replaced the Ravine's background level and changed the canopy anchor and occlusion. Validate the imported scene itself, not just the input JSON.
+
+### Canopy options
+
+- A transparent foliage-only export avoids exporting the full map or deriving transparency by comparison; use it when the DM wants separate ground and vegetation exports.
+- The image-difference workflow below is an existing alternative, not a requirement for every canopy.
+
 - **Hover-fade:** Foundry also fades any Fade/Radial tile entirely while the mouse is over it, for players too, which would reveal everything under the canopy. Nothing in the tile settings turns this off. The DM's own Foundry module `local-scripts` (`%LOCALAPPDATA%\FoundryVTT\Data\modules\local-scripts\scripts\canopy.mjs`) changes this for tiles flagged `flags["local-scripts"].noHoverFade` (which `foundry_scene.py` writes) or named "Canopy". The module must be enabled in the world.
-  - For everyone, a radial hole of `MOUSE_RADIUS_SQUARES` (1.5) follows the mouse. It patches `CanvasOcclusionMask#_updateOcclusionMask` to draw one more circle (`0xFF01FF`: green 1/255 = radial occlusion below every elevation) and refreshes the mask on mouse move.
-  - The GM holding **Shift** gets Foundry's whole-tile hover-fade back. Otherwise `mesh.hoverFade` is forced to false on `refreshTile`.
+  - For everyone, a radial hole follows the mouse (default radius 7.5 feet). The GM can change its radius or disable it with 0 in Foundry's **Configure Settings → Module Settings → Local Scripts**. An existing setting in squares supplies the initial feet value at 5 feet per square. The circle uses the scene's grid scale; it does not change token vision. The module patches `CanvasOcclusionMask#_updateOcclusionMask` to draw one more circle (`0xFF01FF`: green 1/255 = radial occlusion below every elevation). Stage pointer events request a mask refresh on the next render frame instead of using Foundry's 100 ms mouse handler; visibility and explored-fog checks are evaluated at the current pointer position.
+  - Holding **Shift** fades all canopy tiles regardless of mouse position for the GM and, by default, players; it does not change token vision or fog of war. The GM can disable it for players in Local Scripts' module settings. Canopy meshes use a 200 ms fade with no delay, including a smooth return when Shift is released; other tiles retain Foundry's timing. The v14 implementation temporarily scopes `CONFIG.Canvas.hoverFade` to each canopy mesh transform and uses `_hoverFadeState` to control the fade and complete the release before disabling hover-fade.
   - Check its syntax with Foundry's Electron: `$env:ELECTRON_RUN_AS_NODE=1; & "C:\Program Files\Foundry Virtual Tabletop\Foundry Virtual Tabletop.exe" --check <file>.mjs`.
 
-1. `ddmap.py strip-canopy "<map>" "<map>_ground.dungeondraft_map"` copies the map without trees and shrubs. Canopy is recognised by texture folder (`/trees/`, `/more_trees/`, `/shrubs/`; `ddmap.is_canopy`), not by layer: Dungeondraft put every object on layer 100.
-2. Export both maps from Dungeondraft with **identical settings**. Current settings: Export → WEBP, quality 100, Grid on, Lighting on, Grid PPI 70 (8400 × 11200 for 120 × 160). Save them to the world's `assets\maps` as `<name>-full.webp` and `<name>-ground.webp`. Each takes 1-2 minutes; wait until the file size stops growing.
+1. `ddmap.py strip-canopy "<map>" "<map>_ground.dungeondraft_map"` copies the map without trees and shrubs. Canopy is recognised by texture folder (`/trees/`, `/more_trees/`, `/shrubs/`; `ddmap.is_canopy`), not by layer: vegetation may be on any object layer.
+2. Export both maps from Dungeondraft with the **identical settings** in Manual image export above (8400 × 11200 for 120 × 160). Save them to the world's `assets\maps` as `<name>-full.webp` and `<name>-ground.webp`. Each takes 1-2 minutes; wait until the file size stops growing.
 3. `canopy_tile.py "<full>" "<ground>" "<name>-canopy.webp"` diffs the two exports. The diff includes foliage, trunks and their shadows, binarises the mask so crowns are fully opaque, and fills enclosed holes up to `--max-hole` squares (foliage close to grass colour diffs as ground). Only the outline is feathered. The default output is at half scale (4200 × 5600) and takes about 15 s. Check it composited over magenta: crowns should be solid, and the road and lanes empty.
 4. `foundry_scene.py ... --background worlds/.../<name>-ground.webp --canopy-tile worlds/.../<name>-canopy.webp` builds the scene. Pass the **full** export to `--preview-image`.
 
@@ -114,7 +130,7 @@ Do not rewrite these pipelines from scratch. Run the scripts and change only par
 | Schematic look at a map | `ddmap.py preview "<map>" out.png` |
 | Foundry scene with trunk walls and difficult terrain | `foundry_scene.py` (command above) |
 | Check walls against the art | `foundry_scene.py ... --preview-image "<exported image>" --closeup X0,Y0,X1,Y1 closeup.png` (window in squares, 24 px per square) |
-| Tokens visible under the trees | `ddmap.py strip-canopy` → two exports → `canopy_tile.py` → `foundry_scene.py --canopy-tile` (see "Overhead canopy") |
+| Tokens visible under the trees | Ground export + transparent foliage-only export, or the image-difference alternative → `foundry_scene.py --canopy-tile` (see "Overhead canopy") |
 
 `foundry_scene.py` stats include `border_exits`: the walkable squares on each border, which should be only the road ends. They also include `cut_off_sq`, the walkable squares sealed off from the main area. If an exit shows up away from a road, the edge band leaks; if many squares are cut off, trunks seal off pockets.
 
