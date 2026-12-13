@@ -325,6 +325,22 @@ A matching provisional schedule is: Kiril returns and exiles Ivan on **Octyavr 2
 
 This schedule has little slack: Kiril must have secured northern cooperation and reception beforehand, and Lysaga's still-undesigned assistance must make the siege crossing feasible. The final camp must be near enough for an early arrival. Debate, packing, the crossing and the encounter's precise time still need checking; the upstream schedule remains provisional, but the arrival anchor is now confirmed. If those do not fit, revise the upstream schedule rather than shorten travel by assertion, move the confirmed arrival or change the logs. The families arrive into Kiril's existing northern rule; this is not the day he first wins leadership.
 
+#### Working migration itinerary
+
+The DM confirmed that Ivan's clan passed the Arc C watchtower **after** the refugees and liked a silent clue that a clan member treated the dead wolf with care. Arrival at the northern den on **Neyavr 1 morning** is also confirmed. The dates and camps below remain a working proposal, not confirmed history; the wolf was an ordinary animal killed by the refugees, not a clan member. Ivan and the party do not automatically know who passed.
+
+| Date, 735 B.C. | Proposed route and shelter |
+| --- | --- |
+| **Octyavr 25** | Leave the southern woodland home, detour around the village and its nightly siege, and shelter near the River Ivlis Crossroads. The unlocated home's 2-4 hour approach is an estimate for a lone traveler, not a measured family route. |
+| **Octyavr 26** | Pass the watchtower and follow the High Road toward Tser Falls; camp under cover near the falls. The crossroads-to-falls road leg is 7.5 miles and 2.5 hours at ordinary walking pace. |
+| **Octyavr 27** | Pass Tser Falls, the Crossroads of Ravenloft, the western Gates of Barovia and Old Bonegrinder; camp in the woods short of Vallaki. The full falls-to-Vallaki road route is 10 miles and 3 hours 20 minutes at ordinary pace; the camp is short of its endpoint. |
+| **Octyavr 28** | Skirt Vallaki, then travel toward the Luna River Crossroads and Lake Baratok; shelter near the lake. The reference route from Vallaki via the crossroads to the lake is 3.25 miles and 1 hour 5 minutes, before the unmeasured bypass, the approach from camp, scouting and family delays. It does not go through Krezk. |
+| **Neyavr 1, morning** | Leave the last camp near Lake Baratok around dawn and reach the northern den. Lake-to-den is 3 miles and 1 hour at ordinary pace; allow roughly 2-3 hours for the families and arrival around 9-10 a.m. only if the camp is near that route and they leave at 7 a.m. |
+
+Road distances and times come from [Arc C](../../../Act%20I%20-%20Into%20the%20Mists/Arc%20C%20-%20Into%20the%20Valley.md), [Arc E](../../../Act%20II%20-%20The%20Shadowed%20Town/Arc%20E%20-%20The%20Missing%20Vistana.md) and [Arc L](../../../Act%20III%20-%20The%20Broken%20Land/Arc%20L%20-%20The%20Den%20of%20Wolves.md). They are reference walking times, not proof that the clan marched openly on the roads or that off-road detours are shorter. Allow for scouts, smaller groups, water, food, rest, children, elders and loads. The siege crossing, settlement bypass and final camp remain unmapped; Lysaga's help and any undead noninterference are not established. If the route needs more time, move the provisional departure earlier, not the confirmed arrival.
+
+**Watchtower clue:** The DM approved the stone over the wolf's eye, now in [Arc C](../../../Act%20I%20-%20Into%20the%20Mists/Arc%20C%20-%20Into%20the%20Valley.md#the-corpse). A clan member took it from a refugee grave's pebble sunburst. It recalls Ivan's custom of covering the eyes of natural dead without proving who placed it or assuming every clan member performs it on another's kill. The wolf is mostly decayed; see [Session 10 prep, Q005](../../../sessions/Session%2010/prep.md).
+
 **Rejected or superseded:** bringing the southern families before securing northern leadership; a days-long secret persuasion campaign after returning home; an unexplained interval between returning and approaching Ivan; automatic unanimous support; bypassing the Inner Circle without explanation; and compressing preparation merely to protect illustrative dates. Earlier chapter prose and the older chronology are not a second, concurrent version of these decisions.
 
 ## Workshop: the road to the bargain

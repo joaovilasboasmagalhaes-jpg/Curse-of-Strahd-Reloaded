@@ -6,6 +6,7 @@ This directory contains reference material and campaign-planning notes related t
 
 > This snapshot combines established character facts with campaign hooks. Treat planned revelations as DM notes, not as information Ivan or the other players already know.
 
+- **DM-confirmed home and year:** Southern Svalich Woods, Barovia; joined the party in **735 B.C.** (Barovian calendar). His exact exile date remains open. See [Party Origins](../../_other/story_concepts/Party%20Origins%20-%20Shared%20World%20and%20Timeline.md).
 - **Main goal:** Protect his family and clan, uncover what happened after his exile, and free Kiril from Strahd's influence if he can.
 - **Most distinguishing feature:** Ivan is an inherited Wolfir lycanthrope, trained from childhood by his pack. Unlike an infected werewolf, he can usually change form while retaining his mind; the full moon remains an exception.
 - **Story and NPC hooks:** His father Skennis and brothers Emil and Kiril are central to his choices. Ivan left to protect the pack after Kiril's threat, but carries guilt and doubts about his brother's betrayal. Wolves or Strahd's servants may recognize that he is not an ordinary werewolf; keep early reactions subtle. See [Backstory](backstory.md) and [Campaign Integration](dm_campaign_integration.md).

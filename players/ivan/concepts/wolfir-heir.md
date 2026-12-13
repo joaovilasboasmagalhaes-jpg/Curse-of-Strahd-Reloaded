@@ -47,6 +47,7 @@ Still for the DM to decide: what Kiril's pledge to Strahd involved and how it wa
 
 > [!warning] Older reconstruction - sequence superseded
 > The DM's [2026-11-30 working decisions](kiril-before-exile.md#working-decisions-northern-leadership-before-the-migration) now put Kiril's northern leadership **before** his return south. He immediately confronts Ivan, then publicly challenges Skennis the following morning; migration follows debate and preparation. The north is disclosed before departure. The older chronology and takeover-on-arrival below are retained for reference, not the current agreed sequence. Exact dates must be recalculated, and Lysaga's siege assistance remains to be designed.
+> The current proposed route and camps are in [Working migration itinerary](kiril-before-exile.md#working-migration-itinerary), not the older reconstruction below.
 
 > [!warning] Exploring, not established history
 > This is one proposed reconstruction, including dates, motives, route, camps, and the mechanics of the takeover. It does not settle Skennis's state, the pledge's exact terms, Emil's eventual fate, or the old northern leader's identity. Ivan has not learned this account. [Clan Lore](../clan_lore_dm.md) and [Ivan's backstory](../backstory.md) supply the existing anchors; the chronology below fills gaps rather than changing the fixed backstory.
