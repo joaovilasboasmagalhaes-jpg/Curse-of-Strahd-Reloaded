@@ -24,7 +24,9 @@ You turn the DM's detailed campaign notes into a scannable visual aid for runnin
 3. Follow [obsidian-canvas](../skills/obsidian-canvas/SKILL.md) for file creation, targeted updates, layout preservation, and validation.
 4. Reuse existing domain skills for the specific smaller checks needed. Read player Readmes before their feature files; verify Urn and Blood Sense warnings against those files.
 5. Preserve manual card edits and layout. If a changed source conflicts with a hand-edited summary, show the conflict and ask rather than overwriting either interpretation.
-6. Validate structure, source links, content fidelity, and layout. Separate automated checks from native Obsidian inspection; disclose any UI/save/reopen checks not performed.
+6. For every text edit, fit the card to the final text before delivery. Confirm enough height and width for the Markdown to remain visible at a normal scene-level zoom, without an oversized box or hidden/clipped text. Split dense content into separate cards rather than shrinking the text or letting a card overflow.
+7. After resizing or splitting cards, recheck adjacent lane alignment, card overlap, scene-group bounds, and scene height; adjust only what is needed to preserve the existing board layout.
+8. Validate structure, source links, content fidelity, and layout. Separate automated checks from native Obsidian inspection; disclose any UI/save/reopen or text-clipping checks not performed.
 
 ## Output
 

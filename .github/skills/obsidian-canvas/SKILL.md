@@ -28,6 +28,9 @@ References: [JSON Canvas 1.0 specification](https://jsoncanvas.org/spec/1.0/) an
 - Size lanes for the content: Time can be narrow; NPCs and alerts generally need more room. Same-beat NPC subcards can share a row inside the NPC lane.
 - Leave space between cards and a group margin. Never stack simultaneous NPCs vertically without a clear same-beat label.
 - Keep short cue cards readable at scene-level zoom. Link long prose instead of hiding it in tiny or heavily scrolled cards.
+- Fit the card rectangle to the final Markdown every time text is added or revised. Start from a compact card, increase height or width only enough to expose all text at readable scene-level zoom, and split dense content across cards when a larger box would be disproportionate or require tiny text.
+- Never change text and leave the previous card dimensions unchanged unless you have verified that the final text fits. After resizing, inspect adjacent cards, lane alignment, scene-group bounds, and any overlap; then resize or reposition the scene band if necessary.
+- Avoid both failures: hidden/clipped text and cards that are far too large for their content. If native Obsidian inspection is unavailable, state that text-fit and clipping remain unverified rather than claiming JSON geometry proves native rendering.
 - Vertical spacing is ordinal unless the DM explicitly requests a measured timeline.
 
 ## Create or update
