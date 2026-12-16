@@ -654,7 +654,7 @@ If Grim asks who made the bargain, Eva answers:
 
 If Grim asks where the drowned town lies, Eva answers:
 
-> *“The drowned roofs lie southeast, beneath the grey;*  
+> *“The drowned roofs lie west, beneath the grey;*  
 > *where old river-waters took fields away.*  
 > *Seek the river-crossing; turn south from its stones;*  
 > *the hut above floodwater crowns the drowned homes.”*
@@ -1318,7 +1318,7 @@ When the players come level with the graves, read:
 
 <div class="description"><p>Two low mounds of earth lie side by side beyond the edge of the road. On each grave, small, pale pebbles flecked with rust have been pressed close together into the soil, forming a rising sunburst. One of the sunbursts is visibly incomplete: a single pebble is missing, leaving a clear gap in one of its rays.</p></div>
 
-The two graves hold the remains of two Barovian refugees who were slain by wolves during the journey to Vallaki some time ago. A DC 12 Wisdom (Survival) check reveals that the graves are no more than a few weeks old.
+The two graves hold the remains of two Barovian refugees who were slain by wolves while traveling the road between Barovia and Vallaki. A DC 12 Wisdom (Survival) check reveals that the graves are no more than a few weeks old.
 
 Neither grave bears a name. Elga's record mentions villagers who departed for Vallaki, including an unnamed group, but the graves alone do not establish which people are buried here.
 ## The Corpse
@@ -1336,6 +1336,10 @@ The pebble is pale and rust-flecked like those on the graves. If the players com
 # C7. The High Road
 The journey from the River Ivlis Crossroads to Tser Falls is seven-and-a-half miles long, or two-and-a-half hours.
 ## C7a. The Ravine
+
+> [!warning]+ **DM Only: Agni's Blood Sense**
+> Check Agni's thirst stage and whether Blood Sense is active. While active, Blood Sense detects Ireena, Muriel in raven form if she is accompanying the party, and every wolf within 30 feet, including wolves hidden by cover. Tell Agni the exact location, which detected creature is bloodied, and which has the lowest current HP; do not reveal identity or treat the sense as sight. Check positions as the wolves and party move, including the wolves concealed in the underwood and the two larger wolves watching from above. The two wolves fifty feet below the road are outside 30 feet unless terrain or their later movement brings them into range.
+
 As the players continue down the road, read:
 
 <div class="description"><p>You continue down the winding mountain road, the jagged peaks looming ominously through the fog far above. </p>
@@ -1417,6 +1421,9 @@ As the players depart this area, a player with a passive Wisdom (Perception) sco
 
 This area is largely as described in <span class="citation">Tser Falls (p. 37)</span>. Additionally, when the players arrive, they can see a <span class="citation">revenant (p. 31)</span> standing alone at the midpoint of the bridge with its hands resting on the pommel of its sword, the blade of which is planted firmly on the ground. 
 
+> [!warning]+ **DM Only: Sister Elga's Urn**
+> The revenant is undead. As soon as it comes within 300 feet of Sister Elga, her Urn of Soulcatching glows bright purple. Tell the player.
+
 ![[Bridge Revenant.png]]
 <span class="credit">"Bridge Revenant" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
 
@@ -1437,18 +1444,29 @@ If the players deny serving Strahd, the revenant is visibly relieved and invites
 > [!abstract]+ **Sister Elga Tie-in: Recognition of the Iron Scale**
 > If Sister Elga is wearing her holy symbol or church vestments, the revenant’s red-burning eyes flicker with startled recognition as it lowers its guard.
 > 
-> *"A priest of the Iron Scale..."* it murmurs in a rasping whisper. *"I thought your order perished when the Devil tore through your cloisters centuries ago. If you seek answers for what became of your brethren, travel west to Argynvostholt. Sir Godfrey Gwilym remembers your people well."*
+> *"A priest of the Iron Scale..."* it murmurs in a rasping whisper. *"Your people were allies to my order. The Devil destroyed us both. If you seek answers for what became of your brethren, travel west to Argynvostholt. Sir Godfrey Gwilym remembers your people well."*
+
+> [!info]+ **DM Only: What the Revenant Knows**
+> The revenant knows only what the characters tell it of their private readings. If asked, it can share:
+>
+> * **The Ven:** The cloister helped the knights after the Order fell. The revenant remembers no individual members of the cloister.
+> * **Strahd and the black house:** Strahd is the valley's lord. Castle Ravenloft might be the black-stone house, but it cannot be sure.
+> * **Berez:** Strahd flooded the village. From Vallaki, the road to Berez leads south from the Luna River Crossroads. If asked about Berez or a witch there, the revenant makes one DC 15 Intelligence (History) check; on a success, it recalls that a witch lives there but does not name her.
+> * **Werewolves:** Hunters stalk the western road. The revenant knows neither the den's location nor the clans' history or leaders.
+> * **Travelers:** A group passed the bridge. They were Ivan's clan, though the revenant does not know this; it mentions them only if asked about the travelers.
+>
+> It does not know Agni's cure or Milosh's fate, the identity of Caspian's attackers or the whereabouts of the missing children or Grim's son. It cannot independently interpret the characters' visions.
 
 If the players' weapons are clearly visible, it asks the players if they oppose the lord of Castle Ravenloft. If the players claim to oppose Strahd, the revenant advises them to travel to Argynvostholt to the west, where Sir Godfrey Gwilym awaits those who would raise their swords against the darkness that lurks in the castle's depths.
 
-If the players inquire about the Order of the Silver Dragon, the revenant shares only that the knights of the Order opposed the lord of Ravenloft in life and suggests that the players speak with Sir Godfrey to obtain further information. If the players obtained the silver pendant in the watchtower by the River Ivlis Crossroad, the revenant recognizes it, but refuses to comment further on its significance.
+If the players inquire about the Order of the Silver Dragon, the revenant shares that the knights of the Order opposed the lord of Ravenloft in life and suggests that the players speak with Sir Godfrey to obtain further information. Apart from its memories of the Ven, it says no more about the Order. If the players obtained the silver pendant in the watchtower by the River Ivlis Crossroad, the revenant recognizes it, but refuses to comment further on its significance.
 
 If the players ask the revenant why it is guarding the bridge, it says only, "Because I raised my voice against my commander and was banished. Now, I stand like my brothers- and sisters-in-arms, watching the dark places of this land and awaiting an order that will never come." 
 
 If the players ask why it cannot take up arms against Strahd itself, it says only, "Because my commander forbids it, and my spirit is bound from disobeying his will." It is willing to share that its commander's name is Sir Vladimir Horngaard, but is unwilling to share more, advising the players to speak with Sir Godfrey instead.
 
 > [!abstract]+ **Secrets of Amber**
-> If the players ask the revenant about the "amber doors" mentioned in Madam Eva's Tarokka reading, it stiffens, then warns the players that they "meddle with things that ought not be meddled with." If the players reassure the revenant that their interest in the "amber doors" is directed at Strahd's defeat, the revenant hesitates, then informs them it is "bound never to reveal the secrets of that which we once guarded," but shares that Sir Godfrey can provide the information they seek.
+> If the players ask about amber, the revenant names the Amber Temple as a possibility and warns them that they "meddle with things that ought not be meddled with." If reassured that their interest is directed at Strahd's defeat, it says it is "bound never to reveal the secrets of that which we once guarded," but Sir Godfrey can provide the information they seek.
 
 > [!info]+ **The Oathbound Revenant**
 > Each revenant of the Order of the Silver Dragon has been bound by the effects of Vladimir Horngaard's ***oathbind*** feature, which binds them to obey Vladimir's express commands. The revenants of the Order, excepting Sir Godfrey Gwilym, have been given the following commands:
@@ -1461,9 +1479,14 @@ If the players ask why it cannot take up arms against Strahd itself, it says onl
 
 If the players ask for directions to Argynvostholt, the revenant advises them to travel "west, beyond the walled town, then south upon the ash-gray path."
 
-If the players mention Strahd's carriage, the revenant notes its disgust for "the beast von Zarovich" and advises the players to be cautious of him and his servants and spies. If the players mention the skeletal rider, the revenant shares that "the Wandering One seeks a road to freedom through the mists. It will never succeed."
+If the players mention Strahd or his carriage, the revenant's grip tightens upon its sword. "The beast von Zarovich's carriage passed this way yesterday, toward the castle," it rasps. "I stood aside and let it pass. My commander forbids me to raise a weapon against him." It warns the players to be wary of Strahd's servants and spies. The revenant did not see inside the carriage and does not know what passed between Strahd and the players.
 
-Before the players depart, the revenant warns them to beware "those who walk in the skins of wolves," who haunt the forests to the west. "Once, they did not trouble those who traveled the roads," it rasps. "Something has changed, however, and now, their hunger for human flesh cannot be sated." (The revenant doesn't know where to find the werewolves' den, or any further information about the pack.)
+> [!info]+ **DM Only: The Revenant and the Rider**
+> The revenant has seen the skeletal rider pass Tser Falls more than once, and once watched him wait for a traveler who had lost the road before leading them onward. He believes the rider is a guide, not a fugitive searching for a way out. He suspects Madam Eva directs him, but has never witnessed her give the rider an order. The revenant knows Eva as the Vistani seer who met the Order after the Mists fell and announced Strahd's death and rebirth; it does not know her deeper identity or designs. It does not know the rider's mortal name or the terms of his service.
+
+If the players mention the skeletal rider, the revenant's hand tightens on its sword hilt. "The lantern-bearer has crossed this bridge before. He does not ride like one seeking escape. I have seen him wait for the lost, then lead them onward. The Seer at Tser knows his path. I think she sends him—but I did not see her command him." If asked whether the rider can lead them through the Mists, the revenant warns that guidance is no promise of safe passage. If pressed about Madam Eva, it says only, "I met her when the Mists first closed around this land. She knew what had befallen Strahd. What she knows of the rider, she has not told me."
+
+Before the players depart, the revenant warns them: "Keep together and watch the woods, even on the road. There are hunters to the west who wear the skins of wolves. They may follow you for a time before they strike." The revenant doesn't know where to find the werewolves' den or any further information about the pack.
 
 The revenant will not leave its post on the bridge under any circumstances.
 # C8. Crossroads of Ravenloft
@@ -1701,7 +1724,7 @@ If she is with the party, [[Non-Player Characters#Ireena Kolyana|Ireena]] is hea
 
 The members of the refugee camp, which include Emeric, a melancholy older man, and Magda, a grief-stricken young woman, can share the following information:
 
-* The Barovian refugees arrived at Vallaki's gates a few weeks ago, but were barred from entering. When they attempted to breach the gates by force, the guards summoned a man they called Izek, who bore a twisted devil's arm and conjured fire to drive the refugees back.
+* The first Barovian refugees arrived at Vallaki's gates three months ago, but were barred from entering. When they attempted to breach the gates by force, the guards summoned a man they called Izek, who bore a twisted devil's arm and conjured fire to drive the refugees back.
 * Since then, the refugees have set up camp outside the town's walls, clustering together for protection and warmth. They've managed to secure some minor necessities, such as the tents, by bribing the guards at the gates, but have been unable to persuade the guards to allow them entry or to even invite the town's Baron to discuss their plight.
 * Swarms of bats and packs of wolves have plagued the camp each night since they've arrived. Thankfully, no one has died yet, but several refugees have been wounded.
 * Due to losses they suffered on the road and the threat of the Devil in Castle Ravenloft, the refugees are unwilling to risk the journey back home, instead hoping to wait until the Baron sees reason and allows them to enter the walls.
