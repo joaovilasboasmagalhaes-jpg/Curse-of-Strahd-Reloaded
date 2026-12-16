@@ -50,3 +50,12 @@ Tasks here are not associated with a session. Origin information is retained for
 - **Task:** Decide how returning home from Barovia works, including the destinations and times available to travelers from different eras.
 - **Origin:** [Party origins investigation, Section 8](<story_concepts/Party Origins - Investigation.md#8-returning-home-and-revealing-the-truth>).
 - **Context:** The ideas that the Mists retain a trail to each traveler's departure and protect the Priory's fate after Strahd's defeat are deferred proposals, not integrated rules. The mechanism and consequences remain undecided; this task does not automatically become session prep.
+
+### B006
+
+- **Priority:** Unassigned
+- **Status:** Open
+- **Task:** Continue developing the concept of Dalvan's lantern-bearing guide.
+- **Origin:** DM's Session 10 prep discussion, 2026-12-16; [Session 10 prep, C7b, Q024](../sessions/Session%2010/prep.md) and [Dalvan's Lantern](story_concepts/Dalvan's%20Lantern.md).
+- **Scope:** Develop why Dalvan sought escape, how and why he became a guide, and Madam Eva's and the Seeker's roles in directing him. Define what his guidance can and cannot do, including how it interacts with the Mists, and reconcile his first appearance and later guidance across Arc B, Arc C, and Arc O.
+- **Boundaries:** Preserve the DM-confirmed premise that Madam Eva uses Dalvan to guide selected people; the Mists remain dangerous, and he cannot compel travelers to follow or guarantee safe passage. The broader concept remains exploratory and is not integrated campaign canon; this task does not automatically change campaign files or session prep.
