@@ -1239,17 +1239,21 @@ Madam Eva declines to return with the players, preferring instead to linger at t
 ## C4g. Departing Tser Pool
 When the players awaken at Tser Pool the following morning, they remember dreaming throughout the night—more than they ever have before—but cannot recall any of the dreams. Stanimir invites them to break their fast with him around the cold fire. Breakfast, which Arturi attends if able, includes cornmeal polenta, stuffed cabbage rolls, and fried bread. (If her treachery was not revealed the previous night, Eliza cheerfully joins the players for breakfast as well.)
 
+After the party's threats, Eliza keeps her distance at breakfast, though she remains outwardly cheerful. If approached, she shows a little wounded pride. She honors her promise not to follow. Later, she may report what she learned before the reading; she does not know what Madam Eva told the players.
+
 If the players attempt to speak with Madam Eva again before departing, Stanimir warns them that "the old woman" is asleep, and does not wish to be disturbed. If the players attempt to enter her tent, they find her asleep on a pallet beside her table.
 # C5. The Skeletal Rider
-When the players return to the River Ivlis Crossroads after receiving the Tarokka reading, they encounter a skeletal rider, as described in <span class="citation">Skeletal Rider (p. 31)</span>, which approaches from the western road and continues toward the village of Barovia. If the players saw Dalvan Olensky’s corpse upon entering Barovia, they notice that the rider’s clothing is recognizably similar to his.
+The morning after the Tarokka reading, the players return from Tser Pool to the River Ivlis Crossroads, a journey of one-and-a-half miles that takes thirty minutes. There they encounter a skeletal rider, as described in <span class="citation">Skeletal Rider (p. 31)</span>, which approaches from the western road and continues toward the village of Barovia. If the players saw Dalvan Olensky’s corpse upon entering Barovia, they notice that the rider’s clothing is recognizably similar to his.
+
+On their return, remind the players of the clearing where they witnessed the March of the Dead: the old wooden gallows and frayed rope, the weather-beaten signpost at the three forks, and the mist-shrouded graveyard behind its crumbling low stone wall. The northwest road leads back to Tser Pool, the eastern road to Barovia Village, and the southwest road uphill toward Vallaki and Castle Ravenloft.
 
 > [!warning]+ **DM Only: Sister Elga's Urn**
-> When the skeletal rider or horse comes within 300 feet of Sister Elga, her Urn glows bright purple. Tell the player as soon as it happens.
+> When the skeletal rider or horse comes within 300 feet of Sister Elga, her Urn's flame turns bright purple. Tell the player as soon as it happens, even if the party has not yet reached the crossroads or seen the rider. At the graveyard, the glow may recall the previous night's March of the Dead; this time it is the approaching rider and horse, not a new procession. Do not tell the players what caused it until they can perceive the rider or discover the cause themselves.
 
 <div class="description"><p>
-Through the mist comes a skeletal horse and rider. The skeletal rider's muddy leather armor is torn and raked. The horse has bit and bridle, but no saddle nor saddlebags. The rider holds forth a hand outstretched, clutching a broken lantern as if to light the way.
-</div>
-If the party did not take it, the rider is clutching the copper compass, visibly reflecting light off its shiny surface.
+A slow, uneven clop reaches you through the mist. A horse emerges first—bone beneath bridle, empty ribs moving without breath. Its rider sits bareback, torn and raked, muddy leather hanging from a skeletal frame. The horse has a bit and bridle, but no saddle or saddlebags.</p>
+<p>He holds a broken lantern before him. Its glass rattles softly with each step, but there is no flame inside. In his other hand, he clutches a copper compass, its shiny surface reflecting what little light filters through the mist. As he passes, the smell of wet leather and old earth drifts through the cold air. </p>
+<p>Neither horse nor rider turns toward you. The hoofbeats fade, but the lantern keeps swaying in the mist until you can no longer see it.</p></div>
 
 > [!abstract]+ **Following the Rider**
 > If followed, the rider continues to ignore the players. After traveling a short distance down the road, it turns south down an old hunting path into the woods, which it follows east toward Barovia's eastern border. (The rider is roaming randomly, and has no particular destination.)
@@ -1257,33 +1261,52 @@ If the party did not take it, the rider is clutching the copper compass, visibly
 As the players travel west from the River Ivlis Crossroads, read:
 
 <div class="description"><p>You leave the crossroads behind and resume your westward journey. You follow the road as it bends around, then ascends the cliff, trudging up its steep, rocky incline. </p>
-<p>The fog is thick here, obscuring the top of the cliff overhead. The road itself grows narrow and treacherous, with loose stones and deep ruts that make it difficult to maintain your footing. </p>
-<p>Soon enough, though, the road levels out, continuing past a ruined three-story watchtower perched atop the edge of the cliff. </p>
-<p>The tower's old stone walls are covered in moss and ivy, its rotten wooden door hanging off its hinges. Nearby, two fresh graves sit beside the road.</p></div>
+<p>The fog is thick here, obscuring the top of the cliff overhead. The road itself grows narrow and treacherous, with loose stones and deep ruts that make it difficult to maintain your footing. Overlapping wagon ruts, hoofprints, and bootprints score the mud, while snapped twigs lie scattered along both verges. </p>
+<p>Soon enough, though, the road levels out and bends around a ruined three-story watchtower standing just beside it on the inside of the curve. The cliff rises opposite, across the road. </p>
+<p>The tower's old stone walls are covered in moss and ivy, its rotten wooden door hanging off its hinges. Nearby, two fresh dirt graves sit beside the road.</p></div>
 
-The road is roughly 15–20 feet wide here. The graves lie clear of the road on the same side as the tower, before it on the party's approach. The tower is roughly 30 feet across, with its entrance facing the road. It stands on a raised rocky spur, giving its old lookouts a view along the road and across it toward the cliff and valley below. When the party comes level with the graves, describe [[#The Graves]] before the scent below.
+The road is roughly 15–20 feet wide here. The graves lie clear of the road on the same side as the tower, before it on the party's approach. The tower is roughly 30 feet across, with its entrance facing the road. It stands on a raised rocky spur, giving its old lookouts a view along the road and across it toward the cliff and valley below. When the party comes level with the graves, describe them before the scent below.
 
-The wind generally blows downhill toward the crossroads. The wolf lies behind the tower as seen from the graves, screened from the approaching party by the tower and low bushes; its scent does not initially reach the graves. After describing the graves, a brief shifting gust carries a faint scent around the tower. Tell Ivan:
+## The Graves
+When the players come level with the graves, read:
 
-<div class="description"><p>A faint, sour-sweet smell reaches you on the breeze, mingling with the scent of wet grass and earth. It is the smell of something dead, long past fresh.</p></div>
+<div class="description"><p>Two low mounds of earth lie side by side beyond the edge of the road. On each grave, small, pale pebbles flecked with rust have been pressed close together into the soil, forming a rising sunburst. One of the sunbursts is visibly incomplete: a single pebble is missing, leaving a clear gap in one of its rays.</p></div>
+
+The two graves hold the remains of two Barovian refugees who were slain by wolves while traveling the road between Barovia and Vallaki. A DC 12 Wisdom (Survival) check reveals that the graves are no more than a few weeks old.
+
+Neither grave bears a name. Elga's record mentions villagers who departed for Vallaki, including an unnamed group, but the graves alone do not establish which people are buried here.
+
+## The Wolf
+The wind generally blows downhill toward the crossroads. The wolf lies a little way off the road, about 10–15 feet behind the tower wall as seen from the graves, partly hidden among low bushes and screened from the approaching party. Its scent does not initially reach the graves. After describing the graves, a brief shifting gust carries a faint scent around the tower. Tell Ivan:
+
+<div class="description"><p>A faint, sour-sweet smell reaches you on the breeze, mingling with the scent of damp leaves and earth. It is the smell of something dead, long past fresh.</p></div>
 
 If Ivan is elsewhere, or the party takes another route, give him the scent when he moves downwind of the wolf instead. Do not prevent the players from finding the wolf or leaving without investigating the graves.
 
-> [!warning]+ **DM Only: Elga's Urn and Agni's Blood Sense**
-> No undead are established at the watchtower; the wolf and the people in the graves are dead, not undead. If the skeletal rider or horse nevertheless comes within 300 feet of Elga, her Urn glows: tell the player.
->
-> **Agni's Blood Sense: check thirst stage/activation; tell the player if active.** Ireena, Muriel in raven form if accompanying the party, and any other living companions or characters are detected only while within 30 feet; check their positions as they enter or leave range. The sense reveals location, bloodied status, and which detected creature has the lowest current HP, not identity. The dead wolf and buried bodies do not trigger it.
+As the party follows the scent around the tower and draws near the bushes, before the wolf comes into view, read:
+
+<div class="description"><p>A faint, uneven mark crosses the damp soil toward the low bushes. Small stones have been shifted and the earth scuffed along a narrow line. Rain has softened its edges, and no blood remains.</p></div>
+
+When Ivan first sees the wolf, read:
+
+<div class="description"><p>The remains of a wolf lie partly hidden beneath the tangled branches of low bushes. Patches of matted gray fur cling to its decaying body, and bone shows through in places. A single pale, rust-flecked pebble rests in one of its empty eye sockets. Nearby, a partial footprint marks the soft ground.</p></div>
+
+The wolf was killed elsewhere by spears and crossbow bolts when the Barovian refugees drove off its pack. After the refugees had passed, Ivan's clan dragged it from where it fell to this sheltered spot behind the tower. It has mostly rotted away and, partly concealed in the bushes, has not been fed on or carried away by scavengers.
+
+A member of Ivan's clan took the pebble from one grave's sunburst and placed it over the wolf's eye after the refugees passed. The traveler saw the pebble as something already set aside for the dead and shared it with the wolf, without intending to dishonor the grave.
+
+The pebble is pale and rust-flecked like those on the graves. If the players compare them, point out the resemblance; it is a clue, not proof that this pebble filled the gap. If Ivan sees it, tell him that it recalls his custom of covering a dead creature's eyes to shield its spirit from the Mists; the stone alone does not reveal who placed it.
 
 Pause to allow the players to act or react. If the players remain silent, continue to [[#C7. The High Road]] below. Otherwise, allow the players to explore the area.
 ## Tracks and Signs
-Ivan's clan passed the watchtower several days ago. A broad patch of grass beside the road has been crushed and the earth beneath it scuffed; near the wolf is a partial footprint in softer ground. These signs do not prove who passed or that every member of the clan was present.
+Ivan's clan passed the watchtower several days ago. The earth beside the road is scuffed, and near the wolf is a partial footprint in softer ground. These signs do not prove who passed or that every member of the clan was present.
 
 If a player examines the signs or follows the trail, use the following Wisdom (Survival) checks. Ivan has advantage where indicated because he knows his clan's habits.
 
 | Sign or action | DC | Ivan has advantage | What the player learns |
 | --- | :---: | :---: | --- |
 | Clan's trail | 35 | ✅ | The faint traces continue west, and the player can follow them while the trail remains discernible. |
-| Crushed grass and scuffed earth | 16 | ✅ | Many people passed this way several days ago, leaving a broad disturbance rather than just a few isolated tracks. |
+| Scuffed earth beside the road | 16 | ✅ | Many people passed this way several days ago, leaving a broad disturbance rather than just a few isolated tracks. |
 | Partial footprint near the wolf | 16 | ❌ | Someone approached the wolf, but the incomplete impression does not identify who it was. |
 
 Following the trail requires another check after each rest. On a failure, the player loses the trail; searching for it again outdoors takes one hour. The stone on the wolf and the signs of a large group may lead Ivan to suspect his clan, but do not confirm its identity or its members' safety.
@@ -1313,26 +1336,6 @@ When the players reach the rooftop, read:
 <div class="description"><p>The hatch opens onto empty battlements, forty feet above the ground. To the northwest, Tser Falls descends through the valley, while Tser Pool lies to the northeast. To the south, above and beyond the slopes of Mount Ghakis, an unbroken wall of thick gray fog obscures the view.</p></div>
 
 There are no statues or skeletons atop the battlements.
-## The Graves
-When the players come level with the graves, read:
-
-<div class="description"><p>Two low mounds of earth lie side by side beyond the edge of the road. On each grave, small, pale pebbles flecked with rust have been pressed close together into the soil, forming a rising sunburst. One of the sunbursts is visibly incomplete: a single pebble is missing, leaving a clear gap in one of its rays.</p></div>
-
-The two graves hold the remains of two Barovian refugees who were slain by wolves while traveling the road between Barovia and Vallaki. A DC 12 Wisdom (Survival) check reveals that the graves are no more than a few weeks old.
-
-Neither grave bears a name. Elga's record mentions villagers who departed for Vallaki, including an unnamed group, but the graves alone do not establish which people are buried here.
-## The Corpse
-The wolf lies a little way off the road, about 10–15 feet behind the tower wall as seen from the graves, partly hidden among low bushes. It is out of sight from the party's approach.
-
-If the players approach the corpse, read:
-
-<div class="description"><p>The remains of a wolf lie partly hidden beneath the tangled branches of low bushes. Patches of matted gray fur cling to its decaying body, and bone shows through in places. A single pale, rust-flecked pebble rests in one of its empty eye sockets.</p></div>
-
-The corpse belongs to a wolf killed by spears and crossbow bolts, and has mostly rotted away. The Barovian refugees left it here after slaying it and driving off the other members of its pack. Partly concealed in the bushes off the road, it has not been fed on or carried away by scavengers.
-
-A member of Ivan's clan took the pebble from one grave's sunburst and placed it over the wolf's eye after the refugees passed. The traveler saw the pebble as something already set aside for the dead and shared it with the wolf, without intending to dishonor the grave.
-
-The pebble is pale and rust-flecked like those on the graves. If the players compare them, point out the resemblance; it is a clue, not proof that this pebble filled the gap. If Ivan sees it, tell him that it recalls his custom of covering a dead creature's eyes to shield its spirit from the Mists; the stone alone does not reveal who placed it.
 # C7. The High Road
 The journey from the River Ivlis Crossroads to Tser Falls is seven-and-a-half miles long, or two-and-a-half hours.
 ## C7a. The Ravine
